@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "order": 1,
+      "kicker_pt": "Pesquisa",
+      "kicker_en": "Research",
+      "title_pt": "Publicações IEEE e EduComp",
+      "title_en": "IEEE and EduComp publications",
+      "description_pt": "Trabalhos sobre ensino de computação e programas educacionais na UEFS — pesquisa aplicada a problemas concretos, publicada e revisada por pares.",
+      "description_en": "Work on computing education and educational programs at UEFS — applied research on concrete problems, published and peer-reviewed.",
+      "featured": false
+    },
+    {
+      "order": 2,
+      "kicker_pt": "Liderança",
+      "kicker_en": "Leadership",
+      "title_pt": "Presidência no IEEE",
+      "title_en": "IEEE Presidency",
+      "description_pt": "Student Branch e TISP: equipes voluntárias, prazos reais e articulação com instituições parceiras. Liderança que funciona sem cargo para impor — só com credibilidade.",
+      "description_en": "Student Branch and TISP: volunteer teams, real deadlines and partnerships with institutions. Leadership that works without a title to enforce it — credibility only.",
+      "featured": true
+    },
+    {
+      "order": 3,
+      "kicker_pt": "Comunidade",
+      "kicker_en": "Community",
+      "title_pt": "Women in Engineering",
+      "title_en": "Women in Engineering",
+      "description_pt": "Iniciativas para ampliar a presença de mulheres na engenharia e na computação. Não é pauta de ocasião: é causa que sustento com trabalho.",
+      "description_en": "Initiatives to expand women's presence in engineering and computing. Not a seasonal talking point: a cause I sustain with work.",
+      "featured": false
+    },
+    {
+      "order": 4,
+      "kicker_pt": "Escrita",
+      "kicker_en": "Writing",
+      "title_pt": "Crônicas de tecnologia",
+      "title_en": "Tech chronicles",
+      "description_pt": "Textos sobre o cotidiano de produto e desenvolvimento. Quem escreve bem, especifica bem — comunicação clara é parte do trabalho, dentro e fora da sprint.",
+      "description_en": "Writing about the daily reality of product and development. People who write well, specify well — clear communication is part of the job, in and out of the sprint.",
+      "featured": false
+    }
+  ]
+}

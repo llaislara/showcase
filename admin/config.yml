@@ -1,0 +1,357 @@
+# Decap CMS — portfólio Technical Product Owner (GitHub Pages)
+# no Cloudflare (código em worker/oauth-proxy.js). Sem isso o login não funciona.
+backend:
+  name: github
+  repo: llaislara/showcase
+  branch: main
+  base_url: https://portfolio-cms-auth.llaislara.workers.dev
+  auth_endpoint: auth
+
+locale: pt
+site_url: https://llaislara.github.io/showcase/
+display_url: https://llaislara.github.io/showcase/
+logo_url: ""
+
+media_folder: uploads
+public_folder: /showcase/uploads
+
+collections:
+  - name: cases
+    label: "Cases de produto"
+    files:
+      - name: cases_file
+        label: "Cases de produto"
+        file: content/cases.json
+        summary: "{{fields.title_pt}}"
+        fields:
+          - label: "Itens"
+            name: items
+            widget: list
+            summary: "{{fields.title_pt}}"
+            fields:
+              - {label: "Ordem", name: order, widget: number, value_type: int, required: true}
+              - {label: "Rótulo (PT)", name: kicker_pt, widget: string, required: false}
+              - {label: "Rótulo (EN)", name: kicker_en, widget: string, required: false}
+              - {label: "Título (PT)", name: title_pt, widget: string, required: false}
+              - {label: "Título (EN)", name: title_en, widget: string, required: false}
+              - {label: "Contexto (PT)", name: context_pt, widget: string, required: false}
+              - {label: "Contexto (EN)", name: context_en, widget: string, required: false}
+              - {label: "Problema (PT)", name: problem_pt, widget: text, required: false}
+              - {label: "Problema (EN)", name: problem_en, widget: text, required: false}
+              - {label: "Decisões (PT)", name: decisions_pt, widget: text, required: false}
+              - {label: "Decisões (EN)", name: decisions_en, widget: text, required: false}
+              - {label: "Resultado (PT)", name: outcome_pt, widget: text, required: false}
+              - {label: "Resultado (EN)", name: outcome_en, widget: text, required: false}
+              - {label: "Tags (PT)", name: tags_pt, widget: list, required: false}
+              - {label: "Tags (EN)", name: tags_en, widget: list, required: false}
+              - {label: "URL do link", name: link_url, widget: string, required: false}
+              - {label: "Texto do link (PT)", name: link_label_pt, widget: string, required: false}
+              - {label: "Texto do link (EN)", name: link_label_en, widget: string, required: false}
+              - {label: "Imagem", name: image, widget: image, required: false}
+  - name: projects
+    label: "Projetos de desenvolvimento"
+    files:
+      - name: projects_file
+        label: "Projetos de desenvolvimento"
+        file: content/projects.json
+        summary: "{{fields.name_pt}}"
+        fields:
+          - label: "Itens"
+            name: items
+            widget: list
+            summary: "{{fields.name_pt}}"
+            fields:
+              - {label: "Ordem", name: order, widget: number, value_type: int, required: true}
+              - {label: "Nome (PT)", name: name_pt, widget: string, required: false}
+              - {label: "Nome (EN)", name: name_en, widget: string, required: false}
+              - {label: "Descrição (PT)", name: description_pt, widget: text, required: false}
+              - {label: "Descrição (EN)", name: description_en, widget: text, required: false}
+              - {label: "Stack", name: stack, widget: string, required: false}
+              - {label: "URL do link", name: link_url, widget: string, required: false}
+              - {label: "Imagem", name: image, widget: image, required: false}
+  - name: experience
+    label: "Experiências"
+    files:
+      - name: experience_file
+        label: "Experiências"
+        file: content/experience.json
+        summary: "{{fields.title_pt}}"
+        fields:
+          - label: "Itens"
+            name: items
+            widget: list
+            summary: "{{fields.title_pt}}"
+            fields:
+              - {label: "Ordem", name: order, widget: number, value_type: int, required: true}
+              - {label: "Período (PT)", name: when_pt, widget: string, required: false}
+              - {label: "Período (EN)", name: when_en, widget: string, required: false}
+              - {label: "Cargo/título (PT)", name: title_pt, widget: string, required: false}
+              - {label: "Cargo/título (EN)", name: title_en, widget: string, required: false}
+              - {label: "Onde/contexto (PT)", name: where_pt, widget: string, required: false}
+              - {label: "Onde/contexto (EN)", name: where_en, widget: string, required: false}
+              - {label: "Descrição (PT)", name: description_pt, widget: text, required: false}
+              - {label: "Descrição (EN)", name: description_en, widget: text, required: false}
+              - {label: "Nota (PT)", name: note_pt, widget: string, required: false}
+              - {label: "Nota (EN)", name: note_en, widget: string, required: false}
+  - name: publications
+    label: "Publicações e liderança"
+    files:
+      - name: publications_file
+        label: "Publicações e liderança"
+        file: content/publications.json
+        summary: "{{fields.title_pt}}"
+        fields:
+          - label: "Itens"
+            name: items
+            widget: list
+            summary: "{{fields.title_pt}}"
+            fields:
+              - {label: "Ordem", name: order, widget: number, value_type: int, required: true}
+              - {label: "Rótulo (PT)", name: kicker_pt, widget: string, required: false}
+              - {label: "Rótulo (EN)", name: kicker_en, widget: string, required: false}
+              - {label: "Título (PT)", name: title_pt, widget: string, required: false}
+              - {label: "Título (EN)", name: title_en, widget: string, required: false}
+              - {label: "Descrição (PT)", name: description_pt, widget: text, required: false}
+              - {label: "Descrição (EN)", name: description_en, widget: text, required: false}
+              - {label: "Destaque", name: featured, widget: boolean, required: false}
+  - name: textos
+    label: "Textos do site e currículo"
+    files:
+      - name: site_pt
+        label: "Textos do site (PT)"
+        file: content/site.pt.json
+        fields:
+          - {label: "navAbout", name: navAbout, widget: string, required: false}
+          - {label: "navJourney", name: navJourney, widget: string, required: false}
+          - {label: "navContact", name: navContact, widget: string, required: false}
+          - {label: "status", name: status, widget: text, required: false}
+          - {label: "heroTitle", name: heroTitle, widget: string, required: false}
+          - {label: "heroSub", name: heroSub, widget: text, required: false}
+          - {label: "btnCases", name: btnCases, widget: string, required: false}
+          - {label: "btnDev", name: btnDev, widget: string, required: false}
+          - {label: "stat1", name: stat1, widget: string, required: false}
+          - {label: "stat2", name: stat2, widget: string, required: false}
+          - {label: "unitFronts", name: unitFronts, widget: string, required: false}
+          - {label: "stat3", name: stat3, widget: string, required: false}
+          - {label: "stat4", name: stat4, widget: string, required: false}
+          - {label: "backlogPrio", name: backlogPrio, widget: string, required: false}
+          - {label: "userStories", name: userStories, widget: string, required: false}
+          - {label: "acceptance", name: acceptance, widget: string, required: false}
+          - {label: "apisInt", name: apisInt, widget: string, required: false}
+          - {label: "sysArch", name: sysArch, widget: string, required: false}
+          - {label: "govtech", name: govtech, widget: string, required: false}
+          - {label: "aboutTitle", name: aboutTitle, widget: string, required: false}
+          - {label: "aboutLead", name: aboutLead, widget: text, required: false}
+          - {label: "aboutP2", name: aboutP2, widget: text, required: false}
+          - {label: "aboutP3", name: aboutP3, widget: text, required: false}
+          - {label: "arch", name: arch, widget: string, required: false}
+          - {label: "specTitle", name: specTitle, widget: string, required: false}
+          - {label: "dtRole", name: dtRole, widget: string, required: false}
+          - {label: "dtOrg", name: dtOrg, widget: string, required: false}
+          - {label: "dtBase", name: dtBase, widget: string, required: false}
+          - {label: "dtDomain", name: dtDomain, widget: string, required: false}
+          - {label: "ddDomain", name: ddDomain, widget: string, required: false}
+          - {label: "dtEdu", name: dtEdu, widget: string, required: false}
+          - {label: "ddEdu", name: ddEdu, widget: string, required: false}
+          - {label: "dtLead", name: dtLead, widget: string, required: false}
+          - {label: "ddLead", name: ddLead, widget: string, required: false}
+          - {label: "dtAvail", name: dtAvail, widget: string, required: false}
+          - {label: "ddAvail", name: ddAvail, widget: string, required: false}
+          - {label: "casesSub", name: casesSub, widget: text, required: false}
+          - {label: "lblProblem", name: lblProblem, widget: string, required: false}
+          - {label: "lblDecisions", name: lblDecisions, widget: string, required: false}
+          - {label: "lblOutcome", name: lblOutcome, widget: string, required: false}
+          - {label: "howTitle", name: howTitle, widget: string, required: false}
+          - {label: "howSub", name: howSub, widget: text, required: false}
+          - {label: "stepDef", name: stepDef, widget: string, required: false}
+          - {label: "s2p", name: s2p, widget: text, required: false}
+          - {label: "stepPrio", name: stepPrio, widget: string, required: false}
+          - {label: "s3p", name: s3p, widget: text, required: false}
+          - {label: "stepFeas", name: stepFeas, widget: string, required: false}
+          - {label: "s4p", name: s4p, widget: text, required: false}
+          - {label: "stepVal", name: stepVal, widget: string, required: false}
+          - {label: "s5p", name: s5p, widget: text, required: false}
+          - {label: "s1p", name: s1p, widget: text, required: false}
+          - {label: "journeyTitle", name: journeyTitle, widget: string, required: false}
+          - {label: "devTitle", name: devTitle, widget: string, required: false}
+          - {label: "devSub", name: devSub, widget: text, required: false}
+          - {label: "devH3", name: devH3, widget: string, required: false}
+          - {label: "devP1", name: devP1, widget: text, required: false}
+          - {label: "devP2", name: devP2, widget: text, required: false}
+          - {label: "codeImpact", name: codeImpact, widget: string, required: false}
+          - {label: "codeFeas", name: codeFeas, widget: string, required: false}
+          - {label: "codeComment", name: codeComment, widget: string, required: false}
+          - {label: "devProjects", name: devProjects, widget: string, required: false}
+          - {label: "stackBack", name: stackBack, widget: string, required: false}
+          - {label: "stackEng", name: stackEng, widget: string, required: false}
+          - {label: "chipMicro", name: chipMicro, widget: string, required: false}
+          - {label: "chipArchFe", name: chipArchFe, widget: string, required: false}
+          - {label: "devCtaT", name: devCtaT, widget: string, required: false}
+          - {label: "devCtaP", name: devCtaP, widget: text, required: false}
+          - {label: "pubTitle", name: pubTitle, widget: string, required: false}
+          - {label: "nextStep", name: nextStep, widget: string, required: false}
+          - {label: "contactTitle", name: contactTitle, widget: string, required: false}
+          - {label: "contactP", name: contactP, widget: text, required: false}
+          - {label: "btnLinkedin", name: btnLinkedin, widget: string, required: false}
+          - {label: "btnResume", name: btnResume, widget: string, required: false}
+          - {label: "stat1num", name: stat1num, widget: string, required: false}
+          - {label: "ddOrg", name: ddOrg, widget: string, required: false}
+          - {label: "backTop", name: backTop, widget: string, required: false}
+      - name: site_en
+        label: "Textos do site (EN)"
+        file: content/site.en.json
+        fields:
+          - {label: "navAbout", name: navAbout, widget: string, required: false}
+          - {label: "navJourney", name: navJourney, widget: string, required: false}
+          - {label: "navContact", name: navContact, widget: string, required: false}
+          - {label: "status", name: status, widget: text, required: false}
+          - {label: "heroTitle", name: heroTitle, widget: string, required: false}
+          - {label: "heroSub", name: heroSub, widget: text, required: false}
+          - {label: "btnCases", name: btnCases, widget: string, required: false}
+          - {label: "btnDev", name: btnDev, widget: string, required: false}
+          - {label: "stat1", name: stat1, widget: string, required: false}
+          - {label: "stat2", name: stat2, widget: string, required: false}
+          - {label: "unitFronts", name: unitFronts, widget: string, required: false}
+          - {label: "stat3", name: stat3, widget: string, required: false}
+          - {label: "stat4", name: stat4, widget: string, required: false}
+          - {label: "backlogPrio", name: backlogPrio, widget: string, required: false}
+          - {label: "userStories", name: userStories, widget: string, required: false}
+          - {label: "acceptance", name: acceptance, widget: string, required: false}
+          - {label: "apisInt", name: apisInt, widget: string, required: false}
+          - {label: "sysArch", name: sysArch, widget: string, required: false}
+          - {label: "govtech", name: govtech, widget: string, required: false}
+          - {label: "aboutTitle", name: aboutTitle, widget: string, required: false}
+          - {label: "aboutLead", name: aboutLead, widget: text, required: false}
+          - {label: "aboutP2", name: aboutP2, widget: text, required: false}
+          - {label: "aboutP3", name: aboutP3, widget: text, required: false}
+          - {label: "arch", name: arch, widget: string, required: false}
+          - {label: "specTitle", name: specTitle, widget: string, required: false}
+          - {label: "dtRole", name: dtRole, widget: string, required: false}
+          - {label: "dtOrg", name: dtOrg, widget: string, required: false}
+          - {label: "dtBase", name: dtBase, widget: string, required: false}
+          - {label: "dtDomain", name: dtDomain, widget: string, required: false}
+          - {label: "ddDomain", name: ddDomain, widget: string, required: false}
+          - {label: "dtEdu", name: dtEdu, widget: string, required: false}
+          - {label: "ddEdu", name: ddEdu, widget: string, required: false}
+          - {label: "dtLead", name: dtLead, widget: string, required: false}
+          - {label: "ddLead", name: ddLead, widget: string, required: false}
+          - {label: "dtAvail", name: dtAvail, widget: string, required: false}
+          - {label: "ddAvail", name: ddAvail, widget: string, required: false}
+          - {label: "casesSub", name: casesSub, widget: text, required: false}
+          - {label: "lblProblem", name: lblProblem, widget: string, required: false}
+          - {label: "lblDecisions", name: lblDecisions, widget: string, required: false}
+          - {label: "lblOutcome", name: lblOutcome, widget: string, required: false}
+          - {label: "howTitle", name: howTitle, widget: string, required: false}
+          - {label: "howSub", name: howSub, widget: text, required: false}
+          - {label: "stepDef", name: stepDef, widget: string, required: false}
+          - {label: "s2p", name: s2p, widget: text, required: false}
+          - {label: "stepPrio", name: stepPrio, widget: string, required: false}
+          - {label: "s3p", name: s3p, widget: text, required: false}
+          - {label: "stepFeas", name: stepFeas, widget: string, required: false}
+          - {label: "s4p", name: s4p, widget: text, required: false}
+          - {label: "stepVal", name: stepVal, widget: string, required: false}
+          - {label: "s5p", name: s5p, widget: text, required: false}
+          - {label: "s1p", name: s1p, widget: text, required: false}
+          - {label: "journeyTitle", name: journeyTitle, widget: string, required: false}
+          - {label: "devTitle", name: devTitle, widget: string, required: false}
+          - {label: "devSub", name: devSub, widget: text, required: false}
+          - {label: "devH3", name: devH3, widget: string, required: false}
+          - {label: "devP1", name: devP1, widget: text, required: false}
+          - {label: "devP2", name: devP2, widget: text, required: false}
+          - {label: "codeImpact", name: codeImpact, widget: string, required: false}
+          - {label: "codeFeas", name: codeFeas, widget: string, required: false}
+          - {label: "codeComment", name: codeComment, widget: string, required: false}
+          - {label: "devProjects", name: devProjects, widget: string, required: false}
+          - {label: "stackBack", name: stackBack, widget: string, required: false}
+          - {label: "stackEng", name: stackEng, widget: string, required: false}
+          - {label: "chipMicro", name: chipMicro, widget: string, required: false}
+          - {label: "chipArchFe", name: chipArchFe, widget: string, required: false}
+          - {label: "devCtaT", name: devCtaT, widget: string, required: false}
+          - {label: "devCtaP", name: devCtaP, widget: text, required: false}
+          - {label: "pubTitle", name: pubTitle, widget: string, required: false}
+          - {label: "nextStep", name: nextStep, widget: string, required: false}
+          - {label: "contactTitle", name: contactTitle, widget: string, required: false}
+          - {label: "contactP", name: contactP, widget: text, required: false}
+          - {label: "btnLinkedin", name: btnLinkedin, widget: string, required: false}
+          - {label: "btnResume", name: btnResume, widget: string, required: false}
+          - {label: "stat1num", name: stat1num, widget: string, required: false}
+          - {label: "ddOrg", name: ddOrg, widget: string, required: false}
+          - {label: "backTop", name: backTop, widget: string, required: false}
+      - name: resume_pt
+        label: "Currículo (PT)"
+        file: content/resume.pt.json
+        fields:
+          - {label: "cvTitle", name: cvTitle, widget: string, required: false}
+          - {label: "cvSub", name: cvSub, widget: text, required: false}
+          - {label: "cvSummary", name: cvSummary, widget: text, required: false}
+          - {label: "btnDownload", name: btnDownload, widget: string, required: false}
+          - {label: "btnCopy", name: btnCopy, widget: string, required: false}
+          - {label: "rHeadline", name: rHeadline, widget: text, required: false}
+          - {label: "rSummary", name: rSummary, widget: string, required: false}
+          - {label: "rP1", name: rP1, widget: text, required: false}
+          - {label: "rP2", name: rP2, widget: text, required: false}
+          - {label: "rSkills", name: rSkills, widget: string, required: false}
+          - {label: "rSkillsList", name: rSkillsList, widget: text, required: false}
+          - {label: "rExp", name: rExp, widget: string, required: false}
+          - {label: "rJob2", name: rJob2, widget: string, required: false}
+          - {label: "rJob3", name: rJob3, widget: string, required: false}
+          - {label: "rl1", name: rl1, widget: text, required: false}
+          - {label: "rl2", name: rl2, widget: text, required: false}
+          - {label: "rl3", name: rl3, widget: string, required: false}
+          - {label: "rl4", name: rl4, widget: text, required: false}
+          - {label: "rl5", name: rl5, widget: text, required: false}
+          - {label: "rl6", name: rl6, widget: text, required: false}
+          - {label: "rl7", name: rl7, widget: text, required: false}
+          - {label: "rl8", name: rl8, widget: string, required: false}
+          - {label: "rl9", name: rl9, widget: text, required: false}
+          - {label: "rl10", name: rl10, widget: text, required: false}
+          - {label: "rl11", name: rl11, widget: text, required: false}
+          - {label: "rl12", name: rl12, widget: text, required: false}
+          - {label: "rl13", name: rl13, widget: string, required: false}
+          - {label: "rl14", name: rl14, widget: string, required: false}
+          - {label: "rl15", name: rl15, widget: text, required: false}
+          - {label: "rl16", name: rl16, widget: string, required: false}
+          - {label: "rLeadPub", name: rLeadPub, widget: string, required: false}
+          - {label: "rEdu", name: rEdu, widget: string, required: false}
+          - {label: "rEdge", name: rEdge, widget: string, required: false}
+          - {label: "rEdgeP", name: rEdgeP, widget: text, required: false}
+          - {label: "rJob1", name: rJob1, widget: string, required: false}
+      - name: resume_en
+        label: "Currículo (EN)"
+        file: content/resume.en.json
+        fields:
+          - {label: "cvTitle", name: cvTitle, widget: string, required: false}
+          - {label: "cvSub", name: cvSub, widget: text, required: false}
+          - {label: "cvSummary", name: cvSummary, widget: text, required: false}
+          - {label: "btnDownload", name: btnDownload, widget: string, required: false}
+          - {label: "btnCopy", name: btnCopy, widget: string, required: false}
+          - {label: "rHeadline", name: rHeadline, widget: text, required: false}
+          - {label: "rSummary", name: rSummary, widget: string, required: false}
+          - {label: "rP1", name: rP1, widget: text, required: false}
+          - {label: "rP2", name: rP2, widget: text, required: false}
+          - {label: "rSkills", name: rSkills, widget: string, required: false}
+          - {label: "rSkillsList", name: rSkillsList, widget: text, required: false}
+          - {label: "rExp", name: rExp, widget: string, required: false}
+          - {label: "rJob2", name: rJob2, widget: string, required: false}
+          - {label: "rJob3", name: rJob3, widget: string, required: false}
+          - {label: "rl1", name: rl1, widget: text, required: false}
+          - {label: "rl2", name: rl2, widget: text, required: false}
+          - {label: "rl3", name: rl3, widget: string, required: false}
+          - {label: "rl4", name: rl4, widget: text, required: false}
+          - {label: "rl5", name: rl5, widget: text, required: false}
+          - {label: "rl6", name: rl6, widget: text, required: false}
+          - {label: "rl7", name: rl7, widget: text, required: false}
+          - {label: "rl8", name: rl8, widget: string, required: false}
+          - {label: "rl9", name: rl9, widget: text, required: false}
+          - {label: "rl10", name: rl10, widget: string, required: false}
+          - {label: "rl11", name: rl11, widget: text, required: false}
+          - {label: "rl12", name: rl12, widget: text, required: false}
+          - {label: "rl13", name: rl13, widget: string, required: false}
+          - {label: "rl14", name: rl14, widget: string, required: false}
+          - {label: "rl15", name: rl15, widget: string, required: false}
+          - {label: "rl16", name: rl16, widget: string, required: false}
+          - {label: "rLeadPub", name: rLeadPub, widget: string, required: false}
+          - {label: "rEdu", name: rEdu, widget: string, required: false}
+          - {label: "rEdge", name: rEdge, widget: string, required: false}
+          - {label: "rEdgeP", name: rEdgeP, widget: text, required: false}
+          - {label: "rJob1", name: rJob1, widget: string, required: false}

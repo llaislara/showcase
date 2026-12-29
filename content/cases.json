@@ -1,0 +1,91 @@
+{
+  "items": [
+    {
+      "order": 1,
+      "kicker_pt": "Case 01 — exemplo selecionado",
+      "kicker_en": "Case 01 — selected example",
+      "title_pt": "Plataforma de gestão de jornada de programa público",
+      "title_en": "Journey-management platform for a public program",
+      "context_pt": "produto em produção<br>saúde e setor público · gestão de jornada",
+      "context_en": "product in production<br>health &amp; public sector · journey management",
+      "problem_pt": "A jornada dos participantes de um programa público era acompanhada em controles manuais e informação dispersa. Sem visão consolidada, a operação perdia rastreabilidade — e gastava seu tempo conferindo, em vez de gerir.",
+      "problem_en": "The journey of participants in a public program was tracked through manual controls and scattered information. Without a consolidated view, operations lost traceability — and spent their time double-checking instead of managing.",
+      "decisions_pt": "Conduzi o discovery com quem opera o projeto, traduzi as regras do programa em <strong>histórias e critérios de aceite</strong> à prova de ambiguidade e sequenciei o backlog por impacto operacional: primeiro o núcleo de acompanhamento, depois governança e transparência. Cada release, um problema a menos.",
+      "decisions_en": "I led discovery with the people who run the project, translated the program's rules into <strong>stories and acceptance criteria</strong> built to leave no ambiguity, and sequenced the backlog by operational impact: tracking core first, then governance and transparency. Every release, one problem less.",
+      "outcome_pt": "Jornada centralizada em um único sistema, com histórico, rastreabilidade e governança dos dados. O case foi <strong>reconhecido em publicação oficial do Governo da Bahia</strong>, que me cita nominalmente como product owner do sistema. Prova pública, não promessa.",
+      "outcome_en": "The journey centralized in a single system, with history, traceability and data governance. The case was <strong>recognized in an official Government of Bahia publication</strong>, citing me by name as the system's product owner. Public proof, not a promise.",
+      "tags_pt": [
+        "backlog",
+        "regras de negócio",
+        "governança de dados"
+      ],
+      "tags_en": [
+        "backlog",
+        "business rules",
+        "data governance"
+      ],
+      "link_url": "http://www.ba.gov.br/saude/noticias/2026/05/21/sistema-desenvolvido-pela-fesf-sus-moderniza-gestao-digital-do-projeto-primeiro-emprego",
+      "link_label_pt": "Publicação oficial",
+      "link_label_en": "Official publication",
+      "image": ""
+    },
+    {
+      "order": 2,
+      "kicker_pt": "Case 02",
+      "kicker_en": "Case 02",
+      "title_pt": "Sistema de recrutamento e seleção",
+      "title_en": "Recruitment &amp; selection system",
+      "context_pt": "produto em produção<br>digitalização de processo",
+      "context_en": "product in production<br>process digitization",
+      "problem_pt": "Processos seletivos com múltiplas etapas, documentos e prazos viviam em controles manuais: retrabalho para a equipe, opacidade para quem aguardava o resultado e risco em cada conferência.",
+      "problem_en": "Selection processes with multiple stages, documents and deadlines lived in manual controls: rework for the team, opacity for candidates awaiting results, and risk in every manual check.",
+      "decisions_pt": "Mapeei o fluxo ponta a ponta com as áreas envolvidas e ataquei primeiro os pontos de maior atrito — digitalizar tudo de uma vez é como projetos morrem. As <strong>regras de seleção</strong> receberam refinamento obsessivo: em processo seletivo público, um erro de regra não é um bug, é um risco jurídico.",
+      "decisions_en": "I mapped the flow end to end with every area involved and attacked the highest-friction points first — digitizing everything at once is how projects die. The <strong>selection rules</strong> got obsessive refinement: in a public selection process, a rule error isn't a bug, it's a legal risk.",
+      "outcome_pt": "Fluxos organizados e auditáveis, fim dos controles paralelos e status claro para equipe e candidatos em cada etapa. Processo seletivo com a seriedade que ele exige.",
+      "outcome_en": "Organized, auditable flows, an end to parallel controls, and clear status for staff and candidates at every stage. A selection process with the seriousness it demands.",
+      "tags_pt": [
+        "discovery",
+        "ux de fluxo",
+        "conformidade"
+      ],
+      "tags_en": [
+        "discovery",
+        "flow UX",
+        "compliance"
+      ],
+      "link_url": "",
+      "link_label_pt": "",
+      "link_label_en": "",
+      "image": ""
+    },
+    {
+      "order": 3,
+      "kicker_pt": "Case 03",
+      "kicker_en": "Case 03",
+      "title_pt": "Portal de acesso rápido",
+      "title_en": "Quick-access portal",
+      "context_pt": "produto em produção<br>portal interno · integrações",
+      "context_en": "product in production<br>internal portal · integrations",
+      "problem_pt": "Operações institucionais complexas acumulam diversos sistemas internos, cada um com sua própria porta e sua própria autenticação. Fricção diária para todo mundo — e ferramentas que ninguém descobria.",
+      "problem_en": "Complex institutional operations accumulate several internal systems, each with its own door and its own authentication. Daily friction for everyone — and tools nobody discovered.",
+      "decisions_pt": "Em vez de criar mais uma credencial, reaproveitamos o <strong>microsserviço de autenticação existente</strong>: um ponto único de entrada, integrado a todos os sistemas. A decisão tecnicamente correta foi também a melhor experiência de uso — é esse o tipo de decisão que eu tomo.",
+      "decisions_en": "Instead of creating yet another credential, we reused the <strong>existing authentication microservice</strong>: a single entry point, integrated across every system. The technically correct decision was also the best user experience — that's the kind of decision I make.",
+      "outcome_pt": "Um login. Todos os sistemas. Acesso simplificado para as equipes e uma base de integração reutilizável para cada produto interno que vier depois.",
+      "outcome_en": "One login. Every system. Simplified access for teams and a reusable integration base for every internal product that comes next.",
+      "tags_pt": [
+        "microsserviços",
+        "autenticação",
+        "produto interno"
+      ],
+      "tags_en": [
+        "microservices",
+        "authentication",
+        "internal product"
+      ],
+      "link_url": "",
+      "link_label_pt": "",
+      "link_label_en": "",
+      "image": ""
+    }
+  ]
+}

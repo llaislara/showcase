@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "order": 1,
+      "when_pt": "2025 — atual",
+      "when_en": "2025 — present",
+      "title_pt": "Technical Product Owner",
+      "title_en": "Technical Product Owner",
+      "where_pt": "produtos digitais · saúde e setor público",
+      "where_en": "digital products · health &amp; public sector",
+      "description_pt": "Respondo por <strong>diversos produtos em produção</strong> — entre eles uma plataforma de gestão de jornada de programa público, soluções de <strong>recrutamento e seleção</strong>, portais internos e outros sistemas que sustentam operações institucionais complexas. Discovery, backlog, refinamento técnico-funcional e validação em produção — o ciclo completo, sob minha condução.",
+      "description_en": "I own <strong>multiple products in production</strong> — including a journey-management platform for a public program, <strong>recruitment &amp; selection</strong> solutions, internal portals and other systems sustaining complex institutional operations. Discovery, backlog, technical-functional refinement and production validation — the full cycle, under my leadership.",
+      "note_pt": "",
+      "note_en": ""
+    },
+    {
+      "order": 2,
+      "when_pt": "etapa anterior",
+      "when_en": "previous chapter",
+      "title_pt": "Desenvolvedora Front-end",
+      "title_en": "Front-end Developer",
+      "where_pt": "produtos institucionais · React · TypeScript",
+      "where_en": "institutional products · React · TypeScript",
+      "description_pt": "Interfaces de sistemas institucionais em produção e definição dos <strong>padrões de arquitetura front-end</strong> que o time adotou. Contribuí para o portal de acesso rápido integrado ao microsserviço de autenticação e para ideias do serviço de precificação que apoiaram a conquista de novos contratos. Mesmo como dev, eu já pensava como produto.",
+      "description_en": "Interfaces for institutional systems in production and the <strong>front-end architecture standards</strong> the team adopted. I contributed to the quick-access portal integrated with the authentication microservice and to pricing-service ideas that helped win new contracts. Even as a developer, I already thought like product.",
+      "note_pt": "→ detalhes na <a href=\"#dev\">seção de desenvolvimento</a>",
+      "note_en": "→ details in the <a href=\"#dev\">development section</a>"
+    },
+    {
+      "order": 3,
+      "when_pt": "2023 — 2025",
+      "when_en": "2023 — 2025",
+      "title_pt": "Desenvolvedora de Sistemas",
+      "title_en": "Systems Developer",
+      "where_pt": "PHP/Laravel · Java · Oracle · MySQL",
+      "where_en": "PHP/Laravel · Java · Oracle · MySQL",
+      "description_pt": "Sistemas web e corporativos com regras de negócio complexas, modelagem de dados e manutenção de legado. A escola prática — e implacável — de como software institucional realmente se comporta.",
+      "description_en": "Web and corporate systems with complex business rules, data modeling and legacy maintenance. The practical — and unforgiving — school of how institutional software really behaves.",
+      "note_pt": "",
+      "note_en": ""
+    },
+    {
+      "order": 4,
+      "when_pt": "UEFS",
+      "when_en": "UEFS",
+      "title_pt": "Liderança no IEEE",
+      "title_en": "IEEE Leadership",
+      "where_pt": "Student Branch · TISP · WIE",
+      "where_en": "Student Branch · TISP · WIE",
+      "description_pt": "<strong>Presidente do Student Branch e do TISP</strong>, com atuação no WIE (Women in Engineering). Liderei equipes voluntárias, programas educacionais e articulação institucional — gestão de verdade, sem autoridade formal para esconder atrás.",
+      "description_en": "<strong>President of the Student Branch and TISP</strong>, active in WIE (Women in Engineering). I led volunteer teams, educational programs and institutional partnerships — real management, with no formal authority to hide behind.",
+      "note_pt": "",
+      "note_en": ""
+    },
+    {
+      "order": 5,
+      "when_pt": "2021 — 2025",
+      "when_en": "2021 — 2025",
+      "title_pt": "Ciência da Computação",
+      "title_en": "Computer Science",
+      "where_pt": "UEFS · formação complementar em UX/UI (2022)",
+      "where_en": "UEFS · additional training in UX/UI (2022)",
+      "description_pt": "Bacharelado com liderança estudantil, extensão e pesquisa — mais a camada de UX/UI que hoje sustenta cada decisão de produto que tomo.",
+      "description_en": "A bachelor's degree with student leadership, outreach and research — plus the UX/UI layer that now underpins every product decision I make.",
+      "note_pt": "",
+      "note_en": ""
+    }
+  ]
+}
