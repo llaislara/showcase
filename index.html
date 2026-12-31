@@ -1,1202 +1,478 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="Laís Baptista — Technical Product Owner. Diversos produtos digitais em produção para saúde, setor público e operações institucionais complexas: discovery, backlog, APIs e arquitetura. Também desenvolvedora: React, TypeScript, PHP/Laravel e Java.">
-<link rel="icon" href="data:,">
-<title>Laís Baptista — Technical Product Owner</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laís Lara | Technical Product Manager</title>
+<meta name="description" content="Laís Lara — Technical Product Manager com experiência em estratégia de produto, liderança multidisciplinar e engenharia de software. Desde 2019, conecta Product Management, UX e tecnologia na construção e evolução de produtos digitais complexos, de SaaS a plataformas corporativas e sistemas críticos.">
+<meta property="og:title" content="Laís Lara | Technical Product Manager">
+<meta property="og:description" content="Transformo problemas complexos em produtos digitais que geram resultados. Product Strategy · Technical Leadership · Product Delivery.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://llaislara.github.io/showcase/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b4d2c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23f4f6ee' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#07090f; --bg-2:#0a0d16; --panel:#0d1120; --panel-2:#101627;
-  --ink:#eef1f9; --muted:#a7b0c4; --faint:#7e88a0;
-  --line:rgba(168,178,205,.16); --line-strong:rgba(168,178,205,.30);
-  --violet:#9d8cff; --violet-deep:#6d5df0; --violet-soft:rgba(157,140,255,.14);
-  --amber:#ffb86b; --cyan:#7dd8e6;
-  --radius:20px;
-  --font-display:"Archivo",system-ui,sans-serif;
-  --font-body:"IBM Plex Sans",system-ui,sans-serif;
-  --font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-*{box-sizing:border-box}
+:root{--bg:#eef1e6;--bg2:#f6f8f0;--card:#fdfefb;--ink:#17211a;--muted:#55645a;--green:#0b4d2c;--green2:#145c37;--soft:#e3edda;--soft2:#d7e6cb;--amber:#b45a12;--amber-soft:#f6e3cf;--line:#ccd8c2;--shadow:0 10px 30px rgba(20,60,35,.10);--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--bg);color:var(--ink);
-  font-family:var(--font-body);font-size:17px;line-height:1.65;
-  -webkit-font-smoothing:antialiased;overflow-x:clip;
-  transition:background .8s ease;
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:var(--soft2)}
+a{color:var(--green2)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.mono,.code,.badge,.chip,.stat-label,.kicker{font-family:"JetBrains Mono",monospace}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(246,248,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1560px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 20px}
+.logo{width:40px;height:40px;border-radius:9px;background:var(--green);color:#f4f6ee;display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:700;flex:none}
+.brand b{font-size:16px;display:block;line-height:1.15}
+.brand span{font-size:12.5px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--green);border-radius:99px;padding:3px 10px;font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:600}
+.pill i{width:7px;height:7px;border-radius:50%;background:#2e9e57;display:inline-block;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(46,158,87,.45)}50%{box-shadow:0 0 0 6px rgba(46,158,87,0)}}
+.top nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:9px 15px;font-weight:600;font-size:14px;text-decoration:none;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.primary{background:var(--green);border-color:var(--green);color:#f4f6ee}
+.btn.primary:hover{background:var(--green2)}
+/* hero */
+.hero{max-width:1560px;margin:auto;padding:44px 20px 8px;display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:start}
+.kicker{display:inline-block;background:var(--soft);color:var(--green);padding:5px 11px;border-radius:6px;font-size:12px;font-weight:700;letter-spacing:.06em}
+.kicker.amber{background:var(--amber-soft);color:var(--amber);margin-left:8px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(38px,4.6vw,66px);line-height:1.06;letter-spacing:-.01em;margin:20px 0 18px}
+.hero p.lead{font-size:17.5px;color:#33413a;max-width:62ch}
+.hero p.lead+p.lead{margin-top:12px;font-size:15.5px;color:var(--muted)}
+.hero-cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.hero-cta .btn{padding:13px 20px;font-size:15px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:18px;transition:transform .25s,box-shadow .25s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat-label{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.stat b{font-family:Fraunces,Georgia,serif;font-size:34px;color:var(--green);display:block;margin:4px 0 2px}
+.stat b.amber{color:var(--amber)}
+.stat span{font-size:13.5px;color:#3c4a40}
+/* board */
+.board-wrap{max-width:1560px;margin:auto;padding:26px 20px 10px}
+.filterbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--line)}
+.filterbar .flabel{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--muted);margin-right:4px}
+.fbtn{border:1px solid var(--line);background:transparent;border-radius:99px;padding:7px 15px;font:600 13.5px Inter,sans-serif;cursor:pointer;color:var(--ink);transition:all .2s}
+.fbtn:hover{background:var(--soft)}
+.fbtn.active{background:var(--green);color:#f4f6ee;border-color:var(--green)}
+.board-note{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--muted)}
+.mtabs{display:none;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+.mtabs::-webkit-scrollbar{display:none}
+.mtab{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;font:600 13px Inter,sans-serif;cursor:pointer}
+.mtab.active{background:var(--green);color:#f4f6ee;border-color:var(--green)}
+.board{display:flex;gap:18px;overflow-x:auto;padding:6px 2px 22px;scroll-snap-type:x proximity;scrollbar-color:var(--soft2) transparent}
+.col{flex:0 0 322px;scroll-snap-align:start;background:rgba(253,254,251,.45);border:1px solid var(--line);border-radius:18px;padding:14px;transition:opacity .35s,transform .35s}
+.col-head{display:flex;align-items:center;gap:8px;padding:2px 4px 12px}
+.col-head h2{font-size:16.5px;font-weight:700}
+.col-head .dot{width:9px;height:9px;border-radius:50%;flex:none}
+.col-head .count{margin-left:auto;border:1px solid var(--line);border-radius:7px;padding:1px 8px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted);background:var(--card)}
+.col-cards{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;cursor:pointer;transition:transform .22s,box-shadow .22s,border-color .22s,opacity .3s;will-change:transform}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#a9c296}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+.code{background:var(--soft);color:var(--green);font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:5px;letter-spacing:.04em}
+.badge{font-size:11.5px;color:var(--muted)}
+.card h3{font-size:17px;line-height:1.3;margin-bottom:7px}
+.card p{font-size:14px;color:#3c4a40}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{background:var(--soft);color:var(--green);font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:6px}
+.open-hint{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;color:var(--green2);opacity:0;transform:translateX(-4px);transition:all .22s}
+.card:hover .open-hint,.card:focus-visible .open-hint{opacity:1;transform:none}
+.card.dim{opacity:.18;pointer-events:none;transform:scale(.985)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+/* sections */
+.section{max-width:1180px;margin:auto;padding:52px 20px 10px}
+.sec-kicker{font-family:"JetBrains Mono",monospace;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--amber);text-transform:uppercase}
+.section h2.big{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,3.4vw,44px);font-weight:600;margin:10px 0 12px;line-height:1.12}
+.section .sub{color:var(--muted);max-width:72ch;font-size:16px}
+.pub-group{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-top:18px}
+.pub-group h3{font-family:Fraunces,Georgia,serif;font-size:22px;margin-bottom:8px}
+.pub-group p{color:#3c4a40;font-size:15px;margin:8px 0}
+ul.pubs{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:14px}
+ul.pubs li{font-size:14.5px;color:#33413a;padding-left:18px;position:relative}
+ul.pubs li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;background:var(--amber)}
+ul.pubs a{font-weight:600;text-decoration:none;white-space:nowrap}
+ul.pubs a:hover{text-decoration:underline}
+/* contact */
+.contact{max-width:1560px;margin:auto;padding:56px 20px 30px;display:grid;grid-template-columns:1.3fr 1fr;gap:36px}
+.contact h2{font-family:Fraunces,Georgia,serif;font-size:clamp(32px,3.6vw,50px);font-weight:600;line-height:1.12;margin:12px 0 14px}
+.contact p{color:#3c4a40;max-width:62ch}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.contact-card h3{font-family:Fraunces,Georgia,serif;font-size:24px;margin-bottom:16px}
+.cc-label{font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-top:16px}
+.cc-label:first-of-type{margin-top:0}
+.contact-card a.mail{font-size:17px;font-weight:600;text-decoration:none}
+.contact-card a.mail:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);margin-top:20px}
+.foot-in{max-width:1560px;margin:auto;padding:22px 20px 34px;display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+.foot-in b{font-size:15px} .foot-in span{color:var(--muted);font-size:13.5px}
+.foot-in nav{margin-left:auto;display:flex;gap:18px}
+.foot-in a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
+.foot-in a:hover{color:var(--green2);text-decoration:underline}
+/* modal */
+.overlay{position:fixed;inset:0;background:rgba(24,36,27,.55);backdrop-filter:blur(3px);z-index:100;display:none;align-items:flex-start;justify-content:center;padding:4vh 16px;overflow-y:auto}
+.overlay.open{display:flex}
+.modal{background:var(--bg2);border-radius:20px;max-width:920px;width:100%;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:pop .32s cubic-bezier(.2,.9,.3,1.2);overflow:hidden}
+@keyframes pop{from{opacity:0;transform:translateY(26px) scale(.98)}to{opacity:1;transform:none}}
+.modal-head{display:flex;align-items:center;gap:10px;padding:16px 22px;border-bottom:1px solid var(--line);background:var(--bg)}
+.modal-head .spacer{flex:1}
+.icon-btn{width:38px;height:38px;border:1px solid var(--line);background:var(--card);border-radius:9px;font-size:17px;cursor:pointer;transition:all .18s}
+.icon-btn:hover{background:var(--soft);transform:translateY(-1px)}
+.modal-body{padding:28px 34px 8px}
+.modal-body .ctx{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.07em;color:var(--amber);text-transform:uppercase}
+.modal-body h2{font-family:Fraunces,Georgia,serif;font-size:clamp(27px,3.6vw,40px);font-weight:600;line-height:1.14;margin:10px 0 8px}
+.modal-body .desc{color:var(--muted);font-size:16px;max-width:68ch}
+.mmetrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0 6px}
+.mmetric{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:15px}
+.mmetric .stat-label{font-size:11px}
+.mmetric b{font-family:Fraunces,Georgia,serif;font-size:29px;color:var(--green);display:block;margin:2px 0}
+.mmetric span{font-size:13px;color:#3c4a40}
+.tabs{display:flex;gap:10px;margin:22px 0 0;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:transparent;border-radius:9px;padding:11px 18px;font:600 14.5px Inter,sans-serif;cursor:pointer;transition:all .2s}
+.tab.active{background:var(--green);color:#f4f6ee;border-color:var(--green)}
+.pane{padding:20px 0 26px;border-top:1px solid var(--line);margin-top:18px;animation:fadein .35s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pane h4{font-size:17px;margin:18px 0 8px} .pane h4:first-child{margin-top:0}
+.pane p{color:#33413a;margin:8px 0;font-size:15.5px}
+.pane ul{margin:8px 0 8px 20px;color:#33413a;font-size:15.5px;display:flex;flex-direction:column;gap:6px}
+.modal-foot{display:flex;align-items:center;gap:14px;padding:16px 34px 24px;border-top:1px solid var(--line);flex-wrap:wrap}
+.modal-foot .who{font-size:13.5px;color:var(--muted)}
+.modal-foot .btn{margin-left:auto}
+@media(max-width:900px){
+ .hero,.contact{grid-template-columns:1fr}
+ .brand span{display:none}
+ .top nav .btn:not(.primary){display:none}
+ .mtabs{display:flex}
+ .board{overflow:visible;flex-direction:column}
+ .col{flex:none;display:none}
+ .col.show{display:block;animation:fadein .35s ease}
+ .modal-body{padding:22px 20px 4px} .modal-foot{padding:14px 20px 20px}
+ .board-note{display:none}
 }
-body.dev-mode{background:#060b12}
-::selection{background:var(--violet);color:#0a0818}
-a{color:inherit}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1220px;margin:0 auto;padding:0 clamp(20px,4.5vw,56px)}
-section{padding:clamp(76px,10vw,128px) 0 0;scroll-margin-top:92px;position:relative}
-.mono{font-family:var(--font-mono)}
-h1,h2,h3,h4{font-family:var(--font-display);line-height:1.05;letter-spacing:-.02em;margin:0}
-
-/* ---------- ambient background (grid + aurora contida) ---------- */
-.ambient{position:fixed;inset:0;z-index:-2;overflow:hidden;background:
-  radial-gradient(900px 520px at 82% -10%,rgba(109,93,240,.20),transparent 62%),
-  radial-gradient(760px 480px at -12% 34%,rgba(125,216,230,.07),transparent 60%),
-  radial-gradient(680px 420px at 108% 78%,rgba(255,184,107,.06),transparent 60%),
-  linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 55%,var(--bg) 100%)}
-.ambient::before{content:"";position:absolute;inset:0;
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-  background-size:72px 72px;opacity:.34;
-  -webkit-mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%);
-          mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%)}
-#dots{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
-.cursor-glow{position:fixed;left:0;top:0;width:560px;height:560px;border-radius:50%;pointer-events:none;z-index:-1;
-  background:radial-gradient(circle,rgba(157,140,255,.10),transparent 62%);
-  transform:translate(-50%,-50%);transition:opacity .4s;opacity:0}
-
-/* ---------- nav ---------- */
-header{position:sticky;top:0;z-index:60;background:rgba(7,9,15,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
-.logo{font-family:var(--font-display);font-weight:800;font-size:1.08rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
-.logo em{font-style:normal;color:var(--violet)}
-.logo .role{display:block;font-family:var(--font-mono);font-weight:500;font-size:.62rem;letter-spacing:.18em;color:var(--faint);text-transform:uppercase;margin-top:1px}
-nav{display:flex;flex-wrap:wrap;gap:2px 4px;margin-left:auto;align-items:center}
-nav a{text-decoration:none;font-weight:500;font-size:.94rem;color:var(--muted);padding:9px 13px;border-radius:999px;min-height:42px;display:inline-flex;align-items:center;transition:color .18s,background .18s}
-nav a:hover{color:var(--ink);background:rgba(168,178,205,.09)}
-nav a.active{color:var(--ink);background:var(--violet-soft)}
-nav a.dev-link{font-family:var(--font-mono);font-size:.86rem;color:var(--cyan);border:1px solid rgba(125,216,230,.35)}
-nav a.dev-link:hover{background:rgba(125,216,230,.10);color:#bdeef6}
-nav a.cta{background:var(--ink);color:#0a0d16;font-weight:600;margin-left:6px}
-nav a.cta:hover{background:var(--violet);color:#0a0818}
-.lang-switch{display:inline-flex;border:1px solid var(--line-strong);border-radius:999px;padding:3px;margin-left:8px;background:rgba(16,22,39,.66)}
-.lang-switch button{appearance:none;border:0;background:transparent;color:var(--muted);font-family:var(--font-mono);font-weight:600;
-  font-size:.82rem;letter-spacing:.06em;padding:8px 15px;min-height:38px;border-radius:999px;cursor:pointer;transition:background .18s,color .18s}
-.lang-switch button:hover{color:var(--ink)}
-.lang-switch button[aria-pressed="true"]{background:var(--violet);color:#0d0a24}
-@media(max-width:860px){nav{margin-left:0}nav a{padding:8px 10px;font-size:.89rem}}
-
-/* ---------- buttons: magnetic + shine ---------- */
-.btn{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:13px 26px;border-radius:999px;
-  font-family:var(--font-body);font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;overflow:hidden;
-  border:1px solid var(--line-strong);color:var(--ink);background:rgba(16,22,39,.6);
-  transition:border-color .2s,background .2s;will-change:transform}
-.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.28) 50%,transparent 68%);
-  transform:translateX(-120%);transition:transform .65s ease;pointer-events:none}
-.btn:hover::after{transform:translateX(120%)}
-.btn:hover{border-color:var(--violet)}
-.btn .arr{transition:transform .2s}
-.btn:hover .arr{transform:translate(2px,-2px)}
-.btn.solid{background:linear-gradient(120deg,var(--violet-deep),var(--violet));border-color:transparent;color:#0d0a24}
-.btn.solid:hover{background:linear-gradient(120deg,var(--violet),#c0b4ff)}
-.btn.amber{background:linear-gradient(120deg,#f59e4c,var(--amber));border-color:transparent;color:#241203}
-
-/* ---------- hero ---------- */
-.hero{padding:clamp(64px,9vw,118px) 0 0;position:relative}
-.status{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:.8rem;letter-spacing:.08em;
-  color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:rgba(13,17,32,.66)}
-.status .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.55);animation:pulse 2.4s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.5)}70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
-.hero-name{font-family:var(--font-mono);font-size:clamp(.85rem,1.6vw,1rem);letter-spacing:.22em;text-transform:uppercase;color:var(--violet);margin:34px 0 14px;min-height:1.4em}
-.hero h1{font-size:clamp(2.9rem,8.2vw,6.4rem);font-weight:850;font-stretch:112%;max-width:12.5em;text-wrap:balance}
-.hero h1 .w{display:inline-block;opacity:0;transform:translateY(.55em);filter:blur(14px);
-  animation:blurReveal .95s cubic-bezier(.2,.65,.2,1) forwards;animation-delay:calc(var(--i)*110ms + 120ms)}
-@keyframes blurReveal{to{opacity:1;transform:none;filter:none}}
-.shiny{background:linear-gradient(110deg,var(--violet) 20%,#e6e0ff 42%,var(--amber) 58%,var(--violet) 80%);
-  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
-  animation:shineMove 5.5s ease-in-out infinite}
-/* Palavras divididas pelo split-text: o shine vai em cada palavra (span interno),
-   combinado com o blur reveal no mesmo elemento — background-clip:text no pai
-   não pinta através de filhos com transform/filter e as palavras somem. */
-.shiny.split{background:none;-webkit-background-clip:initial;background-clip:initial;color:inherit;animation:none}
-.hero h1 .w.shiny{animation:blurReveal .95s cubic-bezier(.2,.65,.2,1) forwards,shineMove 5.5s ease-in-out infinite;
-  animation-delay:calc(var(--i)*110ms + 120ms),0s}
-@keyframes shineMove{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-.hero-sub{max-width:44em;margin:30px 0 0;color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.22rem)}
-.hero-sub strong{color:var(--ink);font-weight:600}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
-.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);
-  border-radius:var(--radius);overflow:hidden;margin-top:clamp(48px,7vw,76px)}
-@media(max-width:860px){.hero-meta{grid-template-columns:repeat(2,1fr)}}
-.stat{background:rgba(10,13,22,.88);padding:24px 26px}
-.stat .num{font-family:var(--font-display);font-weight:850;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1}
-.stat .num .unit{color:var(--violet)}
-.stat .lbl{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:9px;line-height:1.55}
-
-/* ---------- marquee ---------- */
-.marquee{margin-top:clamp(56px,8vw,88px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-  overflow:hidden;padding:18px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
-  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.marquee-track{display:flex;gap:0;width:max-content;animation:marquee 34s linear infinite}
-.marquee:hover .marquee-track{animation-play-state:paused}
-@keyframes marquee{to{transform:translateX(-50%)}}
-.marquee span{font-family:var(--font-display);font-weight:700;font-size:1.06rem;color:var(--muted);white-space:nowrap;padding-right:14px}
-.marquee b{color:var(--violet);font-weight:700;padding-right:14px}
-
-/* ---------- section headers ---------- */
-.sec-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
-.sec-index{font-family:var(--font-mono);font-size:.82rem;color:var(--violet);letter-spacing:.14em}
-.sec-title{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:820;font-stretch:110%}
-.sec-sub{color:var(--muted);max-width:46em;margin:18px 0 0;font-size:1.06rem}
-
-/* ---------- reveal on scroll ---------- */
-.reveal{opacity:0;transform:translateY(34px);filter:blur(6px);
-  transition:opacity .85s cubic-bezier(.2,.65,.2,1),transform .85s cubic-bezier(.2,.65,.2,1),filter .85s;
-  transition-delay:calc(var(--d,0)*90ms)}
-.reveal.in{opacity:1;transform:none;filter:blur(0)}
-
-/* ---------- spotlight cards ---------- */
-.spot{position:relative;background:linear-gradient(165deg,var(--panel-2),var(--panel));
-  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
-  background:radial-gradient(520px circle at var(--mx,50%) var(--my,50%),rgba(157,140,255,.16),transparent 46%)}
-.spot:hover::before{opacity:1}
-.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
-  background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(255,184,107,.10),transparent 50%)}
-.spot:hover::after{opacity:1}
-.tilt{transform-style:preserve-3d;transition:transform .35s ease,border-color .25s}
-.tilt:hover{border-color:var(--line-strong)}
-
-/* ---------- sobre ---------- */
-.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,4.5vw,64px);margin-top:clamp(36px,5vw,56px);align-items:start}
-@media(max-width:920px){.about-grid{grid-template-columns:1fr}}
-.about-grid p{color:var(--muted);font-size:1.1rem;margin:0 0 20px}
-.about-grid p strong{color:var(--ink);font-weight:600}
-.about-grid .lead{font-family:var(--font-display);font-size:clamp(1.45rem,2.7vw,2rem);font-weight:720;line-height:1.32;color:var(--ink);letter-spacing:-.015em}
-.spec{padding:28px}
-.spec h3{font-family:var(--font-mono);font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-bottom:18px}
-.spec dl{margin:0;display:grid;gap:0}
-.spec .row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-top:1px solid var(--line);font-size:.97rem}
-.spec .row:first-of-type{border-top:0;padding-top:2px}
-.spec dt{color:var(--faint);font-family:var(--font-mono);font-size:.83rem;padding-top:2px}
-.spec dd{margin:0;text-align:right;font-weight:500}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:30px}
-.chip{font-family:var(--font-mono);font-size:.83rem;padding:8px 15px;border-radius:999px;border:1px solid var(--line-strong);color:var(--muted);
-  transition:color .2s,border-color .2s,background .2s,transform .2s}
-.chip:hover{color:var(--ink);border-color:var(--violet);background:var(--violet-soft);transform:translateY(-2px)}
-.chip.hot{color:#d9d2ff;border-color:rgba(157,140,255,.55);background:var(--violet-soft)}
-
-/* ---------- cases ---------- */
-.cases{display:grid;gap:22px;margin-top:clamp(36px,5vw,56px)}
-.case{padding:clamp(30px,4.5vw,50px)}
-.case-top{display:flex;align-items:flex-start;gap:20px;flex-wrap:wrap;justify-content:space-between}
-.case .k{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet)}
-.case h3{font-size:clamp(1.65rem,3.4vw,2.45rem);font-weight:820;margin-top:10px;max-width:16em}
-.case .where{font-family:var(--font-mono);font-size:.85rem;color:var(--faint);text-align:right;line-height:1.7}
-.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,3.5vw,44px);margin-top:34px}
-@media(max-width:880px){.case-grid{grid-template-columns:1fr}}
-.case-grid h4{font-family:var(--font-mono);font-size:.76rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:11px}
-.case-grid p{margin:0;color:var(--muted);font-size:1rem}
-.case-grid p strong{color:var(--ink);font-weight:600}
-.case-foot{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
-.tag{font-family:var(--font-mono);font-size:.79rem;padding:6px 13px;border-radius:999px;background:rgba(168,178,205,.09);color:var(--muted)}
-.case .go{margin-left:auto;display:inline-flex;align-items:center;gap:9px;font-weight:600;text-decoration:none;color:var(--violet)}
-.case .go .arr{width:34px;height:34px;border-radius:50%;border:1px solid rgba(157,140,255,.5);display:inline-flex;align-items:center;justify-content:center;transition:background .2s,transform .2s}
-.case .go:hover .arr{background:var(--violet);color:#0d0a24;transform:rotate(45deg)}
-
-/* ---------- como trabalho ---------- */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:clamp(36px,5vw,56px)}
-@media(max-width:1080px){.steps{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:680px){.steps{grid-template-columns:1fr}}
-.step{padding:28px 24px 30px;min-height:230px;display:flex;flex-direction:column}
-.step .n{font-family:var(--font-mono);font-size:.82rem;color:var(--violet)}
-.step h3{font-size:1.28rem;font-weight:780;margin:44px 0 10px}
-.step p{margin:0;color:var(--muted);font-size:.96rem}
-.step .bar{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--violet-deep),var(--amber));margin-top:auto;
-  transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.65,.2,1) calc(var(--d,0)*120ms + 250ms)}
-.step.in .bar{transform:scaleX(1)}
-
-/* ---------- trajetória ---------- */
-.timeline{margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--line)}
-.job{display:grid;grid-template-columns:190px 1fr;gap:clamp(18px,4vw,56px);padding:32px 6px;border-bottom:1px solid var(--line);
-  transition:background .25s,padding-left .25s}
-.job:hover{background:rgba(157,140,255,.045);padding-left:16px}
-@media(max-width:720px){.job{grid-template-columns:1fr;gap:8px}}
-.job .when{font-family:var(--font-mono);font-size:.84rem;color:var(--violet);padding-top:5px}
-.job h3{font-size:1.42rem;font-weight:800}
-.job .where{font-family:var(--font-mono);font-size:.85rem;color:var(--faint);margin:5px 0 10px}
-.job p{margin:0;color:var(--muted);max-width:52em}
-.job p strong{color:var(--ink);font-weight:600}
-.job .note{font-family:var(--font-mono);font-size:.84rem;color:var(--cyan);margin-top:10px}
-.job .note a{color:inherit}
-
-/* ---------- dev: transição de modo ---------- */
-#dev .sec-index{color:var(--cyan)}
-.dev-panel{margin-top:clamp(36px,5vw,56px);border:1px solid rgba(125,216,230,.24);border-radius:26px;
-  background:linear-gradient(170deg,rgba(13,26,38,.92),rgba(9,14,24,.96));padding:clamp(32px,5vw,60px);
-  position:relative;overflow:hidden}
-.dev-panel::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(125,216,230,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(125,216,230,.055) 1px,transparent 1px);
-  background-size:44px 44px;
-  -webkit-mask-image:radial-gradient(ellipse 85% 70% at 50% 0%,#000,transparent 80%);
-          mask-image:radial-gradient(ellipse 85% 70% at 50% 0%,#000,transparent 80%)}
-.dev-panel .scan{position:absolute;left:0;right:0;top:-90px;height:90px;pointer-events:none;opacity:0;
-  background:linear-gradient(180deg,transparent,rgba(125,216,230,.13),transparent)}
-.dev-panel.booted .scan{animation:scanline 1.6s ease forwards}
-@keyframes scanline{0%{top:-90px;opacity:1}100%{top:105%;opacity:0}}
-.dev-panel>*{position:relative}
-.dev-mode-line{font-family:var(--font-mono);font-size:.83rem;color:var(--cyan);letter-spacing:.06em;min-height:1.5em}
-.dev-mode-line .cursor{display:inline-block;width:8px;height:1.05em;background:var(--cyan);vertical-align:-.18em;margin-left:3px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.dev-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4.5vw,60px);align-items:center;margin-top:26px}
-@media(max-width:920px){.dev-grid{grid-template-columns:1fr}}
-.dev-grid h3{font-size:clamp(1.9rem,4vw,3rem);font-weight:840}
-.dev-grid h3 .mono-accent{font-family:var(--font-mono);font-weight:600;color:var(--cyan);letter-spacing:-.04em}
-.dev-grid p{color:var(--muted);font-size:1.06rem;margin:20px 0 0}
-.dev-grid p strong{color:var(--ink);font-weight:600}
-.code-card{background:#070c14;border:1px solid rgba(125,216,230,.22);border-radius:16px;overflow:hidden;
-  box-shadow:0 30px 70px rgba(0,0,0,.5)}
-.code-bar{display:flex;align-items:center;gap:7px;padding:13px 18px;border-bottom:1px solid var(--line);
-  font-family:var(--font-mono);font-size:.8rem;color:var(--faint)}
-.code-bar i{width:11px;height:11px;border-radius:50%;display:block}
-.code-bar i:nth-child(1){background:#ff7a90}.code-bar i:nth-child(2){background:var(--amber)}.code-bar i:nth-child(3){background:#4ade80}
-.code-bar span{margin-left:9px}
-.code-card pre{margin:0;padding:22px;overflow-x:auto;font-family:var(--font-mono);
-  font-size:clamp(.76rem,2.5vw,.89rem);line-height:1.8;color:#c6d2e8}
-.code-card .kw{color:var(--violet)} .code-card .str{color:#9fe8b4}
-.code-card .prop{color:var(--cyan)} .code-card .cm{color:#5f6b84;font-style:italic}
-.code-card .fn{color:var(--amber)}
-.dev-sub{font-family:var(--font-mono);font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
-  margin:clamp(44px,6vw,62px) 0 18px}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:880px){.projects{grid-template-columns:1fr}}
-.project{padding:28px;min-height:215px;display:flex;flex-direction:column}
-.project h4{font-size:1.34rem;font-weight:800;padding-right:44px}
-.project p{margin:12px 0 20px;color:var(--muted);font-size:.98rem}
-.project .stack{margin-top:auto;font-family:var(--font-mono);font-size:.8rem;color:var(--cyan)}
-.project .arrow-dot{position:absolute;top:22px;right:22px;width:38px;height:38px;border-radius:50%;
-  border:1px solid var(--line-strong);display:flex;align-items:center;justify-content:center;transition:background .2s,transform .25s,color .2s}
-.project:hover .arrow-dot{background:var(--cyan);color:#06222a;transform:rotate(45deg)}
-.stack-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:880px){.stack-groups{grid-template-columns:1fr}}
-.stack-group{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:rgba(7,12,20,.55)}
-.stack-group h4{font-family:var(--font-mono);font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:16px}
-.stack-group .chips{margin-top:0}
-.dev-cta{margin-top:clamp(40px,5.5vw,58px);border-top:1px solid var(--line);padding-top:34px;
-  display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
-.dev-cta h4{font-size:clamp(1.4rem,2.8vw,1.9rem);font-weight:820}
-.dev-cta p{margin:8px 0 0;color:var(--muted);max-width:36em}
-.dev-cta .actions{display:flex;flex-wrap:wrap;gap:12px}
-
-/* ---------- publicações ---------- */
-.pub-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(36px,5vw,56px)}
-@media(max-width:1080px){.pub-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:580px){.pub-grid{grid-template-columns:1fr}}
-.pub{padding:28px;min-height:230px;display:flex;flex-direction:column}
-.pub .k{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-.pub h3{font-size:1.3rem;font-weight:800;margin:14px 0 12px;line-height:1.18}
-.pub p{margin:0;color:var(--muted);font-size:.97rem}
-.pub.featured{background:linear-gradient(160deg,#241d52,#171233);border-color:rgba(157,140,255,.45)}
-.pub.featured p{color:#c9c2ef}
-.pub.featured .k{color:var(--amber)}
-
-/* ---------- currículo ---------- */
-.resume-box{border:1px solid var(--line);border-radius:var(--radius);background:rgba(13,17,32,.72);
-  padding:clamp(26px,4vw,44px);margin-top:clamp(36px,5vw,52px)}
-.resume-box summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:16px;flex-wrap:wrap;
-  font-family:var(--font-display);font-weight:800;font-size:1.3rem}
-.resume-box summary::-webkit-details-marker{display:none}
-.resume-box summary .hint{font-family:var(--font-mono);font-weight:500;font-size:.8rem;color:var(--faint)}
-.resume-box summary .plus{margin-left:auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-strong);
-  display:inline-flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:400;transition:transform .3s,background .2s}
-.resume-box[open ] summary .plus{transform:rotate(45deg);background:var(--violet-soft)}
-.resume-bar{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 6px}
-.resume{max-width:820px;margin:20px auto 0}
-.resume .name{font-size:2rem;font-weight:850}
-.resume .headline{color:var(--violet);font-weight:600;margin:8px 0 4px}
-.resume .contact-line{color:var(--faint);font-family:var(--font-mono);font-size:.85rem;margin:0 0 6px;word-break:break-word}
-.resume h4{font-family:var(--font-mono);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--amber);margin:32px 0 10px}
-.resume p{margin:0 0 12px;color:var(--muted)}
-.resume ul{margin:0;padding-left:1.15em;color:var(--muted)}
-.resume li{margin:6px 0}
-.resume li strong,.resume p strong{color:var(--ink);font-weight:600}
-.resume .r-job{margin-bottom:20px}
-.resume .r-job-head{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:space-between;align-items:baseline;color:var(--ink)}
-.resume .r-when{color:var(--faint);font-family:var(--font-mono);font-size:.85rem}
-.toast{position:fixed;left:50%;z-index:90;max-width:calc(100vw - 32px);text-align:center;
-  bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
-  transform:translate(-50%,16px);background:var(--ink);color:#0a0d16;font-weight:600;
-  padding:14px 28px;border-radius:999px;opacity:0;pointer-events:none;
-  transition:opacity .25s,transform .25s;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-
-/* ---------- contato / footer ---------- */
-.contact{text-align:left;padding-bottom:clamp(70px,9vw,110px)}
-.contact h2{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:860;font-stretch:112%;max-width:13em;text-wrap:balance}
-.contact p{color:var(--muted);max-width:42em;margin:26px 0 36px;font-size:1.12rem}
-.contact p strong{color:var(--ink);font-weight:600}
-footer{border-top:1px solid var(--line);padding:28px 0 calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
-  display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;align-items:center;
-  color:var(--faint);font-family:var(--font-mono);font-size:.84rem}
-footer a{font-weight:600;text-decoration:none;color:var(--muted)}
-footer a:hover{color:var(--violet)}
-
-
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}
+ .reveal{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
-<div class="ambient" aria-hidden="true"><canvas id="dots"></canvas></div>
-<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<header class="top"><div class="top-in">
+<div class="logo" aria-hidden="true">L</div>
+<div class="brand"><b>Laís Lara</b><span>Technical Product Manager · Strategy, UX &amp; Engineering</span></div>
+<span class="pill"><i></i>TPM · Disponível</span>
+<nav>
+<a class="btn" href="#quadro">▦ Quadro</a>
+<a class="btn" href="curriculo-lais-lara-tpm.pdf" download>⤓ Currículo</a>
+<a class="btn primary" href="https://www.linkedin.com/in/llaislara/" target="_blank" rel="noopener">LinkedIn ↗</a>
+</nav></div></header>
 
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="#inicio">Laís Baptista<em>.</em><span class="role">Technical Product Owner</span></a>
-    <nav aria-label="Seções do portfólio" data-i18n-aria="navAria">
-      <a href="#sobre" data-i18n="navAbout">Sobre</a>
-      <a href="#cases">Cases</a>
-      <a href="#trajetoria" data-i18n="navJourney">Trajetória</a>
-      <a href="#dev" class="dev-link">&lt;/&gt; dev</a>
-      <span class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang-btn="pt" aria-pressed="true">PT</button><button type="button" data-lang-btn="en" aria-pressed="false">EN</button></span>
-      <a href="#contato" class="cta" data-i18n="navContact">Contato ↗</a>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-<!-- ============ HERO ============ -->
-<div class="hero" id="inicio">
-  <span class="status" data-i18n="status"><span class="dot" aria-hidden="true"></span> diversos produtos em produção · saúde e setor público · aberta às melhores oportunidades</span>
-  <p class="hero-name" id="decrypt" aria-label="Laís Baptista — Technical Product Owner">LAÍS BAPTISTA — TECHNICAL PRODUCT OWNER</p>
-  <h1 id="heroTitle" data-i18n="heroTitle">A ponte entre <span class="shiny">negócio e engenharia</span> — e eu atravesso dos dois lados.</h1>
-  <p class="hero-sub" data-i18n="heroSub">Sou Technical Product Owner e conduzo <strong>diversos produtos digitais em produção</strong> para saúde, setor público e operações institucionais complexas: discovery, priorização e entrega de sistemas com regra densa, múltiplos atores e impacto real. Meu diferencial é raro — <strong>eu já fui a engenharia</strong>. React, TypeScript, APIs e arquitetura não são vocabulário para mim: são o terreno onde decido, com evidência, o que construir, em que ordem e a que custo.</p>
-  <div class="hero-actions">
-    <a class="btn solid magnetic" href="#cases" data-i18n="btnCases">Ver os cases <span class="arr" aria-hidden="true">↗</span></a>
-    <a class="btn magnetic" href="#dev" data-i18n="btnDev">Meu lado desenvolvedora <span class="arr" aria-hidden="true">↗</span></a>
-  </div>
-
-  <div class="hero-meta" aria-label="Resumo em números" data-i18n-aria="metaAria">
-    <div class="stat"><div class="num" data-i18n="stat1num">Diversos</div><div class="lbl" data-i18n="stat1">Produtos em produção sob minha condução — um portfólio amplo, em operação todos os dias</div></div>
-    <div class="stat"><div class="num"><span class="count" data-count="1">1</span></div><div class="lbl" data-i18n="stat2">Case reconhecido em publicação oficial do Governo da Bahia</div></div>
-    <div class="stat"><div class="num"><span class="count" data-count="2">2</span><span class="unit" data-i18n="unitFronts"> frentes</span></div><div class="lbl" data-i18n="stat3">Frentes dominadas: produto e código</div></div>
-    <div class="stat"><div class="num">UEFS</div><div class="lbl" data-i18n="stat4">Ciência da Computação · presidência IEEE</div></div>
-  </div>
+<main>
+<section class="hero">
+<div>
+<span class="kicker">BOARD // PORTFÓLIO DE PRODUTO</span><span class="kicker amber">PSPO I · SCRUM.ORG</span>
+<h1>Transformo problemas complexos em produtos digitais que geram resultados.</h1>
+<p class="lead">Atuo na estratégia e evolução de produtos digitais complexos, conectando visão de negócio, experiência do usuário e engenharia de software.</p>
+<p class="lead">Minha trajetória reúne experiência prática em desenvolvimento, design de interfaces e liderança de produto, permitindo conduzir decisões desde a identificação de oportunidades e definição de prioridades até a execução, lançamento e evolução de soluções em produção. Tenho experiência na liderança de equipes multidisciplinares, construção de roadmaps, gestão de stakeholders, discovery, priorização orientada a valor e acompanhamento de indicadores — com base técnica para participar ativamente de decisões de arquitetura, integrações e viabilidade.</p>
+<div class="hero-cta">
+<button class="btn primary" id="cta-case">Conhecer meu principal case →</button>
+<a class="btn" href="#quadro">Minha atuação profissional</a>
+</div></div>
+<div class="stats">
+<div class="stat reveal"><span class="stat-label">Experiência</span><b><span data-count="7">0</span> anos</b><span>Trajetória em tecnologia, engenharia e produto, iniciada em 2019.</span></div>
+<div class="stat reveal"><span class="stat-label">Produção</span><b><span data-count="17">0</span>+ produtos</b><span>Produtos digitais sob minha responsabilidade ou liderança, com usuários reais e operação em produção.</span></div>
+<div class="stat reveal"><span class="stat-label">Atuação</span><b>Ciclo completo</b><span>Estratégia, discovery, design, engenharia, delivery e evolução.</span></div>
+<div class="stat reveal"><span class="stat-label">Certificação</span><b class="amber">PSPO I</b><span>Professional Scrum Product Owner I — Scrum.org.</span></div>
 </div>
+</section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track" id="marqueeTrack">
-    <span>Discovery</span><b>◆</b><span data-i18n="backlogPrio">Backlog &amp; priorização</span><b>◆</b><span>Roadmap</span><b>◆</b><span data-i18n="userStories">Histórias de usuário</span><b>◆</b><span data-i18n="acceptance">Critérios de aceite</span><b>◆</b><span data-i18n="apisInt">APIs &amp; integrações</span><b>◆</b><span data-i18n="sysArch">Arquitetura de sistemas</span><b>◆</b><span>Scrum</span><b>◆</b><span>UX/UI</span><b>◆</b><span>React · TypeScript</span><b>◆</b><span>PHP/Laravel · Java</span><b>◆</b><span data-i18n="govtech">GovTech &amp; saúde pública</span><b>◆</b>
-  </div>
+<section class="board-wrap" id="quadro" aria-label="Quadro do portfólio">
+<div class="filterbar" role="group" aria-label="Filtrar cards por tema">
+<span class="flabel">Filtrar quadro:</span>
+<button class="fbtn active" data-filter="all">Todos os cards</button>
+<button class="fbtn" data-filter="strategy">Product Strategy</button>
+<button class="fbtn" data-filter="ux">UX &amp; Design</button>
+<button class="fbtn" data-filter="engineering">Engenharia &amp; Tech</button>
+<button class="fbtn" data-filter="leadership">Liderança &amp; Pesquisa</button>
+<span class="board-note" id="board-note"></span>
 </div>
-
-<!-- ============ SOBRE ============ -->
-<section id="sobre" aria-labelledby="sobre-title">
-  <div class="sec-head reveal"><span class="sec-index">01 /</span><h2 class="sec-title" id="sobre-title" data-i18n="aboutTitle">Sobre</h2></div>
-  <div class="about-grid">
-    <div class="reveal">
-      <p class="lead" data-i18n="aboutLead">Existem POs que falam com a engenharia. Existem devs que falam com o negócio. Eu sou a profissional que faz os dois — sem tradutor.</p>
-      <p style="margin-top:24px" data-i18n="aboutP2">Comecei a carreira construindo software: front-end, back-end, sistemas corporativos e legado. Ao migrar para produto, não abandonei a engenharia — eu a trouxe comigo. <strong>Leio arquitetura, estimo risco e questiono trade-offs</strong> na mesma conversa em que conduzo discovery com usuários reais, priorizo por impacto e negocio com stakeholders do setor público, onde regra de negócio e conformidade decidem o sucesso ou o fracasso de um sistema.</p>
-      <p data-i18n="aboutP3">Hoje respondo por um portfólio amplo de produtos em produção que digitalizam processos críticos de saúde, do setor público e de operações institucionais complexas — bem além dos exemplos mostrados nesta página. Meu padrão é inegociável: <strong>entender o problema antes de comprometer o time</strong>, escrever requisitos que a engenharia constrói sem adivinhação e validar cada entrega com quem opera o sistema todos os dias. É assim que produto complexo vira produto entregue.</p>
-      <div class="chips" aria-label="Competências principais" data-i18n-aria="chipsAria">
-        <span class="chip hot">Technical Product Ownership</span>
-        <span class="chip hot">Discovery</span>
-        <span class="chip hot" data-i18n="backlogPrio">Backlog &amp; priorização</span>
-        <span class="chip">Roadmap</span>
-        <span class="chip" data-i18n="userStories">Histórias de usuário</span>
-        <span class="chip" data-i18n="acceptance">Critérios de aceite</span>
-        <span class="chip" data-i18n="apisInt">APIs &amp; integrações</span>
-        <span class="chip" data-i18n="arch">Arquitetura</span>
-        <span class="chip">Scrum</span>
-        <span class="chip">UX/UI</span>
-        <span class="chip">Stakeholders</span>
-      </div>
-    </div>
-    <aside class="spec spot reveal" style="--d:1" aria-label="Ficha resumida" data-i18n-aria="specAria">
-      <h3 data-i18n="specTitle">Ficha técnica</h3>
-      <dl>
-        <div class="row"><dt data-i18n="dtRole">cargo</dt><dd>Technical Product Owner</dd></div>
-        <div class="row"><dt data-i18n="dtOrg">atuação</dt><dd data-i18n="ddOrg">Diversos produtos em produção</dd></div>
-        <div class="row"><dt data-i18n="dtDomain">domínio</dt><dd data-i18n="ddDomain">Saúde · setor público · operações complexas</dd></div>
-        <div class="row"><dt data-i18n="dtBase">base técnica</dt><dd>React · TypeScript · APIs</dd></div>
-        <div class="row"><dt data-i18n="dtEdu">formação</dt><dd data-i18n="ddEdu">Ciência da Computação — UEFS</dd></div>
-        <div class="row"><dt data-i18n="dtLead">liderança</dt><dd data-i18n="ddLead">Presidência IEEE UEFS</dd></div>
-        <div class="row"><dt data-i18n="dtAvail">disponibilidade</dt><dd data-i18n="ddAvail">Produto e desenvolvimento</dd></div>
-      </dl>
-    </aside>
-  </div>
+<div class="mtabs" role="tablist" aria-label="Seções do quadro"><button class="mtab" data-target="sobre">01 / Sobre & Atuação</button><button class="mtab" data-target="cases">02 / Cases em Produção</button><button class="mtab" data-target="fluxo">03 / Como Trabalho</button><button class="mtab" data-target="trajetoria">04 / Trajetória & Tech</button><button class="mtab" data-target="lideranca">05 / Liderança & Formação</button><button class="mtab" data-target="engenharia">06 / Engenharia & Stack</button><button class="mtab" data-target="publicacoes">07 / Publicações & Pesquisa</button><button class="mtab" data-target="curriculo">08 / Currículo & Contato</button></div>
+<div class="board" id="board"><section class="col" data-col="sobre" aria-label="01 / Sobre & Atuação"><header class="col-head"><span class="dot" style="background:#1d5c38"></span><h2>01 / Sobre & Atuação</h2><span class="count">4</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="0" data-themes="strategy leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Sobre &amp; Visão de Produto">
+<div class="card-top"><span class="code">TPM-01</span><span class="badge">Perfil</span></div>
+<h3>Sobre & Visão de Produto</h3><p>Da engenharia e UX à liderança de produtos digitais: não separo estratégia de execução.</p>
+<div class="chips"><span class="chip">Desde 2019</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="1" data-themes="strategy ux engineering leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Atuação Profissional">
+<div class="card-top"><span class="code">TPM-02</span><span class="badge">4 Dimensões</span></div>
+<h3>Atuação Profissional</h3><p>Product Ownership, Technical Leadership, UX & Product Design e Agile Team Enablement.</p>
+<div class="chips"><span class="chip">Estratégia + Execução</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="2" data-themes="engineering ux" aria-haspopup="dialog" aria-label="Abrir detalhes: Ficha Técnica &amp; Stack">
+<div class="card-top"><span class="code">TPM-03</span><span class="badge">Base Técnica</span></div>
+<h3>Ficha Técnica & Stack</h3><p>React, Next.js, TypeScript, .NET, PHP/Laravel, Python/FastAPI, APIs REST e SQL.</p>
+<div class="chips"><span class="chip">SaaS</span><span class="chip">B2B</span><span class="chip">Gov</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="3" data-themes="leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Ciência da Computação &amp; Mestrado">
+<div class="card-top"><span class="code">TPM-04</span><span class="badge">Acadêmico</span></div>
+<h3>Ciência da Computação & Mestrado</h3><p>Bacharelado UNIFACS (2025) e mestranda UFBA/UEFS (2026) em pensamento computacional.</p>
+<div class="chips"><span class="chip">UFBA / UEFS</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section><section class="col" data-col="cases" aria-label="02 / Cases em Produção"><header class="col-head"><span class="dot" style="background:#1d5c38"></span><h2>02 / Cases em Produção</h2><span class="count">4</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="4" data-themes="strategy ux leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: FESF-SUS — Gestão de Jornada">
+<div class="card-top"><span class="code">CASE-01</span><span class="badge">● Destaque</span></div>
+<h3>FESF-SUS — Gestão de Jornada</h3><p>Centralização de 37 processos operacionais para 5.800 trabalhadores do Programa Primeiro Emprego.</p>
+<div class="chips"><span class="chip">-93,7% erros</span><span class="chip">-90% tempo</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="5" data-themes="engineering strategy" aria-haspopup="dialog" aria-label="Abrir detalhes: Painel Tributário &amp; Fluxos Fiscais">
+<div class="card-top"><span class="code">CASE-02</span><span class="badge">SEFAZ</span></div>
+<h3>Painel Tributário & Fluxos Fiscais</h3><p>Monitoramento unificado de 12 indicadores fiscais e contratos de API para 546 analistas.</p>
+<div class="chips"><span class="chip">-90% diagnóstico</span><span class="chip">546 usuários</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="6" data-themes="ux engineering strategy" aria-haspopup="dialog" aria-label="Abrir detalhes: Recrutamento, Seleção &amp; SSO">
+<div class="card-top"><span class="code">CASE-03</span><span class="badge">SSO & RH</span></div>
+<h3>Recrutamento, Seleção & SSO</h3><p>Fluxo de 13 etapas 100% digitalizado integrado a microsserviço de autenticação unificada.</p>
+<div class="chips"><span class="chip">100% digital</span><span class="chip">13 etapas</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="7" data-themes="ux engineering" aria-haspopup="dialog" aria-label="Abrir detalhes: Portal da Transparência">
+<div class="card-top"><span class="code">CASE-04</span><span class="badge">GovTech</span></div>
+<h3>Portal da Transparência</h3><p>Arquitetura da informação pública com gestão editorial Wagtail CMS e SSO via Keycloak.</p>
+<div class="chips"><span class="chip">Wagtail</span><span class="chip">Keycloak</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section><section class="col" data-col="fluxo" aria-label="03 / Como Trabalho"><header class="col-head"><span class="dot" style="background:#b45a12"></span><h2>03 / Como Trabalho</h2><span class="count">6</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="8" data-themes="ux" aria-haspopup="dialog" aria-label="Abrir detalhes: Discovery &amp; Problem Framing">
+<div class="card-top"><span class="code">FLOW-01</span><span class="badge">Método</span></div>
+<h3>Discovery & Problem Framing</h3><p>Entrevistas, mapeamento de gargalos e evidências antes de comprometer engenharia.</p>
+<div class="chips"><span class="chip">Como trabalho</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="9" data-themes="strategy leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Product Strategy &amp; Direction">
+<div class="card-top"><span class="code">FLOW-02</span><span class="badge">Método</span></div>
+<h3>Product Strategy & Direction</h3><p>Visão, roadmaps, priorização por impacto/risco e alinhamento com stakeholders.</p>
+<div class="chips"><span class="chip">Como trabalho</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="10" data-themes="ux" aria-haspopup="dialog" aria-label="Abrir detalhes: Product Definition &amp; Experience">
+<div class="card-top"><span class="code">FLOW-03</span><span class="badge">Método</span></div>
+<h3>Product Definition & Experience</h3><p>Regras de negócio, requisitos, fluxos e critérios de aceite orientados ao usuário.</p>
+<div class="chips"><span class="chip">Como trabalho</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="11" data-themes="engineering" aria-haspopup="dialog" aria-label="Abrir detalhes: Technical Feasibility &amp; Leadership">
+<div class="card-top"><span class="code">FLOW-04</span><span class="badge">Método</span></div>
+<h3>Technical Feasibility & Leadership</h3><p>Refinamento técnico-funcional, arquitetura, integrações e gestão de débito técnico.</p>
+<div class="chips"><span class="chip">Como trabalho</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="12" data-themes="strategy leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Delivery &amp; Team Enablement">
+<div class="card-top"><span class="code">FLOW-05</span><span class="badge">Método</span></div>
+<h3>Delivery & Team Enablement</h3><p>Gestão de fluxo, cerimônias, impedimentos e autonomia para entregas previsíveis.</p>
+<div class="chips"><span class="chip">Como trabalho</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="13" data-themes="engineering" aria-haspopup="dialog" aria-label="Abrir detalhes: Measurement &amp; Continuous Evolution">
+<div class="card-top"><span class="code">FLOW-06</span><span class="badge">Método</span></div>
+<h3>Measurement & Continuous Evolution</h3><p>KPIs pós-lançamento, análise de adoção e evolução contínua baseada em evidências.</p>
+<div class="chips"><span class="chip">Como trabalho</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section><section class="col" data-col="trajetoria" aria-label="04 / Trajetória & Tech"><header class="col-head"><span class="dot" style="background:#1d5c38"></span><h2>04 / Trajetória & Tech</h2><span class="count">4</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="14" data-themes="strategy leadership ux" aria-haspopup="dialog" aria-label="Abrir detalhes: Technical Product Owner, UI/UX &amp; Tech Lead Front-End">
+<div class="card-top"><span class="code">2025 — ATUAL</span><span class="badge">FESF-SUS</span></div>
+<h3>Technical Product Owner, UI/UX & Tech Lead Front-End</h3><p>Portfólio de 17 produtos digitais, liderança de 11 profissionais e 86% das entregas prioritárias no prazo.</p>
+<div class="chips"><span class="chip">17 produtos</span><span class="chip">11 pessoas</span><span class="chip">86%</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="15" data-themes="engineering" aria-haspopup="dialog" aria-label="Abrir detalhes: Engenheira de Software Full-Stack">
+<div class="card-top"><span class="code">2024 — 2025</span><span class="badge">SoftwareDATA</span></div>
+<h3>Engenheira de Software Full-Stack</h3><p>Sistemas financeiros e tributários na SEFAZ com PHP/Laravel, Java e Oracle SQL.</p>
+<div class="chips"><span class="chip">PHP</span><span class="chip">Laravel</span><span class="chip">Java</span><span class="chip">Oracle</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="16" data-themes="ux engineering" aria-haspopup="dialog" aria-label="Abrir detalhes: Desenvolvedora Web — Produto &amp; UI/UX">
+<div class="card-top"><span class="code">2023 — 2024</span><span class="badge">SEFAZ</span></div>
+<h3>Desenvolvedora Web — Produto & UI/UX</h3><p>Painéis gerenciais e mapeamento de fluxos junto a analistas fiscais.</p>
+<div class="chips"><span class="chip">Interfaces</span><span class="chip">Painéis</span><span class="chip">UX</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="17" data-themes="engineering ux" aria-haspopup="dialog" aria-label="Abrir detalhes: Engenharia, Produto &amp; UI/UX">
+<div class="card-top"><span class="code">2019 — 2023</span><span class="badge">Independente</span></div>
+<h3>Engenharia, Produto & UI/UX</h3><p>Aplicações web sob demanda, prototipação no Figma, APIs e bancos de dados.</p>
+<div class="chips"><span class="chip">Freelancer</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section><section class="col" data-col="lideranca" aria-label="05 / Liderança & Formação"><header class="col-head"><span class="dot" style="background:#b45a12"></span><h2>05 / Liderança & Formação</h2><span class="count">3</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="18" data-themes="leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Mestrado — Ensino, Filosofia e História das Ciências">
+<div class="card-top"><span class="code">MESTRADO</span><span class="badge">UFBA / UEFS · 2026</span></div>
+<h3>Mestrado — Ensino, Filosofia e História das Ciências</h3><p>Pesquisa interdisciplinar entre pensamento computacional, tecnologia e construção do conhecimento.</p>
+<div class="chips"><span class="chip">Em andamento</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="19" data-themes="engineering" aria-haspopup="dialog" aria-label="Abrir detalhes: Bacharelado em Ciência da Computação">
+<div class="card-top"><span class="code">GRADUAÇÃO</span><span class="badge">UNIFACS</span></div>
+<h3>Bacharelado em Ciência da Computação</h3><p>Formação em Ciência da Computação, com disciplinas na UEFS e pesquisa científica.</p>
+<div class="chips"><span class="chip">Concluído em 2025</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="20" data-themes="leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Liderança Institucional — IEEE">
+<div class="card-top"><span class="code">IEEE</span><span class="badge">Liderança</span></div>
+<h3>Liderança Institucional — IEEE</h3><p>Presidência do Student Branch UEFS e do TISP, coordenação regional e IEEE Day 2023.</p>
+<div class="chips"><span class="chip">Student Branch UEFS</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section><section class="col" data-col="engenharia" aria-label="06 / Engenharia & Stack"><header class="col-head"><span class="dot" style="background:#1d5c38"></span><h2>06 / Engenharia & Stack</h2><span class="count">2</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="21" data-themes="engineering" aria-haspopup="dialog" aria-label="Abrir detalhes: Estudos SaaS, Certify &amp; SRS">
+<div class="card-top"><span class="code">TECH-01</span><span class="badge">Projetos</span></div>
+<h3>Estudos SaaS, Certify & SRS</h3><p>Projetos técnicos com React, .NET, shadcn/ui, jsPDF/JSZip e arquitetura REST.</p>
+<div class="chips"><span class="chip">React</span><span class="chip">.NET</span><span class="chip">TypeScript</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="22" data-themes="engineering ux" aria-haspopup="dialog" aria-label="Abrir detalhes: Stack Técnica Completa">
+<div class="card-top"><span class="code">STACK</span><span class="badge">Profundidade</span></div>
+<h3>Stack Técnica Completa</h3><p>Front-end, back-end, dados, arquitetura, colaboração e produto.</p>
+<div class="chips"><span class="chip">6 frentes</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section><section class="col" data-col="publicacoes" aria-label="07 / Publicações & Pesquisa"><header class="col-head"><span class="dot" style="background:#b45a12"></span><h2>07 / Publicações & Pesquisa</h2><span class="count">2</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="23" data-themes="leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: Publicações Científicas">
+<div class="card-top"><span class="code">PUB-01</span><span class="badge">ICERI · EduComp</span></div>
+<h3>Publicações Científicas</h3><p>Artigos revisados por pares em conferências internacionais e nacionais: ICERI 2025 e EduComp.</p>
+<div class="chips"><span class="chip">4 artigos</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article><article class="card reveal" tabindex="0" role="button" data-idx="24" data-themes="leadership" aria-haspopup="dialog" aria-label="Abrir detalhes: NoticIEEEro &amp; IEEE WIE">
+<div class="card-top"><span class="code">PUB-02</span><span class="badge">IEEE</span></div>
+<h3>NoticIEEEro & IEEE WIE</h3><p>Artigos na revista do IEEE para América Latina e Caribe e histórias vencedoras Riko-chan.</p>
+<div class="chips"><span class="chip">Revista</span><span class="chip">Mangás</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section><section class="col" data-col="curriculo" aria-label="08 / Currículo & Contato"><header class="col-head"><span class="dot" style="background:#1d5c38"></span><h2>08 / Currículo & Contato</h2><span class="count">1</span></header><div class="col-cards"><article class="card reveal" tabindex="0" role="button" data-idx="25" data-themes="strategy" aria-haspopup="dialog" aria-label="Abrir detalhes: Currículo — Technical Product Manager">
+<div class="card-top"><span class="code">CV-01</span><span class="badge">Download</span></div>
+<h3>Currículo — Technical Product Manager</h3><p>Trajetória, liderança de produtos e formação técnica em versão objetiva para recrutadores.</p>
+<div class="chips"><span class="chip">PDF</span></div>
+<span class="open-hint">Abrir detalhes <span aria-hidden="true">↗</span></span></article></div></section></div>
 </section>
 
-<!-- ============ CASES ============ -->
-<section id="cases" aria-labelledby="cases-title">
-  <div class="sec-head reveal"><span class="sec-index">02 /</span><h2 class="sec-title" id="cases-title">Cases</h2></div>
-  <p class="sec-sub reveal" data-i18n="casesSub">Exemplos selecionados de um portfólio bem maior de produtos em produção. Em cada um: o problema que ninguém tinha resolvido, as decisões que tomei e o resultado que ficou.</p>
+<section class="section" id="publicacoes">
+<span class="sec-kicker">07 / Publicações e liderança</span>
+<h2 class="big">Publicações, pesquisa e liderança</h2>
+<p class="sub">A construção de produtos também depende de pensamento crítico, comunicação, colaboração e capacidade de transformar conhecimento em decisões.</p>
 
-  <div class="cases" id="casesList">
-    <article class="case spot reveal">
-      <div class="case-top">
-        <div><span class="k" data-i18n="c1k">Case 01 — exemplo selecionado</span><h3 data-i18n="c1t">Plataforma de gestão de jornada de programa público</h3></div>
-        <p class="where" data-i18n="c1w">produto em produção<br>saúde e setor público · gestão de jornada</p>
-      </div>
-      <div class="case-grid">
-        <div><h4 data-i18n="lblProblem">Problema</h4><p data-i18n="c1p">A jornada dos participantes de um programa público era acompanhada em controles manuais e informação dispersa. Sem visão consolidada, a operação perdia rastreabilidade — e gastava seu tempo conferindo, em vez de gerir.</p></div>
-        <div><h4 data-i18n="lblDecisions">Decisões</h4><p data-i18n="c1d">Conduzi o discovery com quem opera o projeto, traduzi as regras do programa em <strong>histórias e critérios de aceite</strong> à prova de ambiguidade e sequenciei o backlog por impacto operacional: primeiro o núcleo de acompanhamento, depois governança e transparência. Cada release, um problema a menos.</p></div>
-        <div><h4 data-i18n="lblOutcome">Resultado</h4><p data-i18n="c1r">Jornada centralizada em um único sistema, com histórico, rastreabilidade e governança dos dados. O case foi <strong>reconhecido em publicação oficial do Governo da Bahia</strong>, que me cita nominalmente como product owner do sistema. Prova pública, não promessa.</p></div>
-      </div>
-      <div class="case-foot">
-        <span class="tag">backlog</span><span class="tag" data-i18n="tagRules">regras de negócio</span><span class="tag" data-i18n="tagGov">governança de dados</span>
-        <a class="go" href="http://www.ba.gov.br/saude/noticias/2026/05/21/sistema-desenvolvido-pela-fesf-sus-moderniza-gestao-digital-do-projeto-primeiro-emprego" target="_blank" rel="noopener" data-i18n="c1go">Publicação oficial <span class="arr" aria-hidden="true">↗</span></a>
-      </div>
-    </article>
+<div class="pub-group"><h3>Pesquisa e publicações científicas</h3>
+<p>Participação em pesquisas e produção científica relacionadas à educação em computação, inovação, pensamento computacional e formação de professores, com artigos revisados por pares em conferências nacionais e internacionais, incluindo ICERI, EduComp e eventos vinculados ao IEEE.</p>
+<ul class="pubs">
+<li>COSTA SANTOS, Geilsa; CORDEIRO, L. G. L.; SANTOS, Jéssica Cerqueira; GUSMÃO, I. K. C. N.; COSTA BAPTISTA, Laís Lara; TROCHE-ESCOBAR, J. A. <strong>EcoRoça as a Strategy for Intercultural Dialogue and Knowledge Expansion in Science Classes.</strong> In: 18th Annual International Conference of Education, Research and Innovation — ICERI 2025, Sevilha, Espanha. Valência: IATED Academy, 2025, p. 5163–5172. <a href="https://iated.org/concrete3/session_detail.php?session_id=7347" target="_blank" rel="noopener">Página da sessão no ICERI ↗</a></li>
+<li>BAPTISTA, Laís L. C.; BITTENCOURT, Roberto A. <strong>Como Professores da Educação Básica Podem Ensinar o Pensamento Computacional de Forma Interdisciplinar?</strong> In: Anais Estendidos do Simpósio Brasileiro de Educação em Computação — EduComp, 2., 2022, online. Porto Alegre: Sociedade Brasileira de Computação, 2022, p. 24. <a href="https://doi.org/10.5753/educomp_estendido.2022.19405" target="_blank" rel="noopener">DOI: 10.5753/educomp_estendido.2022.19405 ↗</a></li>
+<li>BAPTISTA, Laís L. C.; BITTENCOURT, Roberto A. <strong>Como Licenciandos Podem Desenvolver o Pensamento Computacional no Contexto Educacional?</strong> In: Anais Estendidos do Simpósio Brasileiro de Educação em Computação — EduComp, 2., 2022, online. Porto Alegre: Sociedade Brasileira de Computação, 2022, p. 23. <a href="https://doi.org/10.5753/educomp_estendido.2022.19404" target="_blank" rel="noopener">DOI: 10.5753/educomp_estendido.2022.19404 ↗</a></li>
+<li>JESÚS, Camille de Lima; PEREIRA, Francisco Tito Silva Santos; COSTA, Daniel Alves; SILVA, Diego do Carmo; OLIVEIRA, Eduarda Costa; BAPTISTA, Laís Lara Costa; CRUZ, Ozenilson Alisson Pereira da; BITTENCOURT, Roberto Almeida. <strong>Estudantes Ensinando Computação para a Comunidade: Uma Experiência através do TISP.</strong> In: Anais do Simpósio Brasileiro de Educação em Computação — EduComp, 1., 2021, online. Porto Alegre: Sociedade Brasileira de Computação, 2021, p. 162–172. <a href="https://doi.org/10.5753/educomp.2021.14482" target="_blank" rel="noopener">DOI: 10.5753/educomp.2021.14482 ↗</a></li>
+</ul></div>
+<div class="pub-group"><h3>Publicações na revista do IEEE — NoticIEEEro</h3>
+<p>Artigos de divulgação científica e relatos de experiência publicados na NoticIEEEro, revista do IEEE para a América Latina e o Caribe:</p>
+<ul class="pubs">
+<li>BAPTISTA, Laís Lara Costa. <strong>Idea Laboratory Project: Technological Innovation for Humanity.</strong> NoticIEEEro, n. 52, p. 43–45, 2024. <a href="https://www.calameo.com/read/00712412401f60baa0dfd" target="_blank" rel="noopener">Ler no Calameo ↗</a></li>
+<li>BAPTISTA, Laís Lara Costa. <strong>Exploring STEM: Unplugged Learning for Public School Students.</strong> NoticIEEEro, p. 41–43, 2024. <a href="https://www.calameo.com/read/00712412401f60baa0dfd" target="_blank" rel="noopener">Ler no Calameo ↗</a></li>
+<li>BAPTISTA, Laís Lara Costa; BAPTISTA, Gabriel Costa. <strong>Course in Computational Thinking.</strong> NoticIEEEro, n. 37, 2024. <a href="https://www.calameo.com/read/007124124a670e489dd3b" target="_blank" rel="noopener">Ler no Calameo ↗</a></li>
+<li><strong>IEEE Irmão Project: Strengthening Educational Activities Through IEEE.</strong> The IEEE Latin America and the Caribbean Magazine, 4 out. 2023.</li>
+<li><strong>Continuing Education Course in Computational Thinking.</strong> The IEEE Latin America and the Caribbean Magazine, 4 out. 2023.</li>
+</ul></div>
+<div class="pub-group"><h3>Divulgação científica e publicações educacionais</h3>
+<p>Autora de histórias vencedoras do concurso global de mangás do IEEE Women in Engineering, criadas para incentivar jovens a seguir carreiras em ciência, tecnologia, engenharia e matemática:</p>
+<ul class="pubs">
+<li>BAPTISTA, Laís Lara. <strong>Riko-chan &amp; The Seismic Safety System.</strong> IEEE Women in Engineering, 2024. <a href="https://wie.ieee.org/riko-chan-the-seismic-safety-system/" target="_blank" rel="noopener">wie.ieee.org ↗</a></li>
+<li>BAPTISTA, Laís. <strong>Riko-chan and the Perfect Circuit.</strong> IEEE Women in Engineering, 2023. Edição japonesa com ISBN 978-4-8419-4079-4. <a href="https://wie.ieee.org/riko-chan-and-the-perfect-circuit/" target="_blank" rel="noopener">wie.ieee.org ↗</a></li>
+</ul>
+<p>Também fui responsável pela tradução para o português das histórias da série Riko-chan de 2023 e atuei como ilustradora científica da obra <em>Entre o campo e a escola existem saberes que descolonizam e dialogam</em> (UEFS Editora, 2016, ISBN 978-85-5592-047-9).</p></div>
+<div class="pub-group"><h3>Produção técnica</h3>
+<ul class="pubs"><li>SANTOS, Jéssica Cerqueira; SANTOS, Geilsa Costa; BAPTISTA, Laís Lara Costa. <strong>EcoRoça</strong> [programa de computador]. Registro INPI BR512026001365-8, 2025. Recurso de apoio pedagógico para o ensino de Ciências em diálogo intercultural.</li></ul></div>
 
-    <article class="case spot reveal">
-      <div class="case-top">
-        <div><span class="k">Case 02</span><h3 data-i18n="c2t">Sistema de recrutamento e seleção</h3></div>
-        <p class="where" data-i18n="c2w">produto em produção<br>digitalização de processo</p>
-      </div>
-      <div class="case-grid">
-        <div><h4 data-i18n="lblProblem">Problema</h4><p data-i18n="c2p">Processos seletivos com múltiplas etapas, documentos e prazos viviam em controles manuais: retrabalho para a equipe, opacidade para quem aguardava o resultado e risco em cada conferência.</p></div>
-        <div><h4 data-i18n="lblDecisions">Decisões</h4><p data-i18n="c2d">Mapeei o fluxo ponta a ponta com as áreas envolvidas e ataquei primeiro os pontos de maior atrito — digitalizar tudo de uma vez é como projetos morrem. As <strong>regras de seleção</strong> receberam refinamento obsessivo: em processo seletivo público, um erro de regra não é um bug, é um risco jurídico.</p></div>
-        <div><h4 data-i18n="lblOutcome">Resultado</h4><p data-i18n="c2r">Fluxos organizados e auditáveis, fim dos controles paralelos e status claro para equipe e candidatos em cada etapa. Processo seletivo com a seriedade que ele exige.</p></div>
-      </div>
-      <div class="case-foot">
-        <span class="tag">discovery</span><span class="tag" data-i18n="tagFlowUx">ux de fluxo</span><span class="tag" data-i18n="tagCompliance">conformidade</span>
-      </div>
-    </article>
-
-    <article class="case spot reveal">
-      <div class="case-top">
-        <div><span class="k">Case 03</span><h3 data-i18n="c3t">Portal de acesso rápido</h3></div>
-        <p class="where" data-i18n="c3w">produto em produção<br>portal interno · integrações</p>
-      </div>
-      <div class="case-grid">
-        <div><h4 data-i18n="lblProblem">Problema</h4><p data-i18n="c3p">Operações institucionais complexas acumulam diversos sistemas internos, cada um com sua própria porta e sua própria autenticação. Fricção diária para todo mundo — e ferramentas que ninguém descobria.</p></div>
-        <div><h4 data-i18n="lblDecisions">Decisões</h4><p data-i18n="c3d">Em vez de criar mais uma credencial, reaproveitamos o <strong>microsserviço de autenticação existente</strong>: um ponto único de entrada, integrado a todos os sistemas. A decisão tecnicamente correta foi também a melhor experiência de uso — é esse o tipo de decisão que eu tomo.</p></div>
-        <div><h4 data-i18n="lblOutcome">Resultado</h4><p data-i18n="c3r">Um login. Todos os sistemas. Acesso simplificado para as equipes e uma base de integração reutilizável para cada produto interno que vier depois.</p></div>
-      </div>
-      <div class="case-foot">
-        <span class="tag" data-i18n="tagMicro">microsserviços</span><span class="tag" data-i18n="tagAuth">autenticação</span><span class="tag" data-i18n="tagInternal">produto interno</span>
-      </div>
-    </article>
-  </div>
 </section>
 
-<!-- ============ COMO TRABALHO ============ -->
-<section id="como-trabalho" aria-labelledby="como-title">
-  <div class="sec-head reveal"><span class="sec-index">03 /</span><h2 class="sec-title" id="como-title" data-i18n="howTitle">Como trabalho</h2></div>
-  <p class="sec-sub reveal" data-i18n="howSub">Método afiado em diversos produtos em produção, com restrições reais: prazo público, regra complexa e usuário que não pode esperar a próxima release. Sem teatro de processo — só o que entrega.</p>
-  <div class="steps">
-    <article class="step spot tilt reveal" style="--d:0"><span class="n">/ 01</span><h3>Discovery</h3><p data-i18n="s1p">Entrevistas e observação da operação real antes de qualquer solução. Resolver o problema certo vale infinitamente mais que entregar rápido o problema errado.</p><div class="bar"></div></article>
-    <article class="step spot tilt reveal" style="--d:1"><span class="n">/ 02</span><h3 data-i18n="stepDef">Definição</h3><p data-i18n="s2p">Histórias, regras de negócio e critérios de aceite escritos para eliminar ambiguidade — não para preencher template. Requisito meu não gera dúvida, gera código.</p><div class="bar"></div></article>
-    <article class="step spot tilt reveal" style="--d:2"><span class="n">/ 03</span><h3 data-i18n="stepPrio">Priorização</h3><p data-i18n="s3p">Backlog ordenado por impacto, urgência, esforço e dependências técnicas. Cada escolha tem um motivo — e eu defendo cada um deles, com dados, na frente de quem for.</p><div class="bar"></div></article>
-    <article class="step spot tilt reveal" style="--d:3"><span class="n">/ 04</span><h3 data-i18n="stepFeas">Viabilidade</h3><p data-i18n="s4p">Refinamento técnico de igual para igual com a engenharia: arquitetura, integrações, débito e risco na mesa antes de qualquer compromisso de prazo. Sem surpresa depois.</p><div class="bar"></div></article>
-    <article class="step spot tilt reveal" style="--d:4"><span class="n">/ 05</span><h3 data-i18n="stepVal">Validação</h3><p data-i18n="s5p">Entrega acompanhada em produção, ouvido em quem usa e ajuste de rota sem ego. Produto entregue não é produto encerrado — é produto começando a provar valor.</p><div class="bar"></div></article>
-  </div>
-</section>
-
-<!-- ============ TRAJETÓRIA ============ -->
-<section id="trajetoria" aria-labelledby="traj-title">
-  <div class="sec-head reveal"><span class="sec-index">04 /</span><h2 class="sec-title" id="traj-title" data-i18n="journeyTitle">Trajetória</h2></div>
-  <div class="timeline" id="timelineList">
-    <article class="job reveal">
-      <span class="when" data-i18n="whenNow">2025 — atual</span>
-      <div>
-        <h3>Technical Product Owner</h3>
-        <p class="where" data-i18n="j1w">produtos digitais · saúde e setor público</p>
-        <p data-i18n="j1p">Respondo por <strong>diversos produtos em produção</strong> — entre eles uma plataforma de gestão de jornada de programa público, soluções de <strong>recrutamento e seleção</strong>, portais internos e outros sistemas que sustentam operações institucionais complexas. Discovery, backlog, refinamento técnico-funcional e validação em produção — o ciclo completo, sob minha condução.</p>
-      </div>
-    </article>
-    <article class="job reveal">
-      <span class="when" data-i18n="whenPrev">etapa anterior</span>
-      <div>
-        <h3 data-i18n="j2t">Desenvolvedora Front-end</h3>
-        <p class="where" data-i18n="j2w">produtos institucionais · React · TypeScript</p>
-        <p data-i18n="j2p">Interfaces de sistemas institucionais em produção e definição dos <strong>padrões de arquitetura front-end</strong> que o time adotou. Contribuí para o portal de acesso rápido integrado ao microsserviço de autenticação e para ideias do serviço de precificação que apoiaram a conquista de novos contratos. Mesmo como dev, eu já pensava como produto.</p>
-        <p class="note" data-i18n="j2note">→ detalhes na <a href="#dev">seção de desenvolvimento</a></p>
-      </div>
-    </article>
-    <article class="job reveal">
-      <span class="when">2023 — 2025</span>
-      <div>
-        <h3 data-i18n="j3t">Desenvolvedora de Sistemas</h3>
-        <p class="where">PHP/Laravel · Java · Oracle · MySQL</p>
-        <p data-i18n="j3p">Sistemas web e corporativos com regras de negócio complexas, modelagem de dados e manutenção de legado. A escola prática — e implacável — de como software institucional realmente se comporta.</p>
-      </div>
-    </article>
-    <article class="job reveal">
-      <span class="when">UEFS</span>
-      <div>
-        <h3 data-i18n="j4t">Liderança no IEEE</h3>
-        <p class="where">Student Branch · TISP · WIE</p>
-        <p data-i18n="j4p"><strong>Presidente do Student Branch e do TISP</strong>, com atuação no WIE (Women in Engineering). Liderei equipes voluntárias, programas educacionais e articulação institucional — gestão de verdade, sem autoridade formal para esconder atrás.</p>
-      </div>
-    </article>
-    <article class="job reveal">
-      <span class="when">2021 — 2025</span>
-      <div>
-        <h3 data-i18n="j5t">Ciência da Computação</h3>
-        <p class="where" data-i18n="j5w">UEFS · formação complementar em UX/UI (2022)</p>
-        <p data-i18n="j5p">Bacharelado com liderança estudantil, extensão e pesquisa — mais a camada de UX/UI que hoje sustenta cada decisão de produto que tomo.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ============ DEV ============ -->
-<section id="dev" aria-labelledby="dev-title">
-  <div class="sec-head reveal"><span class="sec-index">05 /</span><h2 class="sec-title" id="dev-title" data-i18n="devTitle">Também desenvolvo</h2></div>
-  <p class="sec-sub reveal" data-i18n="devSub">A segunda frente, sem asterisco e sem prazo de validade: experiência comprovada de engenharia, mantida ativa. Para vagas de desenvolvimento, esta é a seção que importa.</p>
-
-  <div class="dev-panel reveal" id="devPanel">
-    <div class="scan" aria-hidden="true"></div>
-    <p class="dev-mode-line"><span id="devLine">$ lais --mode=developer</span><span class="cursor" aria-hidden="true"></span></p>
-
-    <div class="dev-grid">
-      <div>
-        <h3 data-i18n="devH3">Antes de decidir o que construir, <span class="mono-accent">eu construía</span> — e continuo construindo.</h3>
-        <p data-i18n="devP1">Fui desenvolvedora front-end e full stack: defini padrão de arquitetura, integrei microsserviço de autenticação e mantive sistemas corporativos em produção, com regras densas. Essa base sustenta meu trabalho de produto — e segue disponível, afiada, para <strong>oportunidades de desenvolvimento</strong>.</p>
-        <p data-i18n="devP2"><strong>React e TypeScript</strong> são meu ambiente principal. PHP/Laravel, Java e bancos relacionais completam um repertório testado em produção — não em tutorial.</p>
-      </div>
-      <div class="code-card tilt" aria-label="Resumo profissional em código" data-i18n-aria="codeAria">
-        <div class="code-bar"><i></i><i></i><i></i><span>lais.ts</span></div>
-        <pre><code><span class="kw">const</span> lais = {
-  <span class="prop">role</span>: <span class="str">"Technical Product Owner"</span>,
-  <span class="prop">alsoShipsCode</span>: <span class="kw">true</span>,
-  <span class="prop">stack</span>: [<span class="str">"React"</span>, <span class="str">"TypeScript"</span>,
-          <span class="str">"PHP/Laravel"</span>, <span class="str">"Java"</span>],
-  <span class="prop">data</span>: [<span class="str">"Oracle"</span>, <span class="str">"MySQL"</span>],
-  <span class="prop">focus</span>: <span class="fn">decide</span>(<span class="str" data-i18n="codeImpact">"impacto"</span>, <span class="str" data-i18n="codeFeas">"viabilidade"</span>),
-  <span class="cm" data-i18n="codeComment">// aberta a vagas de produto e dev</span>
-};</code></pre>
-      </div>
-    </div>
-
-    <h3 class="dev-sub" data-i18n="devProjects">Projetos próprios</h3>
-    <div class="projects" id="projectsList">
-      <article class="project spot tilt reveal" style="--d:0">
-        <span class="arrow-dot" aria-hidden="true">↗</span>
-        <h4>Certify</h4>
-        <p data-i18n="proj1p">Gerador de certificados em PDF executado no navegador, com download em lote. Nasceu de uma dor operacional real — emissão manual, um a um — e a eliminou.</p>
-        <span class="stack">React · jsPDF · JSZip</span>
-      </article>
-      <article class="project spot tilt reveal" style="--d:1">
-        <span class="arrow-dot" aria-hidden="true">↗</span>
-        <h4>Flic</h4>
-        <p data-i18n="proj2p">Catálogo de filmes sobre a API do TMDb — listagem, busca e detalhe. Consumo de API, estados de interface e responsividade tratados com rigor.</p>
-        <span class="stack">React · API TMDb</span>
-      </article>
-      <article class="project spot tilt reveal" style="--d:2">
-        <span class="arrow-dot" aria-hidden="true">↗</span>
-        <h4 data-i18n="proj3t">Sistema de gestão</h4>
-        <p data-i18n="proj3p">Sistema web de cadastro, consulta e manutenção de registros, com banco relacional e regras de negócio consistentes do início ao fim.</p>
-        <span class="stack">PHP · MySQL</span>
-      </article>
-    </div>
-
-    <h3 class="dev-sub">Stack</h3>
-    <div class="stack-groups">
-      <div class="stack-group reveal" style="--d:0">
-        <h4>Front-end</h4>
-        <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">HTML · CSS</span><span class="chip">Figma</span></div>
-      </div>
-      <div class="stack-group reveal" style="--d:1">
-        <h4 data-i18n="stackBack">Back-end e dados</h4>
-        <div class="chips"><span class="chip">PHP / Laravel</span><span class="chip">Java</span><span class="chip">Oracle</span><span class="chip">MySQL</span><span class="chip">APIs REST</span><span class="chip" data-i18n="chipMicro">Microsserviços</span></div>
-      </div>
-      <div class="stack-group reveal" style="--d:2">
-        <h4 data-i18n="stackEng">Engenharia</h4>
-        <div class="chips"><span class="chip">Git / GitHub</span><span class="chip" data-i18n="chipArchFe">Arquitetura front-end</span><span class="chip">Scrum</span><span class="chip">Code review</span></div>
-      </div>
-    </div>
-
-    <div class="dev-cta">
-      <div>
-        <h4 data-i18n="devCtaT">Vaga de desenvolvimento? Também é comigo.</h4>
-        <p data-i18n="devCtaP">Aberta a posições front-end e full stack — com um diferencial que nenhum outro dev oferece: já estive do lado de produto e sei exatamente o custo de um requisito mal escrito.</p>
-      </div>
-      <div class="actions">
-        <a class="btn magnetic" href="https://github.com/llaislara" target="_blank" rel="noopener">GitHub <span class="arr" aria-hidden="true">↗</span></a>
-        <a class="btn magnetic" href="https://www.linkedin.com/in/laisbaptista/" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PUBLICAÇÕES ============ -->
-<section id="publicacoes" aria-labelledby="pub-title">
-  <div class="sec-head reveal"><span class="sec-index">06 /</span><h2 class="sec-title" id="pub-title" data-i18n="pubTitle">Publicações e liderança</h2></div>
-  <div class="pub-grid" id="pubGrid">
-    <article class="pub spot tilt reveal" style="--d:0">
-      <span class="k" data-i18n="pub1k">Pesquisa</span><h3 data-i18n="pub1t">Publicações IEEE e EduComp</h3>
-      <p data-i18n="pub1p">Trabalhos sobre ensino de computação e programas educacionais na UEFS — pesquisa aplicada a problemas concretos, publicada e revisada por pares.</p>
-    </article>
-    <article class="pub featured spot tilt reveal" style="--d:1">
-      <span class="k" data-i18n="pub2k">Liderança</span><h3 data-i18n="pub2t">Presidência no IEEE</h3>
-      <p data-i18n="pub2p">Student Branch e TISP: equipes voluntárias, prazos reais e articulação com instituições parceiras. Liderança que funciona sem cargo para impor — só com credibilidade.</p>
-    </article>
-    <article class="pub spot tilt reveal" style="--d:2">
-      <span class="k" data-i18n="pub3k">Comunidade</span><h3>Women in Engineering</h3>
-      <p data-i18n="pub3p">Iniciativas para ampliar a presença de mulheres na engenharia e na computação. Não é pauta de ocasião: é causa que sustento com trabalho.</p>
-    </article>
-    <article class="pub spot tilt reveal" style="--d:3">
-      <span class="k" data-i18n="pub4k">Escrita</span><h3 data-i18n="pub4t">Crônicas de tecnologia</h3>
-      <p data-i18n="pub4p">Textos sobre o cotidiano de produto e desenvolvimento. Quem escreve bem, especifica bem — comunicação clara é parte do trabalho, dentro e fora da sprint.</p>
-    </article>
-  </div>
-</section>
-
-<!-- ============ CURRÍCULO ============ -->
-<section id="curriculo" aria-labelledby="cv-title">
-  <div class="sec-head reveal"><span class="sec-index">07 /</span><h2 class="sec-title" id="cv-title" data-i18n="cvTitle">Currículo</h2></div>
-  <p class="sec-sub reveal" data-i18n="cvSub">Versão completa, estruturada para leitura humana e triagem automatizada — e disponível nos dois idiomas pelo botão PT | EN. Baixe, copie ou imprima esta página pelo navegador: apenas o currículo sai na folha.</p>
-
-  <details class="resume-box reveal">
-    <summary data-i18n="cvSummary">Abrir currículo completo <span class="hint">technical product owner · pt-br</span><span class="plus" aria-hidden="true">+</span></summary>
-    <div class="resume-bar">
-      <button class="btn solid magnetic" type="button" id="btn-download" data-i18n="btnDownload">Baixar (.txt) <span class="arr" aria-hidden="true">↓</span></button>
-      <button class="btn magnetic" type="button" id="btn-copy" data-i18n="btnCopy">Copiar texto <span class="arr" aria-hidden="true">⧉</span></button>
-    </div>
-
-    <article class="resume" id="resume-text" aria-label="Texto do currículo" data-i18n-aria="resumeAria">
-      <h3 class="name">Laís Baptista</h3>
-      <p class="headline" data-i18n="rHeadline">Technical Product Owner | Produtos digitais para saúde e setor público | Discovery, backlog, APIs e arquitetura</p>
-      <p class="contact-line">LinkedIn: linkedin.com/in/laisbaptista · GitHub: github.com/llaislara · Portfólio: llaislara.github.io/showcase</p>
-
-      <h4 data-i18n="rSummary">Resumo</h4>
-      <p data-i18n="rP1">Technical Product Owner de perfil raro: domino produto e engenharia na mesma profundidade. Conduzo diversos produtos digitais em produção para saúde, setor público e operações institucionais complexas, entre negócio, experiência do usuário e tecnologia — descubro problemas, defino requisitos, priorizo o backlog e entrego considerando impacto, viabilidade técnica, dependências e qualidade.</p>
-      <p data-i18n="rP2">Sou Product Owner de um portfólio amplo de produtos em operação — entre eles uma <strong>plataforma de gestão de jornada de programa público</strong>, case reconhecido em publicação oficial do Governo da Bahia que me cita nominalmente como product owner, soluções de <strong>recrutamento e seleção</strong>, portais internos e outros sistemas institucionais. Minha base full stack (React, TypeScript, APIs e bancos de dados) me permite decidir arquitetura, integrações e trade-offs de igual para igual com a engenharia.</p>
-
-      <h4 data-i18n="rSkills">Competências</h4>
-      <p data-i18n="rSkillsList">Technical Product Ownership · Discovery · Gestão e priorização de backlog · Roadmap · Histórias de usuário · Critérios de aceite · Regras de negócio · Scrum · Gestão de stakeholders · Refinamento técnico-funcional · APIs e integrações · Arquitetura de sistemas · Microsserviços · UX/UI · Digitalização de processos · Produtos para saúde e setor público (GovTech) · React · TypeScript · PHP/Laravel · Java · Oracle · MySQL</p>
-
-      <h4 data-i18n="rExp">Experiência</h4>
-      <div class="r-job">
-        <div class="r-job-head"><strong data-i18n="rJob1">Technical Product Owner — produtos digitais para saúde e setor público</strong><span class="r-when" data-i18n="whenNow">2025 — atual</span></div>
-        <ul>
-          <li data-i18n="rl1">Product Owner de <strong>diversos produtos em produção</strong>, incluindo plataforma de gestão de jornada de programa público que centraliza informações e acompanha participantes com transparência, rastreabilidade e governança dos dados — case reconhecido em publicação oficial do Governo da Bahia.</li>
-          <li data-i18n="rl2">Product Owner de soluções de <strong>recrutamento e seleção</strong> e de outros sistemas institucionais em operação, digitalizando etapas antes manuais e organizando fluxos para equipes internas e usuários finais.</li>
-          <li data-i18n="rl3">Gestão e priorização de backlog por impacto, urgência, esforço e dependências técnicas.</li>
-          <li data-i18n="rl4">Levantamento e refinamento de requisitos com stakeholders e usuários; escrita de histórias de usuário, regras de negócio e critérios de aceite.</li>
-          <li data-i18n="rl5">Alinhamento contínuo entre áreas institucionais, UX e desenvolvimento; validação de funcionalidades e identificação de melhorias.</li>
-          <li data-i18n="rl6">Refinamento técnico das demandas: arquitetura, integrações e trade-offs discutidos com engenharia antes do comprometimento de prazos.</li>
-        </ul>
-      </div>
-      <div class="r-job">
-        <div class="r-job-head"><strong data-i18n="rJob2">Desenvolvedora Front-end — produtos institucionais em produção</strong><span class="r-when" data-i18n="whenPrev">etapa anterior</span></div>
-        <ul>
-          <li data-i18n="rl7">Desenvolvimento de interfaces e funcionalidades com <strong>React e TypeScript</strong> em sistemas institucionais em produção.</li>
-          <li data-i18n="rl8">Definição de <strong>padrões de arquitetura front-end</strong> adotados pelo time de desenvolvimento.</li>
-          <li data-i18n="rl9">Contribuição na criação do <strong>portal interno de acesso rápido</strong>, integrado ao microsserviço de autenticação.</li>
-          <li data-i18n="rl10">Ideias para um <strong>serviço de precificação</strong> institucional, contribuindo para a conquista de novos contratos.</li>
-        </ul>
-      </div>
-      <div class="r-job">
-        <div class="r-job-head"><strong data-i18n="rJob3">Desenvolvedora de Sistemas</strong><span class="r-when">2023 — 2025</span></div>
-        <ul>
-          <li data-i18n="rl11">Desenvolvimento e manutenção de sistemas com <strong>PHP/Laravel, Java, Oracle e MySQL</strong>, incluindo regras de negócio complexas e modelagem de dados.</li>
-        </ul>
-      </div>
-
-      <h4 data-i18n="rLeadPub">Liderança e publicações</h4>
-      <ul>
-        <li data-i18n="rl12"><strong>Presidente do IEEE Student Branch UEFS e do TISP</strong> (Teacher In-Service Program); atuação no WIE (Women in Engineering).</li>
-        <li data-i18n="rl13">Coordenação de equipes, organização de programas educacionais e articulação com instituições parceiras.</li>
-        <li data-i18n="rl14">Publicações em <strong>IEEE e EduComp</strong> nas áreas de educação e tecnologia.</li>
-      </ul>
-
-      <h4 data-i18n="rEdu">Formação</h4>
-      <ul>
-        <li data-i18n="rl15"><strong>Bacharelado em Ciência da Computação</strong> — Universidade Estadual de Feira de Santana (UEFS), 2021–2025.</li>
-        <li data-i18n="rl16">Formação complementar em <strong>UX/UI</strong> (2022).</li>
-      </ul>
-
-      <h4 data-i18n="rEdge">Diferencial</h4>
-      <p data-i18n="rEdgeP">Sou a ponte entre negócio e engenharia — e atravesso dos dois lados. Traduzo necessidades complexas em entregas claras e viáveis, decidindo prioridades com domínio de impacto, arquitetura, dependências e custo de implementação. Também atuo como desenvolvedora (React, TypeScript, PHP/Laravel, Java) e estou aberta às melhores vagas de produto e de desenvolvimento.</p>
-    </article>
-  </details>
-</section>
-
-<!-- ============ CONTATO ============ -->
-<section class="contact" id="contato" aria-labelledby="contato-title">
-  <div class="sec-head reveal"><span class="sec-index">08 /</span><span class="mono" style="color:var(--faint);font-size:.85rem" data-i18n="nextStep">próximo passo</span></div>
-  <h2 id="contato-title" class="reveal" style="margin-top:34px" data-i18n="contactTitle">Times comuns escolhem entre produto e código. <span class="shiny">Comigo, você não escolhe.</span></h2>
-  <p class="reveal" data-i18n="contactP">Levo comigo um portfólio de diversos produtos em produção — e estou aberta às melhores oportunidades como <strong>Technical Product Owner</strong>, bem como a vagas de <strong>desenvolvimento</strong>. Se o seu time precisa de alguém que decida com evidência e entregue sem tradução, o caminho mais rápido é o LinkedIn.</p>
-  <div class="hero-actions reveal" style="margin-top:0">
-    <a class="btn solid magnetic" href="https://www.linkedin.com/in/laisbaptista/" target="_blank" rel="noopener" data-i18n="btnLinkedin">Falar no LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
-    <a class="btn magnetic" href="https://github.com/llaislara" target="_blank" rel="noopener">GitHub <span class="arr" aria-hidden="true">↗</span></a>
-    <a class="btn amber magnetic" href="#curriculo" data-i18n="btnResume">Currículo <span class="arr" aria-hidden="true">↓</span></a>
-  </div>
+<section class="contact" id="contato">
+<div>
+<span class="sec-kicker">09 / Próximo passo · Disponível para liderança de produto</span>
+<h2>Produtos complexos precisam de estratégia, liderança e decisões bem fundamentadas.</h2>
+<p>Atuo conectando objetivos de negócio, experiência do usuário e engenharia para conduzir produtos digitais do discovery à operação e evolução contínua. Se sua organização busca uma liderança de produto capaz de navegar entre estratégia e execução, conduzir equipes multidisciplinares e transformar problemas complexos em soluções que geram resultados, vamos conversar.</p>
+<div class="hero-cta">
+<a class="btn primary" href="https://www.linkedin.com/in/llaislara/" target="_blank" rel="noopener">Falar no LinkedIn ↗</a>
+<a class="btn" href="https://github.com/llaislara" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="curriculo-lais-lara-tpm.pdf" download>⤓ Baixar currículo</a>
+</div></div>
+<div class="contact-card reveal">
+<span class="cc-label">Contato direto</span>
+<h3>Canais &amp; Disponibilidade</h3>
+<div class="cc-label">E-mail profissional</div>
+<a class="mail" href="mailto:lais.lara.baptista@gmail.com">lais.lara.baptista@gmail.com</a>
+<div class="cc-label">Posições-alvo</div>
+<p>Technical Product Manager · Product Manager · Product Lead</p>
+<div class="cc-label">Redes &amp; código</div>
+<p><a href="https://www.linkedin.com/in/llaislara/" target="_blank" rel="noopener">linkedin.com/in/llaislara</a> · <a href="https://github.com/llaislara" target="_blank" rel="noopener">github.com/llaislara</a></p>
+<div class="cc-label">Currículo</div>
+<p><a href="curriculo-lais-lara-tpm.pdf" download>Baixar currículo em PDF ⤓</a></p>
+</div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;width:100%;padding:0">
-    <span>© Laís Baptista — Technical Product Owner</span>
-    <span>
-      <a href="https://www.linkedin.com/in/laisbaptista/" target="_blank" rel="noopener">LinkedIn</a> ·
-      <a href="https://github.com/llaislara" target="_blank" rel="noopener">GitHub</a> ·
-      <a href="#inicio" data-i18n="backTop">Voltar ao topo ↑</a> ·
-    </span>
-  </div>
-</footer>
+<footer><div class="foot-in">
+<div><b>Laís Lara — Technical Product Manager</b><br><span>Product Strategy · Technical Leadership · Product Delivery</span></div>
+<nav><a href="https://www.linkedin.com/in/llaislara/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/llaislara" target="_blank" rel="noopener">GitHub</a><a href="mailto:lais.lara.baptista@gmail.com">E-mail</a><a href="#quadro">Voltar ao topo</a></nav>
+</div></footer>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="m-title">
+<div class="modal">
+<div class="modal-head"><span class="code" id="m-code"></span><span class="badge" id="m-badge"></span><span class="spacer"></span>
+<button class="icon-btn" id="m-prev" aria-label="Card anterior">‹</button>
+<button class="icon-btn" id="m-next" aria-label="Próximo card">›</button>
+<button class="icon-btn" id="m-close" aria-label="Fechar">✕</button></div>
+<div class="modal-body">
+<div class="ctx" id="m-ctx"></div>
+<h2 id="m-title"></h2>
+<p class="desc" id="m-desc"></p>
+<div class="mmetrics" id="m-metrics"></div>
+<div class="tabs" id="m-tabs">
+<button class="tab active" data-pane="visao">Visão Geral &amp; Decisões</button>
+<button class="tab" data-pane="resultados" id="tab-results">Resultados &amp; Evidência</button>
+</div>
+<div class="pane" id="pane-visao"></div>
+<div class="pane" id="pane-resultados" hidden></div>
+</div>
+<div class="modal-foot"><span class="who">Laís Lara · Technical Product Manager</span>
+<a class="btn primary" id="m-link" target="_blank" rel="noopener" hidden></a></div>
+</div></div>
 
 <script>
-(function(){
-  "use strict";
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var finePointer = window.matchMedia("(pointer: fine)").matches;
-
-  /* ---- i18n PT/EN ---- */
-  var I18N_EN = {"navAbout": "About", "navJourney": "Experience", "navContact": "Contact ↗", "status": "<span class=\"dot\" aria-hidden=\"true\"></span> multiple products in production · health &amp; public sector · open to outstanding opportunities", "heroTitle": "The bridge between <span class=\"shiny\">business and engineering</span> — and I cross from both sides.", "heroSub": "I'm a Technical Product Owner leading <strong>multiple digital products in production</strong> for health, the public sector and complex institutional operations: discovery, prioritization and delivery of systems with dense rules, many stakeholders and real impact. My edge is rare — <strong>I used to be the engineering team</strong>. React, TypeScript, APIs and architecture aren't vocabulary to me: they're the ground where I decide, with evidence, what to build, in what order, and at what cost.", "btnCases": "See the cases <span class=\"arr\" aria-hidden=\"true\">↗</span>", "btnDev": "My developer side <span class=\"arr\" aria-hidden=\"true\">↗</span>", "stat1": "Products in production under my leadership — a broad portfolio, running every day", "stat2": "Case recognized in an official Government of Bahia publication", "unitFronts": " fronts", "stat3": "Fronts mastered: product and code", "stat4": "Computer Science · IEEE presidency", "backlogPrio": "Backlog &amp; prioritization", "userStories": "User stories", "acceptance": "Acceptance criteria", "apisInt": "APIs &amp; integrations", "sysArch": "Systems architecture", "govtech": "GovTech &amp; public health", "aboutTitle": "About", "aboutLead": "Some POs talk to engineering. Some developers talk to the business. I'm the professional who does both — no translator needed.", "aboutP2": "I started my career building software: front-end, back-end, corporate systems and legacy code. When I moved into product, I didn't leave engineering behind — I brought it with me. <strong>I read architecture, estimate risk and challenge trade-offs</strong> in the same conversation where I run discovery with real users, prioritize by impact and negotiate with public-sector stakeholders, where business rules and compliance decide whether a system succeeds or fails.", "aboutP3": "Today I'm accountable for a broad portfolio of products in production that digitize critical processes across health, the public sector and complex institutional operations — well beyond the examples shown on this page. My standard is non-negotiable: <strong>understand the problem before committing the team</strong>, write requirements engineering can build without guesswork, and validate every delivery with the people who operate the system daily. That's how complex products become shipped products.", "arch": "Architecture", "specTitle": "Fact sheet", "dtRole": "role", "dtOrg": "focus", "dtBase": "technical base", "dtDomain": "domain", "ddDomain": "Health · public sector · complex operations", "dtEdu": "education", "ddEdu": "Computer Science — UEFS", "dtLead": "leadership", "ddLead": "IEEE UEFS presidency", "dtAvail": "availability", "ddAvail": "Product and development", "casesSub": "Selected examples from a much larger portfolio of products in production. In each one: the problem nobody had solved, the decisions I made, and the result that stuck.", "lblProblem": "Problem", "lblDecisions": "Decisions", "lblOutcome": "Outcome", "c1k": "Case 01 — selected example", "c1t": "Journey-management platform for a public program", "c1w": "product in production<br>health &amp; public sector · journey management", "c1p": "The journey of participants in a public program was tracked through manual controls and scattered information. Without a consolidated view, operations lost traceability — and spent their time double-checking instead of managing.", "c1d": "I led discovery with the people who run the project, translated the program's rules into <strong>stories and acceptance criteria</strong> built to leave no ambiguity, and sequenced the backlog by operational impact: tracking core first, then governance and transparency. Every release, one problem less.", "c1r": "The journey centralized in a single system, with history, traceability and data governance. The case was <strong>recognized in an official Government of Bahia publication</strong>, citing me by name as the system's product owner. Public proof, not a promise.", "tagRules": "business rules", "tagGov": "data governance", "c1go": "Official publication <span class=\"arr\" aria-hidden=\"true\">↗</span>", "c2t": "Recruitment &amp; selection system", "c2w": "product in production<br>process digitization", "c2p": "Selection processes with multiple stages, documents and deadlines lived in manual controls: rework for the team, opacity for candidates awaiting results, and risk in every manual check.", "c2d": "I mapped the flow end to end with every area involved and attacked the highest-friction points first — digitizing everything at once is how projects die. The <strong>selection rules</strong> got obsessive refinement: in a public selection process, a rule error isn't a bug, it's a legal risk.", "c2r": "Organized, auditable flows, an end to parallel controls, and clear status for staff and candidates at every stage. A selection process with the seriousness it demands.", "tagFlowUx": "flow UX", "tagCompliance": "compliance", "c3t": "Quick-access portal", "c3w": "product in production<br>internal portal · integrations", "c3p": "Complex institutional operations accumulate several internal systems, each with its own door and its own authentication. Daily friction for everyone — and tools nobody discovered.", "c3d": "Instead of creating yet another credential, we reused the <strong>existing authentication microservice</strong>: a single entry point, integrated across every system. The technically correct decision was also the best user experience — that's the kind of decision I make.", "c3r": "One login. Every system. Simplified access for teams and a reusable integration base for every internal product that comes next.", "tagMicro": "microservices", "tagAuth": "authentication", "tagInternal": "internal product", "howTitle": "How I work", "howSub": "A method sharpened across multiple products in production, under real constraints: public deadlines, complex rules and users who can't wait for the next release. No process theater — only what ships.", "stepDef": "Definition", "s2p": "Stories, business rules and acceptance criteria written to eliminate ambiguity — not to fill a template. My requirements don't generate questions, they generate code.", "stepPrio": "Prioritization", "s3p": "Backlog ordered by impact, urgency, effort and technical dependencies. Every choice has a reason — and I defend each one, with evidence, in front of anyone.", "stepFeas": "Feasibility", "s4p": "Technical refinement as a peer of engineering: architecture, integrations, debt and risk on the table before any deadline commitment. No surprises later.", "stepVal": "Validation", "s5p": "Delivery followed in production, listening to real users, course-correcting without ego. A shipped product isn't a finished product — it's a product starting to prove value.", "s1p": "Interviews and observation of the real operation before any solution. Solving the right problem is worth infinitely more than quickly shipping the wrong one.", "journeyTitle": "Experience", "whenNow": "2025 — present", "j1p": "I own <strong>multiple products in production</strong> — including a journey-management platform for a public program, <strong>recruitment &amp; selection</strong> solutions, internal portals and other systems sustaining complex institutional operations. Discovery, backlog, technical-functional refinement and production validation — the full cycle, under my leadership.", "whenPrev": "previous chapter", "j2t": "Front-end Developer", "j2p": "Interfaces for institutional systems in production and the <strong>front-end architecture standards</strong> the team adopted. I contributed to the quick-access portal integrated with the authentication microservice and to pricing-service ideas that helped win new contracts. Even as a developer, I already thought like product.", "j2note": "→ details in the <a href=\"#dev\">development section</a>", "j3t": "Systems Developer", "j3p": "Web and corporate systems with complex business rules, data modeling and legacy maintenance. The practical — and unforgiving — school of how institutional software really behaves.", "j4t": "IEEE Leadership", "j4p": "<strong>President of the Student Branch and TISP</strong>, active in WIE (Women in Engineering). I led volunteer teams, educational programs and institutional partnerships — real management, with no formal authority to hide behind.", "j5t": "Computer Science", "j5w": "UEFS · additional training in UX/UI (2022)", "j5p": "A bachelor's degree with student leadership, outreach and research — plus the UX/UI layer that now underpins every product decision I make.", "devTitle": "I also build software", "devSub": "The second front, no asterisk and no expiration date: proven engineering experience, kept active. For development roles, this is the section that matters.", "devH3": "Before deciding what to build, <span class=\"mono-accent\">I built it</span> — and I still do.", "devP1": "I've been a front-end and full-stack developer: I set architecture standards, integrated an authentication microservice and maintained corporate systems in production with dense rules. That background sustains my product work — and remains available, sharp, for <strong>development opportunities</strong>.", "devP2": "<strong>React and TypeScript</strong> are my home ground. PHP/Laravel, Java and relational databases complete a repertoire tested in production — not in tutorials.", "codeImpact": "\"impact\"", "codeFeas": "\"feasibility\"", "codeComment": "// open to product and dev roles", "devProjects": "Personal projects", "proj1p": "In-browser PDF certificate generator with batch download. Born from a real operational pain — manual, one-by-one issuance — and it eliminated it.", "proj2p": "Movie catalog built on the TMDb API — listing, search and detail views. API consumption, interface states and responsiveness handled with rigor.", "proj3t": "Management system", "proj3p": "Web system for creating, querying and maintaining records, with a relational database and consistent business rules end to end.", "stackBack": "Back-end &amp; data", "stackEng": "Engineering", "chipMicro": "Microservices", "chipArchFe": "Front-end architecture", "devCtaT": "A development role? That's me too.", "devCtaP": "Open to front-end and full-stack positions — with an edge no other developer offers: I've sat on the product side and know exactly what a poorly written requirement costs.", "pubTitle": "Publications &amp; leadership", "pub1k": "Research", "pub1t": "IEEE and EduComp publications", "pub1p": "Work on computing education and educational programs at UEFS — applied research on concrete problems, published and peer-reviewed.", "pub2k": "Leadership", "pub2t": "IEEE Presidency", "pub2p": "Student Branch and TISP: volunteer teams, real deadlines and partnerships with institutions. Leadership that works without a title to enforce it — credibility only.", "pub3k": "Community", "pub3p": "Initiatives to expand women's presence in engineering and computing. Not a seasonal talking point: a cause I sustain with work.", "pub4k": "Writing", "pub4t": "Tech chronicles", "pub4p": "Writing about the daily reality of product and development. People who write well, specify well — clear communication is part of the job, in and out of the sprint.", "cvTitle": "Résumé", "cvSub": "The full version, structured for human reading and automated screening — available in both languages via the PT | EN toggle. Download, copy, or print this page from your browser: only the résumé comes out.", "cvSummary": "Open full résumé <span class=\"hint\">technical product owner · en</span><span class=\"plus\" aria-hidden=\"true\">+</span>", "btnDownload": "Download (.txt) <span class=\"arr\" aria-hidden=\"true\">↓</span>", "btnCopy": "Copy text <span class=\"arr\" aria-hidden=\"true\">⧉</span>", "rHeadline": "Technical Product Owner | Digital products for health and the public sector | Discovery, backlog, APIs and architecture", "rSummary": "Summary", "rP1": "Technical Product Owner with a rare profile: I master product and engineering at the same depth. I lead multiple digital products in production for health, the public sector and complex institutional operations, across business, user experience and technology — discovering problems, defining requirements, prioritizing the backlog and delivering with impact, technical feasibility, dependencies and quality in view.", "rP2": "I'm the Product Owner of a broad portfolio of products in operation — including a <strong>journey-management platform for a public program</strong>, a case recognized in an official Government of Bahia publication citing me by name as product owner, <strong>recruitment &amp; selection</strong> solutions, internal portals and other institutional systems. My full-stack background (React, TypeScript, APIs and databases) lets me decide architecture, integrations and trade-offs as a peer of engineering.", "rSkills": "Skills", "rSkillsList": "Technical Product Ownership · Discovery · Backlog management and prioritization · Roadmap · User stories · Acceptance criteria · Business rules · Scrum · Stakeholder management · Technical-functional refinement · APIs and integrations · Systems architecture · Microservices · UX/UI · Process digitization · Health and public-sector products (GovTech) · React · TypeScript · PHP/Laravel · Java · Oracle · MySQL", "rExp": "Experience", "rJob2": "Front-end Developer — institutional products in production", "rJob3": "Systems Developer", "rl1": "Product Owner of <strong>multiple products in production</strong>, including a journey-management platform for a public program that centralizes information and tracks participants with transparency, traceability and data governance — a case recognized in an official Government of Bahia publication.", "rl2": "Product Owner of <strong>recruitment &amp; selection</strong> solutions and other institutional systems in operation, digitizing previously manual stages and organizing flows for internal teams and end users.", "rl3": "Backlog management and prioritization by impact, urgency, effort and technical dependencies.", "rl4": "Requirements discovery and refinement with stakeholders and users; writing user stories, business rules and acceptance criteria.", "rl5": "Continuous alignment across institutional areas, UX and development; feature validation and improvement identification.", "rl6": "Technical refinement of demands: architecture, integrations and trade-offs settled with engineering before deadline commitments.", "rl7": "Development of interfaces and features with <strong>React and TypeScript</strong> across institutional systems in production.", "rl8": "Definition of the <strong>front-end architecture standards</strong> adopted by the development team.", "rl9": "Contribution to the <strong>internal quick-access portal</strong>, integrated with the authentication microservice.", "rl10": "Ideas for an institutional <strong>pricing service</strong>, contributing to winning new contracts.", "rl11": "Development and maintenance of systems with <strong>PHP/Laravel, Java, Oracle and MySQL</strong>, including complex business rules and data modeling.", "rl12": "<strong>President of the IEEE Student Branch UEFS and TISP</strong> (Teacher In-Service Program); active in WIE (Women in Engineering).", "rl13": "Team coordination, organization of educational programs and partnerships with institutions.", "rl14": "Publications in <strong>IEEE and EduComp</strong> in education and technology.", "rl15": "<strong>Bachelor's in Computer Science</strong> — State University of Feira de Santana (UEFS), 2021–2025.", "rl16": "Additional training in <strong>UX/UI</strong> (2022).", "rLeadPub": "Leadership &amp; publications", "rEdu": "Education", "rEdge": "What sets me apart", "rEdgeP": "I'm the bridge between business and engineering — and I cross from both sides. I translate complex needs into clear, feasible deliveries, deciding priorities with command of impact, architecture, dependencies and implementation cost. I also work as a developer (React, TypeScript, PHP/Laravel, Java) and I'm open to outstanding product and development roles.", "nextStep": "next step", "contactTitle": "Ordinary teams choose between product and code. <span class=\"shiny\">With me, you don't have to.</span>", "contactP": "I bring a portfolio of multiple products in production — and I'm open to outstanding <strong>Technical Product Owner</strong> opportunities, as well as <strong>development</strong> roles. If your team needs someone who decides with evidence and delivers without translation, LinkedIn is the fastest path.", "btnLinkedin": "Message me on LinkedIn <span class=\"arr\" aria-hidden=\"true\">↗</span>", "btnResume": "Résumé <span class=\"arr\" aria-hidden=\"true\">↓</span>", "stat1num": "Multiple", "ddOrg": "Multiple products in production", "j1w": "digital products · health &amp; public sector", "j2w": "institutional products · React · TypeScript", "rJob1": "Technical Product Owner — digital products for health &amp; the public sector", "backTop": "Back to top ↑"};
-  var I18N_EN_ARIA = {"navAria": "Portfolio sections", "metaAria": "Summary in numbers", "chipsAria": "Core skills", "specAria": "Summary card", "codeAria": "Professional summary in code", "resumeAria": "Résumé text"};
-  var CMS_DATA = null; /* preenchido quando content/*.json carrega (GitHub Pages) */
-  var currentLang = "pt";
-  try { if (localStorage.getItem("lais-lang") === "en") currentLang = "en"; } catch (e) {}
-  document.querySelectorAll("[data-i18n]").forEach(function(el){ el._pt = el.innerHTML; });
-  document.querySelectorAll("[data-i18n-aria]").forEach(function(el){ el._ptAria = el.getAttribute("aria-label"); });
-  var DEV_LINE = {
-    pt: "$ lais --mode=developer  \u2192  stack carregada: React \u00b7 TypeScript \u00b7 PHP/Laravel \u00b7 Java",
-    en: "$ lais --mode=developer  \u2192  stack loaded: React \u00b7 TypeScript \u00b7 PHP/Laravel \u00b7 Java"
-  };
-  function applyLang(lang, initial){
-    currentLang = lang;
-    document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
-    document.title = lang === "en" ? "La\u00eds Baptista \u2014 Technical Product Owner" : "La\u00eds Baptista \u2014 Technical Product Owner";
-    var meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", lang === "en"
-      ? "La\u00eds Baptista \u2014 Technical Product Owner. Multiple digital products in production for health, the public sector and complex institutional operations: discovery, backlog, APIs and architecture. Also a developer: React, TypeScript, PHP/Laravel and Java."
-      : "La\u00eds Baptista \u2014 Technical Product Owner. Diversos produtos digitais em produ\u00e7\u00e3o para sa\u00fade, setor p\u00fablico e opera\u00e7\u00f5es institucionais complexas: discovery, backlog, APIs e arquitetura. Tamb\u00e9m desenvolvedora: React, TypeScript, PHP/Laravel e Java.");
-    document.querySelectorAll("[data-i18n]").forEach(function(el){
-      var key = el.getAttribute("data-i18n");
-      if (el._pt == null) { /* clone do marquee: herda o PT do original */
-        var src = document.querySelector('[data-i18n="' + key + '"]');
-        el._pt = src && src._pt != null ? src._pt : el.innerHTML;
-      }
-      el.innerHTML = lang === "en" ? (I18N_EN[key] != null ? I18N_EN[key] : el._pt) : el._pt;
-    });
-    document.querySelectorAll("[data-i18n-aria]").forEach(function(el){
-      var key = el.getAttribute("data-i18n-aria");
-      el.setAttribute("aria-label", lang === "en" ? (I18N_EN_ARIA[key] || el._ptAria) : el._ptAria);
-    });
-    document.querySelectorAll("[data-lang-btn]").forEach(function(btn){
-      btn.setAttribute("aria-pressed", btn.getAttribute("data-lang-btn") === lang ? "true" : "false");
-    });
-    var panel = document.getElementById("devPanel");
-    var line = document.getElementById("devLine");
-    if (panel && line && panel.classList.contains("booted")) line.textContent = DEV_LINE[lang];
-    if (CMS_DATA && typeof renderCollections === "function") renderCollections(lang);
-    if (!initial && typeof splitTitle === "function") splitTitle();
-    try { localStorage.setItem("lais-lang", lang); } catch (e) {}
-  }
-  document.querySelectorAll("[data-lang-btn]").forEach(function(btn){
-    btn.addEventListener("click", function(){ applyLang(btn.getAttribute("data-lang-btn")); });
-  });
-  if (currentLang === "en") applyLang("en", true);
-
-  /* ---- Split text: hero palavra a palavra (blur reveal) ---- */
-  var title = document.getElementById("heroTitle");
-  function splitTitle(){
-    if (!title || reduced) return;
-    var idx = 0, lastWord = null;
-    function splitNode(node, inShiny){
-      Array.prototype.slice.call(node.childNodes).forEach(function(child){
-        if (child.nodeType === 3) {
-          var frag = document.createDocumentFragment();
-          child.textContent.split(/(\s+)/).forEach(function(part){
-            if (!part) return;
-            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(" ")); return; }
-            /* pontuação gruda na palavra anterior (sem órfã no início da linha) */
-            if (/^[.,;:!?]+$/.test(part) && lastWord) { lastWord.textContent += part; return; }
-            var s = document.createElement("span");
-            /* palavra dentro do destaque carrega o próprio shine (ver CSS .w.shiny) */
-            s.className = inShiny ? "w shiny" : "w";
-            s.style.setProperty("--i", idx++);
-            s.textContent = part; frag.appendChild(s); lastWord = s;
-          });
-          node.replaceChild(frag, child);
-        } else if (child.nodeType === 1) {
-          var childShiny = child.classList && child.classList.contains("shiny");
-          if (childShiny) child.classList.add("split");
-          splitNode(child, inShiny || childShiny);
-        }
-      });
-    }
-    splitNode(title, false);
-  }
-  splitTitle();
-
-  /* ---- Decrypted text no rótulo do hero ---- */
-  var decryptEl = document.getElementById("decrypt");
-  if (decryptEl && !reduced) {
-    var target = decryptEl.textContent;
-    var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789<>/\\#*+=";
-    var frame = 0;
-    var timer = setInterval(function(){
-      frame++;
-      var out = "";
-      for (var i = 0; i < target.length; i++) {
-        if (target[i] === " " || target[i] === "—") { out += target[i]; continue; }
-        out += (i < frame * 1.4) ? target[i] : chars[Math.floor(Math.random() * chars.length)];
-      }
-      decryptEl.textContent = out;
-      if (frame * 1.4 >= target.length) { decryptEl.textContent = target; clearInterval(timer); }
-    }, 34);
-  }
-
-  /* ---- Marquee: duplicar trilha p/ loop contínuo ---- */
-  var track = document.getElementById("marqueeTrack");
-  if (track) track.innerHTML += track.innerHTML;
-
-  /* ---- Reveal on scroll + contadores + modo dev ---- */
-  var countersDone = false;
-  function runCounters(){
-    if (countersDone) return; countersDone = true;
-    document.querySelectorAll(".count").forEach(function(el){
-      var end = parseInt(el.getAttribute("data-count"), 10);
-      if (reduced || !end) { el.textContent = end; return; }
-      var start = null;
-      function tick(ts){
-        if (!start) start = ts;
-        var p = Math.min((ts - start) / 900, 1);
-        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
-        if (p < 1) requestAnimationFrame(tick);
-      }
-      requestAnimationFrame(tick);
-    });
-  }
-  runCounters();
-
-  var devBooted = false;
-  function bootDev(){
-    if (devBooted) return; devBooted = true;
-    document.body.classList.add("dev-mode");
-    var panel = document.getElementById("devPanel");
-    if (panel) panel.classList.add("booted");
-    var line = document.getElementById("devLine");
-    if (line && !reduced) {
-      var full = DEV_LINE[currentLang];
-      line.textContent = "";
-      var i = 0;
-      var typer = setInterval(function(){
-        line.textContent = full.slice(0, ++i);
-        if (i >= full.length) clearInterval(typer);
-      }, 22);
-    } else if (line) {
-      line.textContent = DEV_LINE[currentLang];
-    }
-  }
-
-  if ("IntersectionObserver" in window) {
-    var revealObs = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add("in"); revealObs.unobserve(e.target); }
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
-    document.querySelectorAll(".reveal").forEach(function(el){
-      if (reduced) el.classList.add("in"); else revealObs.observe(el);
-    });
-
-    var devObs = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) bootDev();
-        else document.body.classList.remove("dev-mode");
-      });
-    }, { threshold: 0.08 });
-    var devSec = document.getElementById("dev");
-    if (devSec) devObs.observe(devSec);
-
-    /* nav ativa */
-    var links = Array.prototype.slice.call(document.querySelectorAll("nav a[href^='#']"));
-    var map = {};
-    links.forEach(function(a){ map[a.getAttribute("href").slice(1)] = a; });
-    var navObs = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting && map[e.target.id]) {
-          links.forEach(function(a){ a.classList.remove("active"); a.removeAttribute("aria-current"); });
-          map[e.target.id].classList.add("active");
-          map[e.target.id].setAttribute("aria-current", "true");
-        }
-      });
-    }, { rootMargin: "-28% 0px -58% 0px" });
-    Object.keys(map).forEach(function(id){
-      var s = document.getElementById(id);
-      if (s) navObs.observe(s);
-    });
-  } else {
-    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
-    bootDev();
-  }
-
-  /* ---- Spotlight que segue o cursor + tilt 3D leve ---- */
-  function bindSpotTilt(root){
-    if (!finePointer || reduced) return;
-    (root || document).querySelectorAll(".spot").forEach(function(card){
-      if (card._fxBound) return; card._fxBound = true;
-      card.addEventListener("pointermove", function(ev){
-        var r = card.getBoundingClientRect();
-        card.style.setProperty("--mx", ((ev.clientX - r.left) / r.width * 100) + "%");
-        card.style.setProperty("--my", ((ev.clientY - r.top) / r.height * 100) + "%");
-      });
-    });
-    (root || document).querySelectorAll(".tilt").forEach(function(card){
-      if (card._tiltBound) return; card._tiltBound = true;
-      card.addEventListener("pointermove", function(ev){
-        var r = card.getBoundingClientRect();
-        var x = (ev.clientX - r.left) / r.width - .5;
-        var y = (ev.clientY - r.top) / r.height - .5;
-        card.style.transform = "perspective(900px) rotateX(" + (-y * 5).toFixed(2) + "deg) rotateY(" + (x * 6).toFixed(2) + "deg) translateY(-3px)";
-      });
-      card.addEventListener("pointerleave", function(){ card.style.transform = ""; });
-    });
-  }
-  bindSpotTilt(document);
-  if (finePointer && !reduced) {
-
-    /* botões magnéticos */
-    document.querySelectorAll(".magnetic").forEach(function(btn){
-      btn.addEventListener("pointermove", function(ev){
-        var r = btn.getBoundingClientRect();
-        var x = ev.clientX - r.left - r.width / 2;
-        var y = ev.clientY - r.top - r.height / 2;
-        btn.style.transform = "translate(" + (x * .18).toFixed(1) + "px," + (y * .28).toFixed(1) + "px)";
-      });
-      btn.addEventListener("pointerleave", function(){ btn.style.transform = ""; });
-    });
-
-    /* glow ambiente seguindo o cursor */
-    var glow = document.getElementById("cursorGlow");
-    var gx = innerWidth / 2, gy = innerHeight / 3, tx = gx, ty = gy;
-    document.addEventListener("pointermove", function(ev){
-      tx = ev.clientX; ty = ev.clientY; glow.style.opacity = "1";
-    });
-    (function glowLoop(){
-      gx += (tx - gx) * .07; gy += (ty - gy) * .07;
-      glow.style.left = gx + "px"; glow.style.top = gy + "px";
-      requestAnimationFrame(glowLoop);
-    })();
-  }
-
-  /* ---- Fundo de pontos técnicos (canvas) ---- */
-  var canvas = document.getElementById("dots");
-  if (canvas && !reduced) {
-    var ctx = canvas.getContext("2d");
-    var pts = [], W = 0, H = 0, mouse = { x: -9999, y: -9999 };
-    function resize(){
-      W = canvas.width = innerWidth; H = canvas.height = innerHeight;
-      var n = Math.min(90, Math.floor(W * H / 26000));
-      pts = [];
-      for (var i = 0; i < n; i++) pts.push({
-        x: Math.random() * W, y: Math.random() * H,
-        vx: (Math.random() - .5) * .22, vy: (Math.random() - .5) * .22,
-        r: Math.random() * 1.4 + .6
-      });
-    }
-    resize();
-    addEventListener("resize", resize);
-    if (finePointer) addEventListener("pointermove", function(ev){ mouse.x = ev.clientX; mouse.y = ev.clientY; });
-    (function draw(){
-      ctx.clearRect(0, 0, W, H);
-      pts.forEach(function(p){
-        p.x += p.vx; p.y += p.vy;
-        if (p.x < 0 || p.x > W) p.vx *= -1;
-        if (p.y < 0 || p.y > H) p.vy *= -1;
-        var dx = p.x - mouse.x, dy = p.y - mouse.y;
-        var d = Math.sqrt(dx * dx + dy * dy);
-        var near = d < 170;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, near ? p.r + 1 : p.r, 0, Math.PI * 2);
-        ctx.fillStyle = near ? "rgba(157,140,255,.85)" : "rgba(168,178,205,.38)";
-        ctx.fill();
-        if (near) {
-          ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y);
-          ctx.strokeStyle = "rgba(157,140,255," + (0.22 * (1 - d / 170)).toFixed(3) + ")";
-          ctx.stroke();
-        }
-      });
-      requestAnimationFrame(draw);
-    })();
-  }
-
-  /* ---- CMS Git-based (Decap): conteúdo em content/*.json ----
-     No GitHub Pages (ou com ?cms=1 num servidor local) a página lê os JSON
-     versionados no repositório e substitui textos e coleções. Fora disso,
-     vale o conteúdo embutido acima — a prévia funciona sem backend. */
-  var CMS_LABELS = {
-    pt: { problem: "Problema", decisions: "Decisões", outcome: "Resultado" },
-    en: { problem: "Problem", decisions: "Decisions", outcome: "Outcome" }
-  };
-  function escHtml(s){
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
-  }
-  function pick(item, base, lang){
-    var v = item[base + "_" + lang];
-    if (v == null || v === "") v = item[base + "_pt"];
-    return v == null ? "" : v;
-  }
-  function byOrder(a, b){ return (a.order || 0) - (b.order || 0); }
-  function refreshFx(container){
-    if (!container) return;
-    bindSpotTilt(container);
-    container.querySelectorAll(".reveal").forEach(function(el){
-      if (reduced || typeof revealObs === "undefined" || !revealObs) el.classList.add("in");
-      else revealObs.observe(el);
-    });
-  }
-  function renderCollections(lang){
-    if (!CMS_DATA) return;
-    var L = CMS_LABELS[lang] || CMS_LABELS.pt;
-
-    if (CMS_DATA.cases) {
-      var casesEl = document.getElementById("casesList");
-      casesEl.innerHTML = CMS_DATA.cases.slice().sort(byOrder).map(function(c, i){
-        var num = ("0" + (i + 1)).slice(-2);
-        var tags = (c["tags_" + lang] && c["tags_" + lang].length ? c["tags_" + lang] : c.tags_pt) || [];
-        var html = '<article class="case spot reveal">';
-        if (c.image) html += '<img class="case-img" src="' + escHtml(c.image) + '" alt="">';
-        html += '<div class="case-top"><div><span class="k">' +
-          escHtml(pick(c, "kicker", lang) || ("Case " + num)) + '</span><h3>' + pick(c, "title", lang) +
-          '</h3></div><p class="where">' + pick(c, "context", lang) + '</p></div>' +
-          '<div class="case-grid">' +
-          '<div><h4>' + L.problem + '</h4><p>' + pick(c, "problem", lang) + '</p></div>' +
-          '<div><h4>' + L.decisions + '</h4><p>' + pick(c, "decisions", lang) + '</p></div>' +
-          '<div><h4>' + L.outcome + '</h4><p>' + pick(c, "outcome", lang) + '</p></div></div>' +
-          '<div class="case-foot">' +
-          tags.map(function(t){ return '<span class="tag">' + escHtml(t) + '</span>'; }).join("");
-        if (c.link_url) html += '<a class="go" href="' + escHtml(c.link_url) + '" target="_blank" rel="noopener">' +
-          (pick(c, "link_label", lang) || (lang === "en" ? "Open link" : "Abrir link")) +
-          ' <span class="arr" aria-hidden="true">↗</span></a>';
-        return html + '</div></article>';
-      }).join("");
-      refreshFx(casesEl);
-    }
-
-    if (CMS_DATA.projects) {
-      var projEl = document.getElementById("projectsList");
-      projEl.innerHTML = CMS_DATA.projects.slice().sort(byOrder).map(function(p, i){
-        var html = '<article class="project spot tilt reveal" style="--d:' + (i % 3) + '">' +
-          (p.link_url
-            ? '<a class="arrow-dot" href="' + escHtml(p.link_url) + '" target="_blank" rel="noopener" aria-label="' + escHtml(pick(p, "name", lang)) + '">↗</a>'
-            : '<span class="arrow-dot" aria-hidden="true">↗</span>');
-        if (p.image) html += '<img class="project-img" src="' + escHtml(p.image) + '" alt="">';
-        html += '<h4>' + pick(p, "name", lang) + '</h4><p>' + pick(p, "description", lang) + '</p>' +
-          '<span class="stack">' + escHtml(p.stack || "") + '</span></article>';
-        return html;
-      }).join("");
-      refreshFx(projEl);
-    }
-
-    if (CMS_DATA.experience) {
-      var expEl = document.getElementById("timelineList");
-      expEl.innerHTML = CMS_DATA.experience.slice().sort(byOrder).map(function(j){
-        var html = '<article class="job reveal"><span class="when">' + escHtml(pick(j, "when", lang)) +
-          '</span><div><h3>' + pick(j, "title", lang) + '</h3><p class="where">' + pick(j, "where", lang) +
-          '</p><p>' + pick(j, "description", lang) + '</p>';
-        var note = pick(j, "note", lang);
-        if (note) html += '<p class="note">' + note + '</p>';
-        return html + '</div></article>';
-      }).join("");
-      refreshFx(expEl);
-    }
-
-    if (CMS_DATA.publications) {
-      var pubEl = document.getElementById("pubGrid");
-      pubEl.innerHTML = CMS_DATA.publications.slice().sort(byOrder).map(function(p, i){
-        return '<article class="pub spot tilt reveal' + (p.featured ? ' featured' : '') +
-          '" style="--d:' + (i % 4) + '"><span class="k">' + escHtml(pick(p, "kicker", lang)) +
-          '</span><h3>' + pick(p, "title", lang) + '</h3><p>' + pick(p, "description", lang) + '</p></article>';
-      }).join("");
-      refreshFx(pubEl);
-    }
-  }
-  var CMS_ON = /\.github\.io$/i.test(location.hostname) || /[?&]cms=1(?:&|$)/.test(location.search);
-  if (CMS_ON) {
-    if (window.fetch) {
-      var loadJson = function(path){
-        return fetch(path, { cache: "no-cache" }).then(function(r){
-          return r.ok ? r.json() : null;
-        }).catch(function(){ return null; });
-      };
-      Promise.all([
-        loadJson("content/site.pt.json"), loadJson("content/site.en.json"),
-        loadJson("content/resume.pt.json"), loadJson("content/resume.en.json"),
-        loadJson("content/cases.json"), loadJson("content/projects.json"),
-        loadJson("content/experience.json"), loadJson("content/publications.json")
-      ]).then(function(res){
-        var sitePt = Object.assign({}, res[0] || {}, res[2] || {});
-        var siteEn = Object.assign({}, res[1] || {}, res[3] || {});
-        Object.keys(sitePt).forEach(function(key){
-          document.querySelectorAll('[data-i18n="' + key + '"]').forEach(function(el){ el._pt = sitePt[key]; });
-        });
-        Object.keys(siteEn).forEach(function(key){ I18N_EN[key] = siteEn[key]; });
-        if (sitePt.lblProblem) CMS_LABELS.pt = { problem: sitePt.lblProblem, decisions: sitePt.lblDecisions, outcome: sitePt.lblOutcome };
-        if (siteEn.lblProblem) CMS_LABELS.en = { problem: siteEn.lblProblem, decisions: siteEn.lblDecisions, outcome: siteEn.lblOutcome };
-        CMS_DATA = {
-          cases: res[4] && res[4].items, projects: res[5] && res[5].items,
-          experience: res[6] && res[6].items, publications: res[7] && res[7].items
-        };
-        applyLang(currentLang);
-      });
-    }
-  }
-
-
-  /* ---- Currículo: baixar / copiar / imprimir ---- */
-  var details = document.querySelector(".resume-box");
-  addEventListener("beforeprint", function(){ if (details) details.open = true; });
-
-  var toast = document.getElementById("toast"), toastTimer = null;
-  function showToast(msg){
-    toast.textContent = msg;
-    toast.classList.add("show");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 3200);
-  }
-  function resumePlainText(){
-    var el = document.getElementById("resume-text"), out = [];
-    Array.prototype.forEach.call(el.children, function(node){
-      var tag = node.tagName.toLowerCase();
-      if (tag === "ul") {
-        Array.prototype.forEach.call(node.children, function(li){
-          out.push("• " + li.textContent.replace(/\s+/g, " ").trim());
-        });
-        out.push("");
-      } else if (node.classList && node.classList.contains("r-job")) {
-        Array.prototype.forEach.call(node.children, function(child){
-          if (child.tagName.toLowerCase() === "ul") {
-            Array.prototype.forEach.call(child.children, function(li){
-              out.push("• " + li.textContent.replace(/\s+/g, " ").trim());
-            });
-          } else out.push(child.textContent.replace(/\s+/g, " ").trim());
-        });
-        out.push("");
-      } else if (tag === "h4") {
-        out.push(node.textContent.trim().toUpperCase());
-      } else {
-        out.push(node.textContent.replace(/\s+/g, " ").trim());
-        out.push("");
-      }
-    });
-    return out.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
-  }
-  document.getElementById("btn-download").addEventListener("click", function(){
-    var blob = new Blob([resumePlainText()], { type: "text/plain;charset=utf-8" });
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement("a");
-    a.href = url;
-    a.download = currentLang === "en" ? "resume-lais-baptista-technical-product-owner.txt" : "curriculo-lais-baptista-technical-product-owner.txt";
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(function(){ URL.revokeObjectURL(url); }, 1500);
-    showToast(currentLang === "en" ? "R\u00e9sum\u00e9 downloaded." : "Curr\u00edculo baixado.");
-  });
-  document.getElementById("btn-copy").addEventListener("click", function(){
-    var text = resumePlainText();
-    function done(){ showToast(currentLang === "en" ? "R\u00e9sum\u00e9 copied." : "Curr\u00edculo copiado."); }
-    function fail(){ showToast(currentLang === "en" ? "Automatic copy failed. Open the r\u00e9sum\u00e9 and copy the text manually." : "N\u00e3o foi poss\u00edvel copiar automaticamente. Abra o curr\u00edculo e copie o texto manualmente."); }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, fail);
-    } else {
-      var ta = document.createElement("textarea");
-      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand("copy") ? done() : fail(); } catch (err) { fail(); }
-      ta.remove();
-    }
-  });
-})();
+const CARDS=[{"col": "sobre", "code": "TPM-01", "badge": "Perfil", "title": "Sobre & Visão de Produto", "desc": "Da engenharia e UX à liderança de produtos digitais: não separo estratégia de execução.", "meta": "Desde 2019", "themes": ["strategy", "leadership"], "detail": "<p><strong>Acredito que produtos digitais relevantes nascem quando estratégia, tecnologia e experiência do usuário deixam de funcionar como disciplinas isoladas e passam a trabalhar na mesma direção.</strong></p><p>Minha trajetória profissional começou em 2019, construindo software e resolvendo problemas reais. Ao longo desse percurso, minha atuação evoluiu da engenharia de software e do design de interfaces para responsabilidades cada vez mais amplas de Product Ownership, gestão de produto e liderança técnica.</p><p>Mesmo quando atuava formalmente como desenvolvedora, minha participação frequentemente ultrapassava a implementação: investigava necessidades junto às áreas de negócio, estruturava regras complexas, desenhava fluxos de interface, identificava oportunidades de melhoria e contribuía para definir o que deveria ser desenvolvido e por quê.</p><p>Hoje, minha atuação está concentrada na estratégia e evolução de produtos digitais. Conduzo decisões de produto, construo roadmaps, priorizo iniciativas, lidero equipes e acompanho resultados, mantendo proximidade com a engenharia e com a experiência dos usuários.</p><p>Minha formação técnica me permite compreender as implicações das decisões de arquitetura, integrações e desenvolvimento. Minha experiência com UX me ajuda a enxergar além dos requisitos funcionais, considerando a jornada e as necessidades reais de quem utiliza o produto.</p><p>Já atuei em plataformas corporativas, sistemas financeiros, soluções de recrutamento, produtos SaaS, portais institucionais e sistemas de gestão. São contextos diferentes, mas com um desafio em comum: transformar problemas complexos em soluções digitais estruturadas, sustentáveis e capazes de gerar valor.</p><p>Não separo estratégia de execução. Meu trabalho é conectar as duas, garantindo que as decisões tomadas tenham coerência com os objetivos do produto, as necessidades dos usuários e a capacidade técnica da equipe.</p>", "results": null, "metrics": [["Identidade", "Technical Product Manager", "Strategy · Leadership · Delivery"], ["Posições-alvo", "TPM · PM · Product Lead", ""], ["Diferencial", "Profundidade técnica", "Liderança multidisciplinar"]], "link": null, "linklabel": null, "featured": false}, {"col": "sobre", "code": "TPM-02", "badge": "4 Dimensões", "title": "Atuação Profissional", "desc": "Product Ownership, Technical Leadership, UX & Product Design e Agile Team Enablement.", "meta": "Estratégia + Execução", "themes": ["strategy", "ux", "engineering", "leadership"], "detail": "<p><strong>Product Management — direção e estratégia do produto.</strong> Definição da direção do produto, identificação de oportunidades e alinhamento entre objetivos de negócio, necessidades dos usuários e capacidade de execução.</p><ul><li>Visão e estratégia de produto.</li><li>Construção e gestão de roadmaps.</li><li>Discovery e identificação de oportunidades.</li><li>Priorização estratégica orientada a valor, risco e impacto.</li><li>Gestão de stakeholders e alinhamento de expectativas.</li><li>Definição e acompanhamento de métricas de produto.</li><li>Análise de resultados e direcionamento da evolução contínua.</li></ul><h4>Dimensão 01 — Product Ownership · Transformação da estratégia em execução</h4><p>Tradução de objetivos estratégicos em soluções, requisitos e entregas estruturadas, garantindo clareza entre as necessidades do negócio e a implementação técnica.</p><ul><li>Gestão e priorização de backlog.</li><li>Levantamento e especificação de requisitos.</li><li>Modelagem de regras de negócio.</li><li>Histórias de usuário e critérios de aceite.</li><li>Refinamento funcional e técnico.</li><li>Validação de entregas e alinhamento com usuários.</li><li>Gestão de dependências e escopo.</li></ul><h4>Dimensão 02 — Technical Leadership · Direcionamento técnico e qualidade</h4><p>Participação ativa nas decisões de engenharia, conectando viabilidade técnica, arquitetura, qualidade e sustentabilidade das soluções às necessidades do produto.</p><ul><li>Avaliação de viabilidade técnica.</li><li>Arquitetura e organização de soluções.</li><li>Definição de padrões de desenvolvimento.</li><li>Decisões sobre integrações e APIs.</li><li>Gestão de dependências técnicas e débito técnico.</li><li>Code review e qualidade de software.</li><li>Orientação e liderança de profissionais de engenharia.</li></ul><h4>Dimensão 03 — UX & Product Design · Experiência e solução de problemas</h4><p>Aplicação de princípios de UX e design de interfaces para transformar problemas operacionais e necessidades dos usuários em experiências digitais intuitivas e eficientes.</p><ul><li>Mapeamento de jornadas e processos.</li><li>Discovery orientado ao usuário.</li><li>Arquitetura da informação.</li><li>Prototipação e fluxos de navegação.</li><li>Design de interfaces e design systems.</li><li>Usabilidade e validação de soluções.</li><li>Simplificação de processos complexos.</li></ul><h4>Dimensão 04 — Agile & Team Enablement · Organização e capacidade de entrega</h4><p>Estruturação de processos de trabalho e criação de condições para que equipes multidisciplinares entreguem valor com previsibilidade e qualidade.</p><ul><li>Facilitação de cerimônias e alinhamentos.</li><li>Organização e melhoria de processos.</li><li>Identificação e remoção de impedimentos.</li><li>Gestão de fluxo de trabalho.</li><li>Acompanhamento de entregas.</li><li>Desenvolvimento da autonomia do time.</li><li>Melhoria contínua e colaboração multidisciplinar.</li></ul><p><em>As quatro dimensões complementam a gestão de produto. Não representam necessariamente quatro cargos simultâneos, mas diferentes responsabilidades exercidas de acordo com as necessidades do produto e da organização.</em></p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "sobre", "code": "TPM-03", "badge": "Base Técnica", "title": "Ficha Técnica & Stack", "desc": "React, Next.js, TypeScript, .NET, PHP/Laravel, Python/FastAPI, APIs REST e SQL.", "meta": "SaaS · B2B · Gov", "themes": ["engineering", "ux"], "detail": "<h4>Cargo / identidade profissional</h4><p>Technical Product Manager — Product Strategy · Technical Leadership · Product Delivery.</p><h4>Experiência</h4><p>Trajetória profissional iniciada em 2019, com atuação em engenharia de software, UX/UI, Product Ownership e liderança de produtos digitais.</p><h4>Domínios de atuação</h4><p>SaaS · Plataformas Corporativas · Sistemas Financeiros · Sistemas Institucionais · Produtos Digitais B2B e B2C.</p><h4>Base técnica</h4><p>React · Next.js · TypeScript · JavaScript · .NET · PHP/Laravel · Python/FastAPI · APIs REST · PostgreSQL · Oracle · MySQL.</p><h4>Certificação</h4><p>Professional Scrum Product Owner I (PSPO I) — Scrum.org.</p><h4>Competências</h4><p>Technical Product Management · Product Strategy · Product Discovery · Product Ownership · Roadmap · Product Analytics · Stakeholder Management · Technical Leadership · Software Architecture · UX/UI Design · Agile Delivery · Team Leadership.</p><h4>Liderança</h4><p>Liderança de equipes multidisciplinares em produtos digitais; ex-presidente do IEEE Student Branch UEFS e do programa TISP; coordenação regional de atividades pré-universitárias do IEEE Seção Nordeste Brasil.</p><h4>Disponibilidade profissional</h4><p>Technical Product Management · Product Management · Product Leadership.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "sobre", "code": "TPM-04", "badge": "Acadêmico", "title": "Ciência da Computação & Mestrado", "desc": "Bacharelado UNIFACS (2025) e mestranda UFBA/UEFS (2026) em pensamento computacional.", "meta": "UFBA / UEFS", "themes": ["leadership"], "detail": "<h4>Formação</h4><p>Bacharelado em Ciência da Computação — UNIFACS, concluído (2025).</p><p>Mestrado em Ensino, Filosofia e História das Ciências — UFBA/UEFS, em andamento (início em 2026).</p><p>Pesquisa interdisciplinar na interface entre pensamento computacional, tecnologia e construção do conhecimento. Investigo as relações entre diferentes formas de compreender e produzir conhecimento, a lógica computacional e os processos de ensino e aprendizagem. Essa formação amplia minha perspectiva sobre problemas complexos, conectando dimensões técnicas, humanas e epistemológicas.</p><p><strong>Pesquisa:</strong> Pensamento Computacional e Pluralismo Epistemológico: a construção da identidade docente no encontro com a sintaxe de máquina.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "cases", "code": "CASE-01", "badge": "● Destaque", "title": "FESF-SUS — Gestão de Jornada", "desc": "Centralização de 37 processos operacionais para 5.800 trabalhadores do Programa Primeiro Emprego.", "meta": "-93,7% erros · -90% tempo", "themes": ["strategy", "ux", "leadership"], "detail": "<h4>Contexto</h4><p>Produto institucional em produção · Gestão de jornada · Governança de dados · Operação em escala.</p><p>Transformação de processos operacionais fragmentados em uma plataforma centralizada para acompanhamento contínuo, rastreabilidade e governança em escala.</p><h4>O Desafio</h4><p>A jornada de milhares de trabalhadores técnicos vinculados ao Programa Primeiro Emprego era acompanhada por meio de controles paralelos, planilhas dispersas e processos manuais. A ausência de uma visão consolidada dificultava o acompanhamento das informações, comprometia a rastreabilidade e gerava retrabalho para as equipes responsáveis pela operação.</p><p>O desafio era transformar um processo operacional fragmentado em uma plataforma centralizada, capaz de sustentar o acompanhamento da jornada, organizar informações e proporcionar maior controle sobre a operação.</p><h4>Minha Atuação e Decisões</h4><p>Conduzi a evolução do produto desde o entendimento das necessidades operacionais até a estruturação das entregas e acompanhamento em produção.</p><ul><li>Discovery junto às equipes responsáveis pela operação, identificando gargalos, necessidades e oportunidades de automação.</li><li>Estruturação da visão de evolução do produto e roadmap priorizado por impacto operacional, risco e dependências.</li><li>Desenho de fluxos de UX/UI para simplificar atividades recorrentes, incluindo o envio de documentos por dispositivos móveis.</li><li>Estruturação de requisitos, regras de negócio e critérios de aceite para reduzir ambiguidades na execução.</li><li>Refinamento técnico-funcional com a engenharia, considerando viabilidade, integrações e sustentabilidade da solução.</li><li>Acompanhamento da evolução das funcionalidades e validação contínua com usuários.</li></ul><p><strong>Competências:</strong> Product Strategy · Product Discovery · Product Ownership · UX Design · Technical Leadership · Stakeholder Management · Governança de Dados.</p>", "results": "<h4>Resultados e Impacto</h4><p>A solução centralizou processos e informações em um único produto, ampliando a rastreabilidade da operação e reduzindo a dependência de controles paralelos.</p><ul><li><strong>Redução de 93,7% nas inconsistências operacionais</strong> — comparação entre a média mensal de ocorrências registradas antes e após a implantação da plataforma.</li><li><strong>Centralização de 37 processos operacionais</strong> — conforme levantamento dos fluxos incorporados ao sistema.</li><li>Plataforma estruturada para acompanhamento de <strong>aproximadamente 5.800 trabalhadores</strong> vinculados ao programa.</li><li><strong>Redução de 90% no tempo médio de conferência</strong> de informações — comparação entre o procedimento manual e o fluxo digital.</li><li><strong>Reconhecimento em publicação oficial do Governo da Bahia</strong>, que me identifica nominalmente como Product Owner do sistema.</li></ul>", "metrics": [["Inconsistências", "-93,7%", "Média mensal pós-implantação"], ["Tempo de conferência", "-90%", "Manual vs. fluxo digital"], ["Centralização", "37 fluxos", "Processos incorporados"], ["Escala real", "~5.800", "Trabalhadores acompanhados"]], "link": "https://www.ba.gov.br/saude/noticias/2026/05/21/sistema-desenvolvido-pela-fesf-sus-moderniza-gestao-digital-do-projeto-primeiro-emprego", "linklabel": "Ver publicação oficial", "featured": true}, {"col": "cases", "code": "CASE-02", "badge": "SEFAZ", "title": "Painel Tributário & Fluxos Fiscais", "desc": "Monitoramento unificado de 12 indicadores fiscais e contratos de API para 546 analistas.", "meta": "-90% diagnóstico · 546 usuários", "themes": ["engineering", "strategy"], "detail": "<h4>Contexto</h4><p>Sistemas financeiros e tributários · Dados · Integrações · Modernização de processos legados.</p><h4>O Desafio</h4><p>Analistas fiscais dependiam de consultas manuais em diferentes bases de dados e sistemas legados para acompanhar inconsistências e prazos relacionados às obrigações tributárias. A fragmentação das informações tornava o diagnóstico mais lento, aumentava a possibilidade de erros e dificultava a identificação de situações que exigiam atenção prioritária.</p><p>O objetivo era facilitar o acesso às informações relevantes, reduzir a complexidade das consultas e melhorar a eficiência do acompanhamento fiscal.</p><h4>Minha Atuação e Decisões</h4><p>Atuei na construção e evolução de soluções web, conectando desenvolvimento de software, entendimento das regras tributárias e necessidades dos usuários internos.</p><ul><li>Mapeamento de gargalos operacionais em conjunto com analistas fiscais.</li><li>Participação na definição dos requisitos e funcionalidades do painel.</li><li>Desenvolvimento de interfaces de monitoramento e consulta com filtros orientados às necessidades dos usuários.</li><li>Estruturação de integrações e contratos de API para disponibilização de dados.</li><li>Consideração das restrições dos sistemas legados e dos impactos das consultas sobre as bases existentes.</li><li>Contribuição para a modularização da solução e evolução dos indicadores.</li></ul><p><strong>Competências:</strong> Technical Product Management · Business Analysis · API Design · Systems Integration · UX de Dados · Software Engineering.</p>", "results": "<h4>Resultados e Impacto</h4><p>O painel proporcionou uma experiência centralizada de consulta e monitoramento, facilitando o diagnóstico de inconsistências e o acompanhamento das informações fiscais.</p><ul><li><strong>Redução de 90% no tempo médio de diagnóstico</strong> de inconsistências fiscais — comparação entre o processo de consulta descentralizado e a utilização do painel.</li><li><strong>Centralização de 12 indicadores e consultas</strong> em uma única interface de monitoramento.</li><li><strong>Disponibilização da solução para 546 usuários internos</strong> habilitados.</li><li>Digitalização das 12 consultas contempladas no escopo do painel, reduzindo a necessidade de acessar individualmente diferentes sistemas.</li><li>Estrutura modular que permite incorporar novos indicadores e fontes de dados.</li></ul>", "metrics": [["Diagnóstico", "-90%", "Tempo médio"], ["Indicadores", "12", "Centralizados"], ["Usuários", "546", "Internos habilitados"]], "link": null, "linklabel": null, "featured": false}, {"col": "cases", "code": "CASE-03", "badge": "SSO & RH", "title": "Recrutamento, Seleção & SSO", "desc": "Fluxo de 13 etapas 100% digitalizado integrado a microsserviço de autenticação unificada.", "meta": "100% digital · 13 etapas", "themes": ["ux", "engineering", "strategy"], "detail": "<h4>Contexto</h4><p>Produto institucional em produção · Recrutamento · Gestão de processos · Microsserviços · Autenticação.</p><h4>O Desafio</h4><p>Os processos seletivos envolviam múltiplas etapas, regras específicas e grande volume de informações, frequentemente acompanhados por controles manuais. Além disso, os sistemas internos exigiam diferentes credenciais de acesso, gerando fricção para gestores, colaboradores e usuários.</p><p>O desafio era estruturar uma experiência integrada para o recrutamento e seleção, ampliar a transparência do processo e simplificar o acesso aos sistemas institucionais.</p><h4>Minha Atuação e Decisões</h4><p>Participei da definição e evolução das soluções, integrando necessidades operacionais, regras institucionais, UX e decisões técnicas.</p><ul><li>Estruturação dos fluxos de recrutamento e seleção, considerando etapas e regras de negócio.</li><li>Definição de requisitos, estados e critérios de validação dos processos seletivos.</li><li>Desenho de experiências específicas para gestores e candidatos.</li><li>Contribuição para a definição da arquitetura de autenticação e integração entre aplicações.</li><li>Avaliação do reaproveitamento do microsserviço de autenticação existente, evitando estruturas independentes de credenciais.</li><li>Estruturação de fluxos de autenticação, recuperação de conta e controle de acesso.</li></ul><p><strong>Competências:</strong> Technical Product Ownership · Business Rules · UX Design · Authentication Architecture · Microservices · Platform Integration.</p>", "results": "<h4>Resultados e Impacto</h4><p>A solução passou a oferecer uma experiência digital centralizada para acompanhamento dos processos seletivos e uma base de autenticação reutilizável para aplicações institucionais.</p><ul><li><strong>Digitalização do acompanhamento de 100% dos processos seletivos</strong> contemplados no escopo de implantação.</li><li><strong>Estruturação de 13 etapas</strong> do fluxo de recrutamento e seleção, da abertura ao encerramento do processo.</li><li>Substituição dos controles paralelos utilizados pelas equipes, no escopo operacional incorporado à plataforma.</li><li>Maior rastreabilidade das etapas e transparência das informações para candidatos e gestores.</li><li>Reaproveitamento de uma estrutura institucional de autenticação, evitando mecanismos independentes de gerenciamento de credenciais.</li></ul>", "metrics": [["Digitalização", "100%", "Processos do escopo"], ["Fluxo", "13 etapas", "Abertura ao encerramento"]], "link": null, "linklabel": null, "featured": false}, {"col": "cases", "code": "CASE-04", "badge": "GovTech", "title": "Portal da Transparência", "desc": "Arquitetura da informação pública com gestão editorial Wagtail CMS e SSO via Keycloak.", "meta": "Wagtail · Keycloak", "themes": ["ux", "engineering"], "detail": "<h4>Contexto</h4><p>Produto institucional voltado à organização e disponibilização de informações públicas, com foco no acesso à informação, na transparência da gestão e na autonomia para atualização dos conteúdos.</p><h4>O Desafio</h4><p>Estruturar um portal que facilitasse o acesso da sociedade às informações institucionais, conciliando clareza na apresentação dos dados, facilidade de navegação, segurança e autonomia editorial.</p><p>Era necessário criar uma estrutura sustentável de publicação, permitindo que usuários autorizados atualizassem conteúdos sem depender de alterações diretamente no código-fonte, incorporando diretrizes de transparência pública e acesso à informação: organização, disponibilidade, atualização, acessibilidade e facilidade de localização dos conteúdos.</p><h4>Minha Atuação e Decisões</h4><p>Participei da estruturação do produto, conectando necessidades institucionais, organização da informação, experiência do usuário e decisões técnicas.</p><ul><li>Definição da arquitetura da informação e da organização das áreas de consulta do portal.</li><li>Desenho dos fluxos de navegação, priorizando clareza, acessibilidade e facilidade de localização das informações.</li><li>Estruturação e acompanhamento de requisitos funcionais e técnicos de publicação e consulta de conteúdos.</li><li>Wagtail CMS como solução de gestão editorial, permitindo atualização por usuários autorizados.</li><li>Integração com o Keycloak para autenticação e controle de acesso à área administrativa.</li><li>Diretrizes de transparência ativa e acesso à informação na definição dos requisitos do produto.</li></ul><p><strong>Competências:</strong> Wagtail CMS · Keycloak · Arquitetura da Informação · UX/UI · Gestão de Conteúdo · Autenticação · Requisitos de Produto · Transparência Pública.</p>", "results": "<h4>Resultados e Impacto</h4><ul><li>Estruturação de um canal institucional centralizado para disponibilização de informações públicas.</li><li>Gestão editorial por meio do Wagtail CMS, permitindo que usuários autorizados atualizem conteúdos sem depender de alterações no código-fonte.</li><li>Organização da arquitetura da informação para facilitar a localização e consulta de conteúdos institucionais.</li><li>Integração com a infraestrutura institucional de autenticação e controle de acesso.</li><li>Estrutura preparada para atualização contínua e expansão das informações disponibilizadas.</li></ul>", "metrics": [["Gestão editorial", "Wagtail CMS", "Autonomia de publicação"], ["Acesso", "Keycloak", "SSO institucional"]], "link": null, "linklabel": null, "featured": false}, {"col": "fluxo", "code": "FLOW-01", "badge": "Método", "title": "Discovery & Problem Framing", "desc": "Entrevistas, mapeamento de gargalos e evidências antes de comprometer engenharia.", "meta": "Como trabalho", "themes": ["ux"], "detail": "<p>Antes de definir funcionalidades, busco compreender o problema, o contexto operacional e as necessidades reais dos usuários. Investigo processos, identifico gargalos, analiso dados e converso com stakeholders para distinguir sintomas de causas. O objetivo é construir uma compreensão compartilhada do problema antes de comprometer recursos com uma solução.</p><h4>Principais práticas</h4><ul><li>Entrevistas e levantamento de necessidades.</li><li>Análise de processos e jornadas.</li><li>Identificação de oportunidades.</li><li>Mapeamento de dores e hipóteses.</li><li>Análise de dados e evidências.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "fluxo", "code": "FLOW-02", "badge": "Método", "title": "Product Strategy & Direction", "desc": "Visão, roadmaps, priorização por impacto/risco e alinhamento com stakeholders.", "meta": "Como trabalho", "themes": ["strategy", "leadership"], "detail": "<p>Transformo o entendimento do problema em direção estratégica para o produto. Defino objetivos, organizo oportunidades e construo roadmaps que conectam necessidades dos usuários, resultados esperados e capacidade de execução.</p><h4>Principais práticas</h4><ul><li>Definição de visão e objetivos.</li><li>Construção de roadmaps.</li><li>Priorização por impacto, risco e esforço.</li><li>Gestão de stakeholders.</li><li>Alinhamento de expectativas e decisões.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "fluxo", "code": "FLOW-03", "badge": "Método", "title": "Product Definition & Experience", "desc": "Regras de negócio, requisitos, fluxos e critérios de aceite orientados ao usuário.", "meta": "Como trabalho", "themes": ["ux"], "detail": "<p>Transformo a estratégia em soluções compreensíveis para usuários e executáveis para a engenharia. Estruturo regras de negócio, requisitos, fluxos e critérios de aceite, utilizando UX como instrumento para reduzir complexidade e melhorar a experiência.</p><h4>Principais práticas</h4><ul><li>Histórias de usuário.</li><li>Modelagem de regras de negócio.</li><li>Arquitetura da informação.</li><li>Prototipação e fluxos de interface.</li><li>Critérios de aceite e validação.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "fluxo", "code": "FLOW-04", "badge": "Método", "title": "Technical Feasibility & Leadership", "desc": "Refinamento técnico-funcional, arquitetura, integrações e gestão de débito técnico.", "meta": "Como trabalho", "themes": ["engineering"], "detail": "<p>Trabalho em proximidade com a engenharia para avaliar alternativas, antecipar riscos e garantir que as decisões de produto sejam tecnicamente sustentáveis. Minha experiência em desenvolvimento permite participar das discussões sobre arquitetura, integrações, qualidade e dependências sem perder de vista os objetivos do produto.</p><h4>Principais práticas</h4><ul><li>Refinamento técnico-funcional.</li><li>Avaliação de arquitetura e integrações.</li><li>Gestão de débito técnico.</li><li>Definição de padrões técnicos.</li><li>Orientação e liderança de desenvolvedores.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "fluxo", "code": "FLOW-05", "badge": "Método", "title": "Delivery & Team Enablement", "desc": "Gestão de fluxo, cerimônias, impedimentos e autonomia para entregas previsíveis.", "meta": "Como trabalho", "themes": ["strategy", "leadership"], "detail": "<p>Organizo prioridades, facilito alinhamentos e trabalho para que a equipe tenha clareza sobre objetivos, responsabilidades e resultados esperados. Acredito em processos que favorecem a autonomia, a comunicação e a capacidade de entrega, sem transformar metodologias em burocracia.</p><h4>Principais práticas</h4><ul><li>Gestão de fluxo e backlog.</li><li>Facilitação de cerimônias.</li><li>Acompanhamento de entregas.</li><li>Gestão de impedimentos.</li><li>Desenvolvimento da autonomia do time.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "fluxo", "code": "FLOW-06", "badge": "Método", "title": "Measurement & Continuous Evolution", "desc": "KPIs pós-lançamento, análise de adoção e evolução contínua baseada em evidências.", "meta": "Como trabalho", "themes": ["engineering"], "detail": "<p>O lançamento não representa o fim do trabalho. É o início de uma nova etapa de aprendizado e geração de valor. Acompanho indicadores, analiso a utilização do produto e identifico oportunidades de evolução com base em evidências.</p><h4>Principais práticas</h4><ul><li>Definição e acompanhamento de KPIs.</li><li>Análise de adoção e utilização.</li><li>Avaliação de eficiência operacional.</li><li>Coleta de feedback.</li><li>Evolução contínua do roadmap.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "trajetoria", "code": "2025 — ATUAL", "badge": "FESF-SUS", "title": "Technical Product Owner, UI/UX & Tech Lead Front-End", "desc": "Portfólio de 17 produtos digitais, liderança de 11 profissionais e 86% das entregas prioritárias no prazo.", "meta": "17 produtos · 11 pessoas · 86%", "themes": ["strategy", "leadership", "ux"], "detail": "<p><strong>FESF-SUS.</strong> Atuação na liderança e evolução de um portfólio de produtos digitais institucionais, com responsabilidade sobre estratégia, prioridades, roadmap, experiência do usuário e direcionamento técnico.</p><p>Condução do ciclo de produto desde o discovery e entendimento das necessidades institucionais até a estruturação de soluções, organização de equipes e acompanhamento de entregas em produção.</p><h4>Principais responsabilidades</h4><ul><li>Definição de prioridades, roadmap e decisões de produto.</li><li>Gestão de um portfólio de produtos digitais.</li><li>Liderança direta de equipe multidisciplinar.</li><li>Discovery e relacionamento com áreas de negócio.</li><li>Definição de requisitos, regras e critérios de aceite.</li><li>Prototipação e direcionamento de UX/UI.</li><li>Refinamento técnico-funcional e participação em decisões arquiteturais.</li><li>Organização de processos, facilitação e melhoria contínua.</li><li>Acompanhamento de indicadores e evolução dos produtos.</li></ul><h4>Produtos e iniciativas (17)</h4><ul><li><strong>Plataforma de Gestão da Jornada do Programa Primeiro Emprego (PPE)</strong></li><li><strong>Plataforma de Recrutamento e Seleção</strong></li><li><strong>Portal Institucional da Transparência e Acesso à Informação</strong></li><li><strong>Sistema Integrado de Gestão de Contratos</strong></li><li><strong>Plataforma de Gestão e Emissão de Certificados</strong></li><li><strong>Sistema Integrado de Gestão Acadêmica</strong></li><li><strong>Arquitetura de Serviços Institucionais e Identidade Digital Unificada</strong></li><li><strong>Sistema de Gestão e Precificação de Serviços</strong></li><li><strong>Sistema de Gestão de Credenciamento Médico</strong></li><li><strong>Intranet e Portal de Serviços Institucionais</strong></li><li><strong>Sistema de Gestão de Viagens, Passagens e Diárias</strong></li><li><strong>Sistema de Gestão e Controle de Frequência</strong></li><li><strong>Plataforma de Heteroidentificação para Processos Seletivos e Chamadas Públicas</strong></li><li><strong>Sistema de Gestão e Controle de Dispensação de Produtos Farmacêuticos</strong></li><li><strong>Sistema de Gestão de Ouvidoria e Manifestações</strong></li><li><strong>Sistema de Gestão de Chamados e Atendimento Interno</strong></li><li><strong>Sistema de Gestão e Controle de Frotas</strong></li></ul><h4>Indicadores de atuação</h4><ul><li>17 produtos sob responsabilidade.</li><li>11 profissionais liderados diretamente ou em estrutura multidisciplinar.</li><li>4 áreas institucionais envolvidas em média por iniciativa.</li><li>86% das entregas prioritárias concluídas dentro do período planejado.</li></ul>", "results": null, "metrics": [["Produtos", "17", "Sob responsabilidade"], ["Profissionais", "11", "Liderança multidisciplinar"], ["Entregas prioritárias", "86%", "No período planejado"], ["Áreas por iniciativa", "4", "Média institucional"]], "link": null, "linklabel": null, "featured": false}, {"col": "trajetoria", "code": "2024 — 2025", "badge": "SoftwareDATA", "title": "Engenheira de Software Full-Stack", "desc": "Sistemas financeiros e tributários na SEFAZ com PHP/Laravel, Java e Oracle SQL.", "meta": "PHP · Laravel · Java · Oracle", "themes": ["engineering"], "detail": "<p><strong>SoftwareDATA — profissional terceirizada na Secretaria da Fazenda (SEFAZ).</strong> Desenvolvimento e evolução de sistemas financeiros e corporativos, com participação tanto na implementação técnica quanto no entendimento das necessidades das áreas usuárias.</p><h4>Principais responsabilidades</h4><ul><li>Desenvolvimento e manutenção de aplicações web.</li><li>Implementação de funcionalidades e integrações.</li><li>Análise de regras de negócio.</li><li>Identificação e priorização técnica de melhorias e correções.</li><li>Atuação em sistemas legados e ambientes corporativos.</li></ul><p><strong>Tecnologias:</strong> PHP · Laravel · Java · Oracle SQL.</p><h4>Frentes de atuação</h4><ul><li>Evolução de sistemas financeiros e tributários.</li><li>Desenvolvimento de funcionalidades para aplicações corporativas.</li><li>Integração entre sistemas e bases de dados.</li><li>Manutenção e modernização de aplicações legadas.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "trajetoria", "code": "2023 — 2024", "badge": "SEFAZ", "title": "Desenvolvedora Web — Produto & UI/UX", "desc": "Painéis gerenciais e mapeamento de fluxos junto a analistas fiscais.", "meta": "Interfaces · Painéis · UX", "themes": ["ux", "engineering"], "detail": "<p><strong>Secretaria da Fazenda (SEFAZ).</strong> Desenvolvimento de interfaces, painéis de consulta e soluções de apoio ao acompanhamento de processos tributários e fiscais.</p><p>Nesse período, minha atuação combinava desenvolvimento front-end, experiência do usuário e aproximação com as áreas de negócio para compreender problemas operacionais e propor melhorias.</p><h4>Principais responsabilidades</h4><ul><li>Desenvolvimento de interfaces e painéis de monitoramento.</li><li>Mapeamento de processos com analistas fiscais.</li><li>Prototipação de interfaces e fluxos.</li><li>Integração de interfaces com serviços e bases de dados.</li><li>Especificação de melhorias para sistemas existentes.</li></ul><h4>Frentes de atuação</h4><ul><li>Painel de Monitoramento Tributário.</li><li>Dashboards e consultas gerenciais.</li><li>Interfaces para acompanhamento de informações fiscais.</li><li>Melhorias de usabilidade e evolução de sistemas tributários.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "trajetoria", "code": "2019 — 2023", "badge": "Independente", "title": "Engenharia, Produto & UI/UX", "desc": "Aplicações web sob demanda, prototipação no Figma, APIs e bancos de dados.", "meta": "Freelancer", "themes": ["engineering", "ux"], "detail": "<p><strong>Desenvolvedora Freelancer & Projetos Independentes.</strong> Início da trajetória profissional com construção de soluções web sob demanda para negócios e iniciativas educacionais.</p><p>Atuação independente em diferentes etapas do desenvolvimento de produtos digitais, desde o entendimento das necessidades do cliente até a implementação e disponibilização das soluções.</p><h4>Principais responsabilidades</h4><ul><li>Levantamento de necessidades e entendimento de problemas.</li><li>Definição de escopo e funcionalidades.</li><li>Organização de entregas e prioridades.</li><li>Design de interfaces e prototipação no Figma.</li><li>Desenvolvimento front-end e back-end.</li><li>Integração com APIs e bancos de dados.</li><li>Testes, implantação e evolução das aplicações.</li></ul><h4>Frentes de atuação</h4><ul><li>Aplicações web personalizadas.</li><li>Sites e portais institucionais.</li><li>Sistemas administrativos e de gestão.</li><li>Interfaces e experiências digitais.</li><li>Integrações e serviços web.</li></ul>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "lideranca", "code": "MESTRADO", "badge": "UFBA / UEFS · 2026", "title": "Mestrado — Ensino, Filosofia e História das Ciências", "desc": "Pesquisa interdisciplinar entre pensamento computacional, tecnologia e construção do conhecimento.", "meta": "Em andamento", "themes": ["leadership"], "detail": "<p>Mestranda em Ensino, Filosofia e História das Ciências, desenvolvendo pesquisa interdisciplinar na interface entre pensamento computacional, tecnologia e construção do conhecimento.</p><p>A pesquisa investiga como diferentes formas de compreender e produzir conhecimento se relacionam com a lógica computacional e os processos de ensino e aprendizagem, explorando questões de epistemologia e pensamento estruturado.</p><p>Essa formação amplia meu repertório para compreender problemas complexos sob diferentes perspectivas, conectar dimensões técnicas e humanas e refletir criticamente sobre o papel da tecnologia na construção do conhecimento.</p><p><strong>Pesquisa:</strong> Pensamento Computacional e Pluralismo Epistemológico: a construção da identidade docente no encontro com a sintaxe de máquina.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "lideranca", "code": "GRADUAÇÃO", "badge": "UNIFACS", "title": "Bacharelado em Ciência da Computação", "desc": "Formação em Ciência da Computação, com disciplinas na UEFS e pesquisa científica.", "meta": "Concluído em 2025", "themes": ["engineering"], "detail": "<p>Formação em Ciência da Computação pela Universidade Salvador (UNIFACS), com trajetória acadêmica que também inclui disciplinas cursadas na UEFS e experiências em pesquisa científica.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "lideranca", "code": "IEEE", "badge": "Liderança", "title": "Liderança Institucional — IEEE", "desc": "Presidência do Student Branch UEFS e do TISP, coordenação regional e IEEE Day 2023.", "meta": "Student Branch UEFS", "themes": ["leadership"], "detail": "<p>Atuação em diferentes frentes de liderança estudantil e institucional no Institute of Electrical and Electronics Engineers (IEEE), com experiência em liderança institucional, coordenação de iniciativas e mobilização de equipes multidisciplinares em ambientes voluntários.</p><h4>Experiências</h4><ul><li>Presidente do IEEE Student Branch UEFS.</li><li>Presidente do programa TISP.</li><li>Coordenadora de Atividades Pré-Universitárias — Seção Nordeste IEEE Brasil.</li><li>Embaixadora Global do IEEE Day 2023.</li><li>Participação no IEEE Women in Engineering (WIE) — iniciativas de ampliação da presença, participação e liderança de mulheres nas áreas de engenharia e tecnologia.</li></ul><h4>Competências desenvolvidas</h4><ul><li>Liderança sem autoridade hierárquica.</li><li>Gestão de equipes voluntárias.</li><li>Articulação institucional.</li><li>Organização de projetos e iniciativas.</li><li>Comunicação e relacionamento.</li><li>Mobilização de pessoas e parcerias.</li></ul><h4>Comunicação e pensamento estruturado</h4><p>Minha experiência acadêmica e profissional fortaleceu a capacidade de traduzir conceitos técnicos e problemas complexos em informações compreensíveis para diferentes públicos — habilidade essencial na interface entre negócio, produto, design e engenharia, onde clareza de comunicação é fundamental para decisões consistentes.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "engenharia", "code": "TECH-01", "badge": "Projetos", "title": "Estudos SaaS, Certify & SRS", "desc": "Projetos técnicos com React, .NET, shadcn/ui, jsPDF/JSZip e arquitetura REST.", "meta": "React · .NET · TypeScript", "themes": ["engineering"], "detail": "<p>Antes de liderar produtos, construí software. Essa experiência me proporcionou uma compreensão prática das etapas de desenvolvimento, das restrições técnicas e dos desafios envolvidos na construção e manutenção de sistemas.</p><p>Hoje, utilizo essa base para aproximar estratégia e engenharia: participo de discussões sobre arquitetura, integrações, modelagem de dados, qualidade e viabilidade, contribuindo para que as decisões de produto considerem não apenas o que precisa ser construído, mas também as implicações técnicas de cada escolha.</p><h4>Estudos SaaS — Plataforma de estudos</h4><p>Plataforma modular de preparação para provas, com trilhas de estudo, bancos de questões e planos de assinatura. <strong>Stack:</strong> React · .NET 10 · shadcn/ui.</p><h4>Certify — Gerador de certificados</h4><p>Aplicação para geração e download em lote de certificados PDF diretamente no navegador, desenvolvida para reduzir o trabalho manual de emissão. <strong>Stack:</strong> React · JavaScript · jsPDF · JSZip.</p><h4>SRS — Sistema de Recrutamento e Seleção</h4><p>Plataforma web para gestão de processos seletivos, com dashboards para gestores e candidatos, acompanhamento das etapas de inscrição e fluxos de autenticação e recuperação de conta. <strong>Stack:</strong> React · TypeScript · Tailwind CSS · REST API.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "engenharia", "code": "STACK", "badge": "Profundidade", "title": "Stack Técnica Completa", "desc": "Front-end, back-end, dados, arquitetura, colaboração e produto.", "meta": "6 frentes", "themes": ["engineering", "ux"], "detail": "<h4>01 — Front-end</h4><p>React · Next.js · TypeScript · JavaScript · Tailwind CSS · shadcn/ui.</p><h4>02 — Back-end</h4><p>.NET · C# · PHP · Laravel · Python · FastAPI.</p><h4>03 — Dados e persistência</h4><p>PostgreSQL · Oracle · MySQL · Modelagem de dados · SQL.</p><h4>04 — Arquitetura e integração</h4><p>APIs REST · Microsserviços · Integrações entre sistemas · Arquitetura de aplicações · Autenticação e autorização.</p><h4>05 — Engenharia e colaboração</h4><p>Git · GitHub · Docker · Code Review · Padrões de desenvolvimento · Qualidade de software.</p><h4>06 — Produto e experiência</h4><p>Product Strategy · Discovery · Roadmap · Backlog · Figma · UX/UI · Design Systems · Product Analytics.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "publicacoes", "code": "PUB-01", "badge": "ICERI · EduComp", "title": "Publicações Científicas", "desc": "Artigos revisados por pares em conferências internacionais e nacionais: ICERI 2025 e EduComp.", "meta": "4 artigos", "themes": ["leadership"], "detail": "<p>Participação em pesquisas e produção científica relacionadas à educação em computação, inovação, pensamento computacional e formação de professores, com artigos revisados por pares em conferências nacionais e internacionais, incluindo ICERI, EduComp e eventos vinculados ao IEEE.</p><p>A lista completa, com referências e links, está na seção <strong>Publicações, pesquisa e liderança</strong> logo abaixo do quadro.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "publicacoes", "code": "PUB-02", "badge": "IEEE", "title": "NoticIEEEro & IEEE WIE", "desc": "Artigos na revista do IEEE para América Latina e Caribe e histórias vencedoras Riko-chan.", "meta": "Revista · Mangás", "themes": ["leadership"], "detail": "<p>Artigos de divulgação científica e relatos de experiência na NoticIEEEro, revista do IEEE para a América Latina e o Caribe, e autoria de histórias vencedoras do concurso global de mangás do IEEE Women in Engineering (Riko-chan), criadas para incentivar jovens a seguir carreiras em ciência, tecnologia, engenharia e matemática.</p><p>Também fui responsável pela tradução para o português das histórias da série Riko-chan de 2023 e atuei como ilustradora científica da obra <em>Entre o campo e a escola existem saberes que descolonizam e dialogam</em> (UEFS Editora, 2016).</p><p>Detalhes e links na seção de publicações abaixo do quadro.</p>", "results": null, "metrics": [], "link": null, "linklabel": null, "featured": false}, {"col": "curriculo", "code": "CV-01", "badge": "Download", "title": "Currículo — Technical Product Manager", "desc": "Trajetória, liderança de produtos e formação técnica em versão objetiva para recrutadores.", "meta": "PDF", "themes": ["strategy"], "detail": "<p>Minha trajetória profissional, experiência em liderança de produtos e formação técnica, organizadas em uma versão objetiva para recrutadores e processos seletivos.</p><p>Use o botão <strong>Currículo</strong> no topo da página ou <strong>Baixar currículo</strong> na seção de contato para baixar o PDF.</p>", "results": null, "metrics": [], "link": "curriculo-lais-lara-tpm.pdf", "linklabel": "Baixar currículo (PDF)", "featured": false}];
+const COL_LABEL={"sobre":"01 / Sobre & Atuação","cases":"02 / Cases em Produção","fluxo":"03 / Como Trabalho","trajetoria":"04 / Trajetória & Tech","lideranca":"05 / Liderança & Formação","engenharia":"06 / Engenharia & Stack","publicacoes":"07 / Publicações & Pesquisa","curriculo":"08 / Currículo & Contato"};
+const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".reveal").forEach((el,i)=>{el.style.transitionDelay=(i%6)*55+"ms";io.observe(el)});
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting)return;cio.unobserve(e.target);
+ const end=+e.target.dataset.count;if(reduced){e.target.textContent=end;return}
+ const t0=performance.now(),dur=1100;
+ (function tick(t){const p=Math.min(1,(t-t0)/dur);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)})(t0);
+}),{threshold:.5});
+document.querySelectorAll("[data-count]").forEach(el=>cio.observe(el));
+/* note */
+const note=document.getElementById("board-note");
+function setNote(){const vis=[...document.querySelectorAll(".card:not(.dim)")].length;note.textContent=vis+" cards ativos · Clique para abrir detalhes"}
+setNote();
+/* filters */
+document.querySelectorAll(".fbtn").forEach(b=>b.addEventListener("click",()=>{
+ document.querySelectorAll(".fbtn").forEach(x=>x.classList.toggle("active",x===b));
+ const f=b.dataset.filter;
+ document.querySelectorAll(".card").forEach(c=>c.classList.toggle("dim",f!=="all"&&!c.dataset.themes.split(" ").includes(f)));
+ setNote();
+}));
+/* mobile tabs */
+const mtabs=document.querySelectorAll(".mtab"),cols=document.querySelectorAll(".col");
+function showCol(id){cols.forEach(c=>c.classList.toggle("show",c.dataset.col===id));mtabs.forEach(t=>t.classList.toggle("active",t.dataset.target===id))}
+mtabs.forEach(t=>t.addEventListener("click",()=>showCol(t.dataset.target)));
+showCol("cases");
+/* modal */
+const ov=document.getElementById("overlay");let cur=0,lastFocus=null;
+const $=id=>document.getElementById(id);
+function openCard(i){
+ cur=(i+CARDS.length)%CARDS.length;const c=CARDS[cur];
+ $("m-code").textContent=c.code;$("m-badge").textContent=COL_LABEL[c.col];
+ $("m-ctx").textContent=c.badge;$("m-title").textContent=c.title;$("m-desc").textContent=c.desc;
+ $("m-metrics").innerHTML=c.metrics.map(m=>'<div class="mmetric"><span class="stat-label">'+m[0]+'</span><b>'+m[1]+'</b><span>'+m[2]+'</span></div>').join("");
+ $("pane-visao").innerHTML=c.detail;
+ const hasRes=!!c.results;
+ $("tab-results").style.display=hasRes?"":"none";
+ $("pane-resultados").innerHTML=c.results||"";
+ switchPane("visao");
+ const link=$("m-link");
+ if(c.link){link.hidden=false;link.href=c.link;link.textContent=c.linklabel+" ↗";if(c.link.endsWith(".pdf"))link.setAttribute("download","");else link.removeAttribute("download")}
+ else link.hidden=true;
+ lastFocus=document.activeElement;
+ ov.classList.add("open");document.body.style.overflow="hidden";ov.scrollTop=0;
+ $("m-close").focus();
+}
+function closeModal(){ov.classList.remove("open");document.body.style.overflow="";if(lastFocus)lastFocus.focus()}
+function switchPane(name){
+ document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.pane===name));
+ $("pane-visao").hidden=name!=="visao";$("pane-resultados").hidden=name!=="resultados";
+ const p=name==="visao"?$("pane-visao"):$("pane-resultados");
+ p.style.animation="none";void p.offsetWidth;p.style.animation="";
+}
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>switchPane(t.dataset.pane)));
+document.querySelectorAll(".card").forEach(c=>{
+ c.addEventListener("click",()=>openCard(+c.dataset.idx));
+ c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openCard(+c.dataset.idx)}});
+ /* subtle tilt */
+ if(!reduced&&matchMedia("(hover:hover)").matches){
+  c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform="translateY(-3px) perspective(700px) rotateX("+(-y*3)+"deg) rotateY("+(x*3)+"deg)"});
+  c.addEventListener("pointerleave",()=>c.style.transform="");
+ }
+});
+$("m-close").addEventListener("click",closeModal);
+$("m-prev").addEventListener("click",()=>openCard(cur-1));
+$("m-next").addEventListener("click",()=>openCard(cur+1));
+ov.addEventListener("click",e=>{if(e.target===ov)closeModal()});
+document.addEventListener("keydown",e=>{
+ if(!ov.classList.contains("open"))return;
+ if(e.key==="Escape")closeModal();
+ if(e.key==="ArrowLeft")openCard(cur-1);
+ if(e.key==="ArrowRight")openCard(cur+1);
+});
+$("cta-case").addEventListener("click",()=>openCard(CARDS.findIndex(c=>c.code==="CASE-01")));
 </script>
 </body>
 </html>

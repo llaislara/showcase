@@ -2,31 +2,31 @@
   "items": [
     {
       "order": 1,
-      "name_pt": "Certify",
-      "name_en": "Certify",
-      "description_pt": "Gerador de certificados em PDF executado no navegador, com download em lote. Nasceu de uma dor operacional real — emissão manual, um a um — e a eliminou.",
-      "description_en": "In-browser PDF certificate generator with batch download. Born from a real operational pain — manual, one-by-one issuance — and it eliminated it.",
-      "stack": "React · jsPDF · JSZip",
+      "name_pt": "Estudos SaaS — Plataforma de estudos",
+      "name_en": "",
+      "description_pt": "Plataforma modular de preparação para provas, com trilhas de estudo, bancos de questões e planos de assinatura.",
+      "description_en": "",
+      "stack": "React · .NET 10 · shadcn/ui",
       "link_url": "",
       "image": ""
     },
     {
       "order": 2,
-      "name_pt": "Flic",
-      "name_en": "Flic",
-      "description_pt": "Catálogo de filmes sobre a API do TMDb — listagem, busca e detalhe. Consumo de API, estados de interface e responsividade tratados com rigor.",
-      "description_en": "Movie catalog built on the TMDb API — listing, search and detail views. API consumption, interface states and responsiveness handled with rigor.",
-      "stack": "React · API TMDb",
+      "name_pt": "Certify — Gerador de certificados",
+      "name_en": "",
+      "description_pt": "Geração e download em lote de certificados PDF diretamente no navegador.",
+      "description_en": "",
+      "stack": "React · JavaScript · jsPDF · JSZip",
       "link_url": "",
       "image": ""
     },
     {
       "order": 3,
-      "name_pt": "Sistema de gestão",
-      "name_en": "Management system",
-      "description_pt": "Sistema web de cadastro, consulta e manutenção de registros, com banco relacional e regras de negócio consistentes do início ao fim.",
-      "description_en": "Web system for creating, querying and maintaining records, with a relational database and consistent business rules end to end.",
-      "stack": "PHP · MySQL",
+      "name_pt": "SRS — Sistema de Recrutamento e Seleção",
+      "name_en": "",
+      "description_pt": "Gestão de processos seletivos com dashboards para gestores e candidatos e fluxos de autenticação.",
+      "description_en": "",
+      "stack": "React · TypeScript · Tailwind CSS · REST API",
       "link_url": "",
       "image": ""
     }

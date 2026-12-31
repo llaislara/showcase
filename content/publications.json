@@ -2,42 +2,102 @@
   "items": [
     {
       "order": 1,
-      "kicker_pt": "Pesquisa",
-      "kicker_en": "Research",
-      "title_pt": "Publicações IEEE e EduComp",
-      "title_en": "IEEE and EduComp publications",
-      "description_pt": "Trabalhos sobre ensino de computação e programas educacionais na UEFS — pesquisa aplicada a problemas concretos, publicada e revisada por pares.",
-      "description_en": "Work on computing education and educational programs at UEFS — applied research on concrete problems, published and peer-reviewed.",
-      "featured": false
-    },
-    {
-      "order": 2,
-      "kicker_pt": "Liderança",
-      "kicker_en": "Leadership",
-      "title_pt": "Presidência no IEEE",
-      "title_en": "IEEE Presidency",
-      "description_pt": "Student Branch e TISP: equipes voluntárias, prazos reais e articulação com instituições parceiras. Liderança que funciona sem cargo para impor — só com credibilidade.",
-      "description_en": "Student Branch and TISP: volunteer teams, real deadlines and partnerships with institutions. Leadership that works without a title to enforce it — credibility only.",
+      "kicker_pt": "ICERI 2025",
+      "kicker_en": "",
+      "title_pt": "EcoRoça as a Strategy for Intercultural Dialogue and Knowledge Expansion in Science Classes",
+      "title_en": "",
+      "description_pt": "18th Annual International Conference of Education, Research and Innovation — ICERI 2025, Sevilha. IATED Academy, 2025, p. 5163–5172.",
+      "description_en": "",
       "featured": true
     },
     {
+      "order": 2,
+      "kicker_pt": "EduComp 2022",
+      "kicker_en": "",
+      "title_pt": "Como Professores da Educação Básica Podem Ensinar o Pensamento Computacional de Forma Interdisciplinar?",
+      "title_en": "",
+      "description_pt": "Anais Estendidos do EduComp, 2., 2022, p. 24. DOI: 10.5753/educomp_estendido.2022.19405.",
+      "description_en": "",
+      "featured": false
+    },
+    {
       "order": 3,
-      "kicker_pt": "Comunidade",
-      "kicker_en": "Community",
-      "title_pt": "Women in Engineering",
-      "title_en": "Women in Engineering",
-      "description_pt": "Iniciativas para ampliar a presença de mulheres na engenharia e na computação. Não é pauta de ocasião: é causa que sustento com trabalho.",
-      "description_en": "Initiatives to expand women's presence in engineering and computing. Not a seasonal talking point: a cause I sustain with work.",
+      "kicker_pt": "EduComp 2022",
+      "kicker_en": "",
+      "title_pt": "Como Licenciandos Podem Desenvolver o Pensamento Computacional no Contexto Educacional?",
+      "title_en": "",
+      "description_pt": "Anais Estendidos do EduComp, 2., 2022, p. 23. DOI: 10.5753/educomp_estendido.2022.19404.",
+      "description_en": "",
       "featured": false
     },
     {
       "order": 4,
-      "kicker_pt": "Escrita",
-      "kicker_en": "Writing",
-      "title_pt": "Crônicas de tecnologia",
-      "title_en": "Tech chronicles",
-      "description_pt": "Textos sobre o cotidiano de produto e desenvolvimento. Quem escreve bem, especifica bem — comunicação clara é parte do trabalho, dentro e fora da sprint.",
-      "description_en": "Writing about the daily reality of product and development. People who write well, specify well — clear communication is part of the job, in and out of the sprint.",
+      "kicker_pt": "EduComp 2021",
+      "kicker_en": "",
+      "title_pt": "Estudantes Ensinando Computação para a Comunidade: Uma Experiência através do TISP",
+      "title_en": "",
+      "description_pt": "Anais do EduComp, 1., 2021, p. 162–172. DOI: 10.5753/educomp.2021.14482.",
+      "description_en": "",
+      "featured": false
+    },
+    {
+      "order": 5,
+      "kicker_pt": "NoticIEEEro 2024",
+      "kicker_en": "",
+      "title_pt": "Idea Laboratory Project: Technological Innovation for Humanity",
+      "title_en": "",
+      "description_pt": "NoticIEEEro, n. 52, p. 43–45, 2024.",
+      "description_en": "",
+      "featured": false
+    },
+    {
+      "order": 6,
+      "kicker_pt": "NoticIEEEro 2024",
+      "kicker_en": "",
+      "title_pt": "Exploring STEM: Unplugged Learning for Public School Students",
+      "title_en": "",
+      "description_pt": "NoticIEEEro, p. 41–43, 2024.",
+      "description_en": "",
+      "featured": false
+    },
+    {
+      "order": 7,
+      "kicker_pt": "NoticIEEEro 2024",
+      "kicker_en": "",
+      "title_pt": "Course in Computational Thinking",
+      "title_en": "",
+      "description_pt": "NoticIEEEro, n. 37, 2024 (com Gabriel Costa).",
+      "description_en": "",
+      "featured": false
+    },
+    {
+      "order": 8,
+      "kicker_pt": "IEEE WIE 2024",
+      "kicker_en": "",
+      "title_pt": "Riko-chan & The Seismic Safety System",
+      "title_en": "",
+      "description_pt": "História vencedora do concurso global de mangás do IEEE Women in Engineering, 2024.",
+      "description_en": "",
+      "featured": false
+    },
+    {
+      "order": 9,
+      "kicker_pt": "IEEE WIE 2023",
+      "kicker_en": "",
+      "title_pt": "Riko-chan and the Perfect Circuit",
+      "title_en": "",
+      "description_pt": "História vencedora do concurso global de mangás do IEEE Women in Engineering, 2023. ISBN 978-4-8419-4079-4.",
+      "description_en": "",
+      "featured": false
+    },
+    {
+      "order": 10,
+      "kicker_pt": "Produção técnica",
+      "kicker_en": "",
+      "title_pt": "EcoRoça [programa de computador]",
+      "title_en": "",
+      "description_pt": "Registro INPI BR512026001365-8, 2025.",
+      "description_en": "",
       "featured": false
     }
   ]
