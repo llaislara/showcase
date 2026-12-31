@@ -2,87 +2,144 @@
   "items": [
     {
       "order": 1,
-      "kicker_pt": "Case 01 — FESF-SUS",
-      "kicker_en": "",
-      "title_pt": "Plataforma de Gestão de Jornada e Operação em Escala",
-      "title_en": "",
-      "context_pt": "Produto institucional em produção · Gestão de jornada · Governança de dados · Operação em escala",
-      "context_en": "",
-      "problem_pt": "A jornada de milhares de trabalhadores técnicos vinculados ao Programa Primeiro Emprego era acompanhada por controles paralelos, planilhas dispersas e processos manuais, comprometendo rastreabilidade e gerando retrabalho.",
-      "problem_en": "",
-      "decisions_pt": "Discovery com as equipes de operação; roadmap por impacto operacional, risco e dependências; fluxos UX/UI com envio de documentos via celular; requisitos, regras de negócio e critérios de aceite; refinamento técnico-funcional com a engenharia; validação contínua com usuários.",
-      "decisions_en": "",
-      "outcome_pt": "-93,7% de inconsistências operacionais (média mensal antes/depois); 37 processos centralizados; ~5.800 trabalhadores acompanhados; -90% no tempo médio de conferência (manual vs. digital); reconhecimento em publicação oficial do Governo da Bahia.",
-      "outcome_en": "",
-      "tags_pt": "Product Strategy · Product Discovery · Product Ownership · UX Design · Technical Leadership · Governança de Dados",
-      "tags_en": "",
+      "code": "CASE-01",
+      "badge": "● Destaque",
+      "card_title": "FESF-SUS — Gestão de Jornada",
+      "card_desc": "Centralização de 37 processos operacionais para 5.800 trabalhadores do Programa Primeiro Emprego.",
+      "chips": [
+        "-93,7% erros",
+        "-90% tempo"
+      ],
+      "themes": [
+        "strategy",
+        "ux",
+        "leadership"
+      ],
+      "detail_text": "Contexto\n\nProduto institucional em produção · Gestão de jornada · Governança de dados · Operação em escala.\n\nTransformação de processos operacionais fragmentados em uma plataforma centralizada para acompanhamento contínuo, rastreabilidade e governança em escala.\n\nO Desafio\n\nA jornada de milhares de trabalhadores técnicos vinculados ao Programa Primeiro Emprego era acompanhada por meio de controles paralelos, planilhas dispersas e processos manuais. A ausência de uma visão consolidada dificultava o acompanhamento das informações, comprometia a rastreabilidade e gerava retrabalho para as equipes responsáveis pela operação.\n\nO desafio era transformar um processo operacional fragmentado em uma plataforma centralizada, capaz de sustentar o acompanhamento da jornada, organizar informações e proporcionar maior controle sobre a operação.\n\nMinha Atuação e Decisões\n\nConduzi a evolução do produto desde o entendimento das necessidades operacionais até a estruturação das entregas e acompanhamento em produção.\n\n- Discovery junto às equipes responsáveis pela operação, identificando gargalos, necessidades e oportunidades de automação.\n- Estruturação da visão de evolução do produto e roadmap priorizado por impacto operacional, risco e dependências.\n- Desenho de fluxos de UX/UI para simplificar atividades recorrentes, incluindo o envio de documentos por dispositivos móveis.\n- Estruturação de requisitos, regras de negócio e critérios de aceite para reduzir ambiguidades na execução.\n- Refinamento técnico-funcional com a engenharia, considerando viabilidade, integrações e sustentabilidade da solução.\n- Acompanhamento da evolução das funcionalidades e validação contínua com usuários.\n\nCompetências: Product Strategy · Product Discovery · Product Ownership · UX Design · Technical Leadership · Stakeholder Management · Governança de Dados.",
+      "results_text": "Resultados e Impacto\n\nA solução centralizou processos e informações em um único produto, ampliando a rastreabilidade da operação e reduzindo a dependência de controles paralelos.\n\n- Redução de 93,7% nas inconsistências operacionais — comparação entre a média mensal de ocorrências registradas antes e após a implantação da plataforma.\n- Centralização de 37 processos operacionais — conforme levantamento dos fluxos incorporados ao sistema.\n- Plataforma estruturada para acompanhamento de aproximadamente 5.800 trabalhadores vinculados ao programa.\n- Redução de 90% no tempo médio de conferência de informações — comparação entre o procedimento manual e o fluxo digital.\n- Reconhecimento em publicação oficial do Governo da Bahia, que me identifica nominalmente como Product Owner do sistema.",
+      "metrics": [
+        {
+          "label": "Inconsistências",
+          "value": "-93,7%",
+          "note": "Média mensal pós-implantação"
+        },
+        {
+          "label": "Tempo de conferência",
+          "value": "-90%",
+          "note": "Manual vs. fluxo digital"
+        },
+        {
+          "label": "Centralização",
+          "value": "37 fluxos",
+          "note": "Processos incorporados"
+        },
+        {
+          "label": "Escala real",
+          "value": "~5.800",
+          "note": "Trabalhadores acompanhados"
+        }
+      ],
       "link_url": "https://www.ba.gov.br/saude/noticias/2026/05/21/sistema-desenvolvido-pela-fesf-sus-moderniza-gestao-digital-do-projeto-primeiro-emprego",
-      "link_label_pt": "Ver publicação oficial",
-      "link_label_en": "",
-      "image": ""
+      "link_label": "Ver publicação oficial"
     },
     {
       "order": 2,
-      "kicker_pt": "Case 02 — SEFAZ",
-      "kicker_en": "",
-      "title_pt": "Painel de Monitoramento Tributário e Automação de Fluxos Fiscais",
-      "title_en": "",
-      "context_pt": "Sistemas financeiros e tributários · Dados · Integrações · Modernização de processos legados",
-      "context_en": "",
-      "problem_pt": "Analistas fiscais dependiam de consultas manuais em diferentes bases e sistemas legados; a fragmentação tornava o diagnóstico lento e propenso a erros.",
-      "problem_en": "",
-      "decisions_pt": "Mapeamento de gargalos com analistas fiscais; definição de requisitos; interfaces de monitoramento com filtros; integrações e contratos de API; modularização da solução e evolução dos indicadores.",
-      "decisions_en": "",
-      "outcome_pt": "-90% no tempo médio de diagnóstico (consulta descentralizada vs. painel); 12 indicadores e consultas centralizados; 546 usuários internos habilitados; estrutura modular para novos indicadores.",
-      "outcome_en": "",
-      "tags_pt": "Technical Product Management · Business Analysis · API Design · Systems Integration · UX de Dados",
-      "tags_en": "",
+      "code": "CASE-02",
+      "badge": "SEFAZ",
+      "card_title": "Painel Tributário & Fluxos Fiscais",
+      "card_desc": "Monitoramento unificado de 12 indicadores fiscais e contratos de API para 546 analistas.",
+      "chips": [
+        "-90% diagnóstico",
+        "546 usuários"
+      ],
+      "themes": [
+        "engineering",
+        "strategy"
+      ],
+      "detail_text": "Contexto\n\nSistemas financeiros e tributários · Dados · Integrações · Modernização de processos legados.\n\nO Desafio\n\nAnalistas fiscais dependiam de consultas manuais em diferentes bases de dados e sistemas legados para acompanhar inconsistências e prazos relacionados às obrigações tributárias. A fragmentação das informações tornava o diagnóstico mais lento, aumentava a possibilidade de erros e dificultava a identificação de situações que exigiam atenção prioritária.\n\nO objetivo era facilitar o acesso às informações relevantes, reduzir a complexidade das consultas e melhorar a eficiência do acompanhamento fiscal.\n\nMinha Atuação e Decisões\n\nAtuei na construção e evolução de soluções web, conectando desenvolvimento de software, entendimento das regras tributárias e necessidades dos usuários internos.\n\n- Mapeamento de gargalos operacionais em conjunto com analistas fiscais.\n- Participação na definição dos requisitos e funcionalidades do painel.\n- Desenvolvimento de interfaces de monitoramento e consulta com filtros orientados às necessidades dos usuários.\n- Estruturação de integrações e contratos de API para disponibilização de dados.\n- Consideração das restrições dos sistemas legados e dos impactos das consultas sobre as bases existentes.\n- Contribuição para a modularização da solução e evolução dos indicadores.\n\nCompetências: Technical Product Management · Business Analysis · API Design · Systems Integration · UX de Dados · Software Engineering.",
+      "results_text": "Resultados e Impacto\n\nO painel proporcionou uma experiência centralizada de consulta e monitoramento, facilitando o diagnóstico de inconsistências e o acompanhamento das informações fiscais.\n\n- Redução de 90% no tempo médio de diagnóstico de inconsistências fiscais — comparação entre o processo de consulta descentralizado e a utilização do painel.\n- Centralização de 12 indicadores e consultas em uma única interface de monitoramento.\n- Disponibilização da solução para 546 usuários internos habilitados.\n- Digitalização das 12 consultas contempladas no escopo do painel, reduzindo a necessidade de acessar individualmente diferentes sistemas.\n- Estrutura modular que permite incorporar novos indicadores e fontes de dados.",
+      "metrics": [
+        {
+          "label": "Diagnóstico",
+          "value": "-90%",
+          "note": "Tempo médio"
+        },
+        {
+          "label": "Indicadores",
+          "value": "12",
+          "note": "Centralizados"
+        },
+        {
+          "label": "Usuários",
+          "value": "546",
+          "note": "Internos habilitados"
+        }
+      ],
       "link_url": "",
-      "link_label_pt": "",
-      "link_label_en": "",
-      "image": ""
+      "link_label": ""
     },
     {
       "order": 3,
-      "kicker_pt": "Case 03 — Recrutamento e Seleção",
-      "kicker_en": "",
-      "title_pt": "Sistema de Recrutamento, Seleção e Acesso Unificado (SSO)",
-      "title_en": "",
-      "context_pt": "Produto institucional em produção · Recrutamento · Microsserviços · Autenticação",
-      "context_en": "",
-      "problem_pt": "Processos seletivos com múltiplas etapas e controles manuais; sistemas internos com credenciais diferentes gerando fricção.",
-      "problem_en": "",
-      "decisions_pt": "Estruturação dos fluxos e regras de negócio; requisitos, estados e critérios de validação; experiências para gestores e candidatos; arquitetura de autenticação reaproveitando o microsserviço institucional existente.",
-      "decisions_en": "",
-      "outcome_pt": "100% dos processos seletivos do escopo digitalizados; fluxo estruturado em 13 etapas; substituição dos controles paralelos no escopo; maior rastreabilidade e transparência.",
-      "outcome_en": "",
-      "tags_pt": "Technical Product Ownership · Business Rules · UX Design · Authentication Architecture · Microservices",
-      "tags_en": "",
+      "code": "CASE-03",
+      "badge": "SSO & RH",
+      "card_title": "Recrutamento, Seleção & SSO",
+      "card_desc": "Fluxo de 13 etapas 100% digitalizado integrado a microsserviço de autenticação unificada.",
+      "chips": [
+        "100% digital",
+        "13 etapas"
+      ],
+      "themes": [
+        "ux",
+        "engineering",
+        "strategy"
+      ],
+      "detail_text": "Contexto\n\nProduto institucional em produção · Recrutamento · Gestão de processos · Microsserviços · Autenticação.\n\nO Desafio\n\nOs processos seletivos envolviam múltiplas etapas, regras específicas e grande volume de informações, frequentemente acompanhados por controles manuais. Além disso, os sistemas internos exigiam diferentes credenciais de acesso, gerando fricção para gestores, colaboradores e usuários.\n\nO desafio era estruturar uma experiência integrada para o recrutamento e seleção, ampliar a transparência do processo e simplificar o acesso aos sistemas institucionais.\n\nMinha Atuação e Decisões\n\nParticipei da definição e evolução das soluções, integrando necessidades operacionais, regras institucionais, UX e decisões técnicas.\n\n- Estruturação dos fluxos de recrutamento e seleção, considerando etapas e regras de negócio.\n- Definição de requisitos, estados e critérios de validação dos processos seletivos.\n- Desenho de experiências específicas para gestores e candidatos.\n- Contribuição para a definição da arquitetura de autenticação e integração entre aplicações.\n- Avaliação do reaproveitamento do microsserviço de autenticação existente, evitando estruturas independentes de credenciais.\n- Estruturação de fluxos de autenticação, recuperação de conta e controle de acesso.\n\nCompetências: Technical Product Ownership · Business Rules · UX Design · Authentication Architecture · Microservices · Platform Integration.",
+      "results_text": "Resultados e Impacto\n\nA solução passou a oferecer uma experiência digital centralizada para acompanhamento dos processos seletivos e uma base de autenticação reutilizável para aplicações institucionais.\n\n- Digitalização do acompanhamento de 100% dos processos seletivos contemplados no escopo de implantação.\n- Estruturação de 13 etapas do fluxo de recrutamento e seleção, da abertura ao encerramento do processo.\n- Substituição dos controles paralelos utilizados pelas equipes, no escopo operacional incorporado à plataforma.\n- Maior rastreabilidade das etapas e transparência das informações para candidatos e gestores.\n- Reaproveitamento de uma estrutura institucional de autenticação, evitando mecanismos independentes de gerenciamento de credenciais.",
+      "metrics": [
+        {
+          "label": "Digitalização",
+          "value": "100%",
+          "note": "Processos do escopo"
+        },
+        {
+          "label": "Fluxo",
+          "value": "13 etapas",
+          "note": "Abertura ao encerramento"
+        }
+      ],
       "link_url": "",
-      "link_label_pt": "",
-      "link_label_en": "",
-      "image": ""
+      "link_label": ""
     },
     {
       "order": 4,
-      "kicker_pt": "Case 04 — Portal da Transparência",
-      "kicker_en": "",
-      "title_pt": "Plataforma institucional de transparência e acesso à informação pública",
-      "title_en": "",
-      "context_pt": "Acesso à informação · Transparência da gestão · Autonomia editorial",
-      "context_en": "",
-      "problem_pt": "Facilitar o acesso da sociedade às informações institucionais com clareza, segurança e autonomia editorial, incorporando diretrizes de transparência pública.",
-      "problem_en": "",
-      "decisions_pt": "Arquitetura da informação; fluxos de navegação acessíveis; Wagtail CMS para gestão editorial; integração com Keycloak para autenticação e controle de acesso.",
-      "decisions_en": "",
-      "outcome_pt": "Canal institucional centralizado; gestão editorial sem depender de código-fonte; arquitetura da informação organizada; estrutura preparada para expansão.",
-      "outcome_en": "",
-      "tags_pt": "Wagtail CMS · Keycloak · Arquitetura da Informação · UX/UI · Transparência Pública",
-      "tags_en": "",
+      "code": "CASE-04",
+      "badge": "GovTech",
+      "card_title": "Portal da Transparência",
+      "card_desc": "Arquitetura da informação pública com gestão editorial Wagtail CMS e SSO via Keycloak.",
+      "chips": [
+        "Wagtail",
+        "Keycloak"
+      ],
+      "themes": [
+        "ux",
+        "engineering"
+      ],
+      "detail_text": "Contexto\n\nProduto institucional voltado à organização e disponibilização de informações públicas, com foco no acesso à informação, na transparência da gestão e na autonomia para atualização dos conteúdos.\n\nO Desafio\n\nEstruturar um portal que facilitasse o acesso da sociedade às informações institucionais, conciliando clareza na apresentação dos dados, facilidade de navegação, segurança e autonomia editorial.\n\nEra necessário criar uma estrutura sustentável de publicação, permitindo que usuários autorizados atualizassem conteúdos sem depender de alterações diretamente no código-fonte, incorporando diretrizes de transparência pública e acesso à informação: organização, disponibilidade, atualização, acessibilidade e facilidade de localização dos conteúdos.\n\nMinha Atuação e Decisões\n\nParticipei da estruturação do produto, conectando necessidades institucionais, organização da informação, experiência do usuário e decisões técnicas.\n\n- Definição da arquitetura da informação e da organização das áreas de consulta do portal.\n- Desenho dos fluxos de navegação, priorizando clareza, acessibilidade e facilidade de localização das informações.\n- Estruturação e acompanhamento de requisitos funcionais e técnicos de publicação e consulta de conteúdos.\n- Wagtail CMS como solução de gestão editorial, permitindo atualização por usuários autorizados.\n- Integração com o Keycloak para autenticação e controle de acesso à área administrativa.\n- Diretrizes de transparência ativa e acesso à informação na definição dos requisitos do produto.\n\nCompetências: Wagtail CMS · Keycloak · Arquitetura da Informação · UX/UI · Gestão de Conteúdo · Autenticação · Requisitos de Produto · Transparência Pública.",
+      "results_text": "Resultados e Impacto\n\n- Estruturação de um canal institucional centralizado para disponibilização de informações públicas.\n- Gestão editorial por meio do Wagtail CMS, permitindo que usuários autorizados atualizem conteúdos sem depender de alterações no código-fonte.\n- Organização da arquitetura da informação para facilitar a localização e consulta de conteúdos institucionais.\n- Integração com a infraestrutura institucional de autenticação e controle de acesso.\n- Estrutura preparada para atualização contínua e expansão das informações disponibilizadas.",
+      "metrics": [
+        {
+          "label": "Gestão editorial",
+          "value": "Wagtail CMS",
+          "note": "Autonomia de publicação"
+        },
+        {
+          "label": "Acesso",
+          "value": "Keycloak",
+          "note": "SSO institucional"
+        }
+      ],
       "link_url": "",
-      "link_label_pt": "",
-      "link_label_en": "",
-      "image": ""
+      "link_label": ""
     }
   ]
 }

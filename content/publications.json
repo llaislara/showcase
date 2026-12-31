@@ -1,104 +1,93 @@
 {
-  "items": [
+  "groups": [
     {
-      "order": 1,
-      "kicker_pt": "ICERI 2025",
-      "kicker_en": "",
-      "title_pt": "EcoRoça as a Strategy for Intercultural Dialogue and Knowledge Expansion in Science Classes",
-      "title_en": "",
-      "description_pt": "18th Annual International Conference of Education, Research and Innovation — ICERI 2025, Sevilha. IATED Academy, 2025, p. 5163–5172.",
-      "description_en": "",
-      "featured": true
+      "group": "Pesquisa e publicações científicas",
+      "intro": "Participação em pesquisas e produção científica relacionadas à educação em computação, inovação, pensamento computacional e formação de professores, com artigos revisados por pares em conferências nacionais e internacionais, incluindo ICERI, EduComp e eventos vinculados ao IEEE.",
+      "items": [
+        {
+          "reference": "COSTA SANTOS, Geilsa; CORDEIRO, L. G. L.; SANTOS, Jéssica Cerqueira; GUSMÃO, I. K. C. N.; COSTA BAPTISTA, Laís Lara; TROCHE-ESCOBAR, J. A. EcoRoça as a Strategy for Intercultural Dialogue and Knowledge Expansion in Science Classes. In: 18th Annual International Conference of Education, Research and Innovation — ICERI 2025, Sevilha, Espanha. Valência: IATED Academy, 2025, p. 5163–5172.",
+          "link_url": "https://iated.org/concrete3/session_detail.php?session_id=7347",
+          "link_label": "Página da sessão no ICERI"
+        },
+        {
+          "reference": "BAPTISTA, Laís L. C.; BITTENCOURT, Roberto A. Como Professores da Educação Básica Podem Ensinar o Pensamento Computacional de Forma Interdisciplinar? In: Anais Estendidos do Simpósio Brasileiro de Educação em Computação — EduComp, 2., 2022, online. Porto Alegre: Sociedade Brasileira de Computação, 2022, p. 24.",
+          "link_url": "https://doi.org/10.5753/educomp_estendido.2022.19405",
+          "link_label": "DOI: 10.5753/educomp_estendido.2022.19405"
+        },
+        {
+          "reference": "BAPTISTA, Laís L. C.; BITTENCOURT, Roberto A. Como Licenciandos Podem Desenvolver o Pensamento Computacional no Contexto Educacional? In: Anais Estendidos do Simpósio Brasileiro de Educação em Computação — EduComp, 2., 2022, online. Porto Alegre: Sociedade Brasileira de Computação, 2022, p. 23.",
+          "link_url": "https://doi.org/10.5753/educomp_estendido.2022.19404",
+          "link_label": "DOI: 10.5753/educomp_estendido.2022.19404"
+        },
+        {
+          "reference": "JESÚS, Camille de Lima; PEREIRA, Francisco Tito Silva Santos; COSTA, Daniel Alves; SILVA, Diego do Carmo; OLIVEIRA, Eduarda Costa; BAPTISTA, Laís Lara Costa; CRUZ, Ozenilson Alisson Pereira da; BITTENCOURT, Roberto Almeida. Estudantes Ensinando Computação para a Comunidade: Uma Experiência através do TISP. In: Anais do Simpósio Brasileiro de Educação em Computação — EduComp, 1., 2021, online. Porto Alegre: Sociedade Brasileira de Computação, 2021, p. 162–172.",
+          "link_url": "https://doi.org/10.5753/educomp.2021.14482",
+          "link_label": "DOI: 10.5753/educomp.2021.14482"
+        }
+      ]
     },
     {
-      "order": 2,
-      "kicker_pt": "EduComp 2022",
-      "kicker_en": "",
-      "title_pt": "Como Professores da Educação Básica Podem Ensinar o Pensamento Computacional de Forma Interdisciplinar?",
-      "title_en": "",
-      "description_pt": "Anais Estendidos do EduComp, 2., 2022, p. 24. DOI: 10.5753/educomp_estendido.2022.19405.",
-      "description_en": "",
-      "featured": false
+      "group": "Publicações na revista do IEEE — NoticIEEEro",
+      "intro": "Artigos de divulgação científica e relatos de experiência publicados na NoticIEEEro, revista do IEEE para a América Latina e o Caribe:",
+      "items": [
+        {
+          "reference": "BAPTISTA, Laís Lara Costa. Idea Laboratory Project: Technological Innovation for Humanity. NoticIEEEro, n. 52, p. 43–45, 2024.",
+          "link_url": "https://www.calameo.com/read/00712412401f60baa0dfd",
+          "link_label": "Ler no Calameo"
+        },
+        {
+          "reference": "BAPTISTA, Laís Lara Costa. Exploring STEM: Unplugged Learning for Public School Students. NoticIEEEro, p. 41–43, 2024.",
+          "link_url": "https://www.calameo.com/read/00712412401f60baa0dfd",
+          "link_label": "Ler no Calameo"
+        },
+        {
+          "reference": "BAPTISTA, Laís Lara Costa; BAPTISTA, Gabriel Costa. Course in Computational Thinking. NoticIEEEro, n. 37, 2024.",
+          "link_url": "https://www.calameo.com/read/007124124a670e489dd3b",
+          "link_label": "Ler no Calameo"
+        },
+        {
+          "reference": "IEEE Irmão Project: Strengthening Educational Activities Through IEEE. The IEEE Latin America and the Caribbean Magazine, 4 out. 2023.",
+          "link_url": "",
+          "link_label": ""
+        },
+        {
+          "reference": "Continuing Education Course in Computational Thinking. The IEEE Latin America and the Caribbean Magazine, 4 out. 2023.",
+          "link_url": "",
+          "link_label": ""
+        }
+      ]
     },
     {
-      "order": 3,
-      "kicker_pt": "EduComp 2022",
-      "kicker_en": "",
-      "title_pt": "Como Licenciandos Podem Desenvolver o Pensamento Computacional no Contexto Educacional?",
-      "title_en": "",
-      "description_pt": "Anais Estendidos do EduComp, 2., 2022, p. 23. DOI: 10.5753/educomp_estendido.2022.19404.",
-      "description_en": "",
-      "featured": false
+      "group": "Divulgação científica e publicações educacionais",
+      "intro": "Autora de histórias vencedoras do concurso global de mangás do IEEE Women in Engineering, criadas para incentivar jovens a seguir carreiras em ciência, tecnologia, engenharia e matemática:",
+      "items": [
+        {
+          "reference": "BAPTISTA, Laís Lara. Riko-chan & The Seismic Safety System. IEEE Women in Engineering, 2024.",
+          "link_url": "https://wie.ieee.org/riko-chan-the-seismic-safety-system/",
+          "link_label": "wie.ieee.org"
+        },
+        {
+          "reference": "BAPTISTA, Laís. Riko-chan and the Perfect Circuit. IEEE Women in Engineering, 2023. Edição japonesa com ISBN 978-4-8419-4079-4.",
+          "link_url": "https://wie.ieee.org/riko-chan-and-the-perfect-circuit/",
+          "link_label": "wie.ieee.org"
+        },
+        {
+          "reference": "SANTOS, Jéssica Cerqueira; SANTOS, Geilsa Costa; BAPTISTA, Laís Lara Costa. EcoRoça [programa de computador]. Registro INPI BR512026001365-8, 2025. Recurso de apoio pedagógico para o ensino de Ciências em diálogo intercultural.",
+          "link_url": "",
+          "link_label": ""
+        }
+      ]
     },
     {
-      "order": 4,
-      "kicker_pt": "EduComp 2021",
-      "kicker_en": "",
-      "title_pt": "Estudantes Ensinando Computação para a Comunidade: Uma Experiência através do TISP",
-      "title_en": "",
-      "description_pt": "Anais do EduComp, 1., 2021, p. 162–172. DOI: 10.5753/educomp.2021.14482.",
-      "description_en": "",
-      "featured": false
-    },
-    {
-      "order": 5,
-      "kicker_pt": "NoticIEEEro 2024",
-      "kicker_en": "",
-      "title_pt": "Idea Laboratory Project: Technological Innovation for Humanity",
-      "title_en": "",
-      "description_pt": "NoticIEEEro, n. 52, p. 43–45, 2024.",
-      "description_en": "",
-      "featured": false
-    },
-    {
-      "order": 6,
-      "kicker_pt": "NoticIEEEro 2024",
-      "kicker_en": "",
-      "title_pt": "Exploring STEM: Unplugged Learning for Public School Students",
-      "title_en": "",
-      "description_pt": "NoticIEEEro, p. 41–43, 2024.",
-      "description_en": "",
-      "featured": false
-    },
-    {
-      "order": 7,
-      "kicker_pt": "NoticIEEEro 2024",
-      "kicker_en": "",
-      "title_pt": "Course in Computational Thinking",
-      "title_en": "",
-      "description_pt": "NoticIEEEro, n. 37, 2024 (com Gabriel Costa).",
-      "description_en": "",
-      "featured": false
-    },
-    {
-      "order": 8,
-      "kicker_pt": "IEEE WIE 2024",
-      "kicker_en": "",
-      "title_pt": "Riko-chan & The Seismic Safety System",
-      "title_en": "",
-      "description_pt": "História vencedora do concurso global de mangás do IEEE Women in Engineering, 2024.",
-      "description_en": "",
-      "featured": false
-    },
-    {
-      "order": 9,
-      "kicker_pt": "IEEE WIE 2023",
-      "kicker_en": "",
-      "title_pt": "Riko-chan and the Perfect Circuit",
-      "title_en": "",
-      "description_pt": "História vencedora do concurso global de mangás do IEEE Women in Engineering, 2023. ISBN 978-4-8419-4079-4.",
-      "description_en": "",
-      "featured": false
-    },
-    {
-      "order": 10,
-      "kicker_pt": "Produção técnica",
-      "kicker_en": "",
-      "title_pt": "EcoRoça [programa de computador]",
-      "title_en": "",
-      "description_pt": "Registro INPI BR512026001365-8, 2025.",
-      "description_en": "",
-      "featured": false
+      "group": "Produção técnica",
+      "intro": "",
+      "items": [
+        {
+          "reference": "SANTOS, Jéssica Cerqueira; SANTOS, Geilsa Costa; BAPTISTA, Laís Lara Costa. EcoRoça [programa de computador]. Registro INPI BR512026001365-8, 2025. Recurso de apoio pedagógico para o ensino de Ciências em diálogo intercultural.",
+          "link_url": "",
+          "link_label": ""
+        }
+      ]
     }
   ]
 }

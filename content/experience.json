@@ -2,55 +2,95 @@
   "items": [
     {
       "order": 1,
-      "when_pt": "2025 – atual",
-      "when_en": "",
-      "title_pt": "Technical Product Owner, UI/UX & Tech Lead Front-End",
-      "title_en": "",
-      "where_pt": "FESF-SUS",
-      "where_en": "",
-      "description_pt": "Liderança e evolução de portfólio de 17 produtos digitais institucionais; 11 profissionais liderados; 86% das entregas prioritárias no período planejado.",
-      "description_en": "",
-      "note_pt": "",
-      "note_en": ""
+      "period": "2025 — ATUAL",
+      "company": "FESF-SUS",
+      "title": "Technical Product Manager",
+      "card_desc": "Portfólio de 17 produtos digitais, liderança de 11 profissionais e 86% das entregas prioritárias no prazo.",
+      "chips": [
+        "17 produtos",
+        "11 pessoas",
+        "86%"
+      ],
+      "themes": [
+        "strategy",
+        "leadership",
+        "ux"
+      ],
+      "detail_text": "FESF-SUS. Atuação na liderança e evolução de um portfólio de produtos digitais institucionais, com responsabilidade sobre estratégia, prioridades, roadmap, experiência do usuário e direcionamento técnico.\n\nCondução do ciclo de produto desde o discovery e entendimento das necessidades institucionais até a estruturação de soluções, organização de equipes e acompanhamento de entregas em produção.\n\nPrincipais responsabilidades\n\n- Definição de prioridades, roadmap e decisões de produto.\n- Gestão de um portfólio de produtos digitais.\n- Liderança direta de equipe multidisciplinar.\n- Discovery e relacionamento com áreas de negócio.\n- Definição de requisitos, regras e critérios de aceite.\n- Prototipação e direcionamento de UX/UI.\n- Refinamento técnico-funcional e participação em decisões arquiteturais.\n- Organização de processos, facilitação e melhoria contínua.\n- Acompanhamento de indicadores e evolução dos produtos.\n\nProdutos e iniciativas (17)\n\n- Plataforma de Gestão da Jornada do Programa Primeiro Emprego (PPE)\n- Plataforma de Recrutamento e Seleção\n- Portal Institucional da Transparência e Acesso à Informação\n- Sistema Integrado de Gestão de Contratos\n- Plataforma de Gestão e Emissão de Certificados\n- Sistema Integrado de Gestão Acadêmica\n- Arquitetura de Serviços Institucionais e Identidade Digital Unificada\n- Sistema de Gestão e Precificação de Serviços\n- Sistema de Gestão de Credenciamento Médico\n- Intranet e Portal de Serviços Institucionais\n- Sistema de Gestão de Viagens, Passagens e Diárias\n- Sistema de Gestão e Controle de Frequência\n- Plataforma de Heteroidentificação para Processos Seletivos e Chamadas Públicas\n- Sistema de Gestão e Controle de Dispensação de Produtos Farmacêuticos\n- Sistema de Gestão de Ouvidoria e Manifestações\n- Sistema de Gestão de Chamados e Atendimento Interno\n- Sistema de Gestão e Controle de Frotas\n\nIndicadores de atuação\n\n- 17 produtos sob responsabilidade.\n- 11 profissionais liderados diretamente ou em estrutura multidisciplinar.\n- 4 áreas institucionais envolvidas em média por iniciativa.\n- 86% das entregas prioritárias concluídas dentro do período planejado.",
+      "metrics": [
+        {
+          "label": "Produtos",
+          "value": "17",
+          "note": "Sob responsabilidade"
+        },
+        {
+          "label": "Profissionais",
+          "value": "11",
+          "note": "Liderança multidisciplinar"
+        },
+        {
+          "label": "Entregas prioritárias",
+          "value": "86%",
+          "note": "No período planejado"
+        },
+        {
+          "label": "Áreas por iniciativa",
+          "value": "4",
+          "note": "Média institucional"
+        }
+      ]
     },
     {
       "order": 2,
-      "when_pt": "2024 – 2025",
-      "when_en": "",
-      "title_pt": "Engenheira de Software Full-Stack",
-      "title_en": "",
-      "where_pt": "SoftwareDATA — SEFAZ",
-      "where_en": "",
-      "description_pt": "Sistemas financeiros e tributários: PHP, Laravel, Java e Oracle SQL.",
-      "description_en": "",
-      "note_pt": "",
-      "note_en": ""
+      "period": "2024 — 2025",
+      "company": "SoftwareDATA",
+      "title": "Engenheira de Software Full-Stack",
+      "card_desc": "Sistemas financeiros e tributários na SEFAZ com PHP/Laravel, Java e Oracle SQL.",
+      "chips": [
+        "PHP",
+        "Laravel",
+        "Java",
+        "Oracle"
+      ],
+      "themes": [
+        "engineering"
+      ],
+      "detail_text": "SoftwareDATA — profissional terceirizada na Secretaria da Fazenda (SEFAZ). Desenvolvimento e evolução de sistemas financeiros e corporativos, com participação tanto na implementação técnica quanto no entendimento das necessidades das áreas usuárias.\n\nPrincipais responsabilidades\n\n- Desenvolvimento e manutenção de aplicações web.\n- Implementação de funcionalidades e integrações.\n- Análise de regras de negócio.\n- Identificação e priorização técnica de melhorias e correções.\n- Atuação em sistemas legados e ambientes corporativos.\n\nTecnologias: PHP · Laravel · Java · Oracle SQL.\n\nFrentes de atuação\n\n- Evolução de sistemas financeiros e tributários.\n- Desenvolvimento de funcionalidades para aplicações corporativas.\n- Integração entre sistemas e bases de dados.\n- Manutenção e modernização de aplicações legadas.",
+      "metrics": []
     },
     {
       "order": 3,
-      "when_pt": "2023 – 2024",
-      "when_en": "",
-      "title_pt": "Desenvolvedora Web — Produto & UI/UX",
-      "title_en": "",
-      "where_pt": "Secretaria da Fazenda (SEFAZ)",
-      "where_en": "",
-      "description_pt": "Interfaces, painéis de monitoramento e mapeamento de processos com analistas fiscais.",
-      "description_en": "",
-      "note_pt": "",
-      "note_en": ""
+      "period": "2023 — 2024",
+      "company": "SEFAZ",
+      "title": "Desenvolvedora Web — Produto & UI/UX",
+      "card_desc": "Painéis gerenciais e mapeamento de fluxos junto a analistas fiscais.",
+      "chips": [
+        "Interfaces",
+        "Painéis",
+        "UX"
+      ],
+      "themes": [
+        "ux",
+        "engineering"
+      ],
+      "detail_text": "Secretaria da Fazenda (SEFAZ). Desenvolvimento de interfaces, painéis de consulta e soluções de apoio ao acompanhamento de processos tributários e fiscais.\n\nNesse período, minha atuação combinava desenvolvimento front-end, experiência do usuário e aproximação com as áreas de negócio para compreender problemas operacionais e propor melhorias.\n\nPrincipais responsabilidades\n\n- Desenvolvimento de interfaces e painéis de monitoramento.\n- Mapeamento de processos com analistas fiscais.\n- Prototipação de interfaces e fluxos.\n- Integração de interfaces com serviços e bases de dados.\n- Especificação de melhorias para sistemas existentes.\n\nFrentes de atuação\n\n- Painel de Monitoramento Tributário.\n- Dashboards e consultas gerenciais.\n- Interfaces para acompanhamento de informações fiscais.\n- Melhorias de usabilidade e evolução de sistemas tributários.",
+      "metrics": []
     },
     {
       "order": 4,
-      "when_pt": "2019 – 2023",
-      "when_en": "",
-      "title_pt": "Desenvolvedora Freelancer & Projetos Independentes",
-      "title_en": "",
-      "where_pt": "Engenharia de Software, Produto e UI/UX",
-      "where_en": "",
-      "description_pt": "Aplicações web sob demanda, do levantamento de necessidades à implantação.",
-      "description_en": "",
-      "note_pt": "",
-      "note_en": ""
+      "period": "2019 — 2023",
+      "company": "Independente",
+      "title": "Engenharia, Produto & UI/UX",
+      "card_desc": "Aplicações web sob demanda, prototipação no Figma, APIs e bancos de dados.",
+      "chips": [
+        "Freelancer"
+      ],
+      "themes": [
+        "engineering",
+        "ux"
+      ],
+      "detail_text": "Desenvolvedora Freelancer & Projetos Independentes. Início da trajetória profissional com construção de soluções web sob demanda para negócios e iniciativas educacionais.\n\nAtuação independente em diferentes etapas do desenvolvimento de produtos digitais, desde o entendimento das necessidades do cliente até a implementação e disponibilização das soluções.\n\nPrincipais responsabilidades\n\n- Levantamento de necessidades e entendimento de problemas.\n- Definição de escopo e funcionalidades.\n- Organização de entregas e prioridades.\n- Design de interfaces e prototipação no Figma.\n- Desenvolvimento front-end e back-end.\n- Integração com APIs e bancos de dados.\n- Testes, implantação e evolução das aplicações.\n\nFrentes de atuação\n\n- Aplicações web personalizadas.\n- Sites e portais institucionais.\n- Sistemas administrativos e de gestão.\n- Interfaces e experiências digitais.\n- Integrações e serviços web.",
+      "metrics": []
     }
   ]
 }

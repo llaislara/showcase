@@ -7,27 +7,47 @@ em 31/12/2026 a partir do texto e dos protótipos da Laís: layout em **quadro k
 e transições (respeitando `prefers-reduced-motion`), e currículo em PDF para download
 (`curriculo-lais-lara-tpm.pdf`).
 
+## Como editar pelo painel (CMS)
+
+1. Acesse `https://llaislara.github.io/showcase/admin/` e entre com o GitHub
+   (autorize o app "Portfolio CMS" na primeira vez).
+2. Escolha a coleção, edite e clique em **Publicar**. Cada publicação vira um
+   commit neste repositório e o site atualiza sozinho em ~1 minuto.
+
+O site lê os JSONs de `content/` em runtime e sobrepõe ao conteúdo embutido no
+`index.html` (que funciona como reserva: se um JSON falhar, o site nunca fica vazio).
+
+### O que é editável pelo painel
+
+| Coleção no painel | Arquivo | Onde aparece no site |
+|---|---|---|
+| Textos principais | `content/textos.json` | Título e textos de abertura (hero), título/texto do contato, e-mail e links de LinkedIn/GitHub |
+| Cases de produto | `content/cases.json` | Cards CASE-01…04 e o modal completo (detalhe, resultados, métricas, etiquetas, botão) |
+| Trajetória profissional | `content/experience.json` | Cards da coluna 04 e o modal de cada cargo |
+| Projetos técnicos | `content/projects.json` | Conteúdo do modal do card TECH-01 |
+| Publicações | `content/publications.json` | Seção 07 completa (grupos e referências com links) |
+
+Formatação dos campos de texto longo: parágrafos separados por linha em branco;
+linhas começando com `- ` viram lista; uma linha curta isolada vira subtítulo.
+
+### O que NÃO está no CMS (editar no código)
+
+Cards das colunas Sobre & Atuação, Como Trabalho, Liderança & Formação, Stack,
+Publicações (resumo) e Currículo; estatísticas do hero; estrutura/visual do quadro.
+Os arquivos `content/site.*.json` e `content/resume.*.json` são da versão anterior
+e não são mais lidos pelo site.
+
 ## Estrutura
 
 ```
-index.html                     página do portfólio (conteúdo embutido no HTML/JS)
+index.html                     página do portfólio (layout kanban + reserva de conteúdo)
 curriculo-lais-lara-tpm.pdf    currículo para download
-content/                       conteúdo em JSON (ver nota sobre o CMS abaixo)
+content/                       conteúdo editável em JSON (lido pelo site)
 admin/                         painel Decap CMS (/admin)
 uploads/                       imagens enviadas pelo painel
 worker/oauth-proxy.js          proxy de login (Cloudflare Worker gratuito)
 .nojekyll                      serve os arquivos como estão, sem processamento Jekyll
 ```
-
-## Nota honesta sobre o CMS
-
-O painel `/admin` (Decap CMS) e o login via Worker continuam instalados e funcionais,
-e os arquivos em `content/` foram atualizados para refletir o conteúdo novo (cases,
-publicações, trajetória e projetos). **Porém, o `index.html` atual não lê mais os
-JSONs de `content/`** — o conteúdo da página está embutido no próprio HTML/JS, no
-formato de quadro kanban. Na prática: editar pelo painel hoje **não altera o site
-publicado**; para mudar textos, edite o `index.html` (ou peça a alteração). Reconectar
-o CMS ao novo layout é um passo futuro possível.
 
 ## Instalação (já feita; referência)
 

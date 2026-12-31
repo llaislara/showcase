@@ -2,33 +2,24 @@
   "items": [
     {
       "order": 1,
-      "name_pt": "Estudos SaaS — Plataforma de estudos",
-      "name_en": "",
-      "description_pt": "Plataforma modular de preparação para provas, com trilhas de estudo, bancos de questões e planos de assinatura.",
-      "description_en": "",
+      "name": "Estudos SaaS — Plataforma de estudos",
+      "description": "Plataforma modular de preparação para provas, com trilhas de estudo, bancos de questões e planos de assinatura.",
       "stack": "React · .NET 10 · shadcn/ui",
-      "link_url": "",
-      "image": ""
+      "link_url": ""
     },
     {
       "order": 2,
-      "name_pt": "Certify — Gerador de certificados",
-      "name_en": "",
-      "description_pt": "Geração e download em lote de certificados PDF diretamente no navegador.",
-      "description_en": "",
+      "name": "Certify — Gerador de certificados",
+      "description": "Geração e download em lote de certificados PDF diretamente no navegador.",
       "stack": "React · JavaScript · jsPDF · JSZip",
-      "link_url": "",
-      "image": ""
+      "link_url": ""
     },
     {
       "order": 3,
-      "name_pt": "SRS — Sistema de Recrutamento e Seleção",
-      "name_en": "",
-      "description_pt": "Gestão de processos seletivos com dashboards para gestores e candidatos e fluxos de autenticação.",
-      "description_en": "",
+      "name": "SRS — Sistema de Recrutamento e Seleção",
+      "description": "Gestão de processos seletivos com dashboards para gestores e candidatos e fluxos de autenticação.",
       "stack": "React · TypeScript · Tailwind CSS · REST API",
-      "link_url": "",
-      "image": ""
+      "link_url": ""
     }
   ]
 }
